@@ -1,0 +1,103 @@
+{
+  "baselineApkBytes": 54580800,
+  "compactApkBytes": 22495095,
+  "reductionPercent": 58.79,
+  "apkSha256": "430dea076d066a3f4a355e0c6446c35c04297bc7b47b5b65372389ee85fdfa5e",
+  "wordCount": 28167,
+  "excludedAssets": [
+    "vocabulary.json"
+  ],
+  "runtimeAssetsRetained": [
+    "prepared_vocabulary.db",
+    "prepared_vocabulary.bin",
+    "prepared_vocabulary.json",
+    "related_pronunciations.json"
+  ],
+  "attributionRetained": true,
+  "buildType": "release",
+  "minifyEnabled": true,
+  "shrinkResources": true,
+  "topEntries": [
+    {
+      "path": "assets/prepared_vocabulary.db",
+      "compressedBytes": 12713736,
+      "uncompressedBytes": 82444288
+    },
+    {
+      "path": "assets/prepared_vocabulary.bin",
+      "compressedBytes": 6391311,
+      "uncompressedBytes": 14045801
+    },
+    {
+      "path": "classes.dex",
+      "compressedBytes": 1146390,
+      "uncompressedBytes": 2337848
+    },
+    {
+      "path": "assets/english_examples_attribution.tsv",
+      "compressedBytes": 427943,
+      "uncompressedBytes": 3424110
+    },
+    {
+      "path": "assets/british_ipa/en_UK.txt",
+      "compressedBytes": 427162,
+      "uncompressedBytes": 1684124
+    },
+    {
+      "path": "assets/tatoeba_attribution.tsv",
+      "compressedBytes": 405012,
+      "uncompressedBytes": 1834619
+    },
+    {
+      "path": "assets/related_pronunciations.json",
+      "compressedBytes": 312859,
+      "uncompressedBytes": 1878359
+    },
+    {
+      "path": "assets/public_pronunciations_v15.json",
+      "compressedBytes": 121425,
+      "uncompressedBytes": 1307604
+    },
+    {
+      "path": "resources.arsc",
+      "compressedBytes": 91776,
+      "uncompressedBytes": 91776
+    },
+    {
+      "path": "assets/public_relations_v17_applied.json",
+      "compressedBytes": 87847,
+      "uncompressedBytes": 877717
+    },
+    {
+      "path": "assets/level_sources/data/NGSL-mirror.json",
+      "compressedBytes": 29404,
+      "uncompressedBytes": 101224
+    },
+    {
+      "path": "assets/level_sources/level_review_v16.json",
+      "compressedBytes": 27925,
+      "uncompressedBytes": 264410
+    },
+    {
+      "path": "assets/dictionary_licenses.txt",
+      "compressedBytes": 26419,
+      "uncompressedBytes": 115705
+    },
+    {
+      "path": "assets/dictionary_sources.json",
+      "compressedBytes": 23071,
+      "uncompressedBytes": 144431
+    },
+    {
+      "path": "assets/level_sources/level_review_v13.json",
+      "compressedBytes": 20857,
+      "uncompressedBytes": 201200
+    }
+  ],
+  "verification": {
+    "jvmTestsPassed": 121,
+    "deviceTestsPassed": 39,
+    "binaryAndDatabaseHashesVerified": true,
+    "apkSignatureVerified": true
+  }
+}

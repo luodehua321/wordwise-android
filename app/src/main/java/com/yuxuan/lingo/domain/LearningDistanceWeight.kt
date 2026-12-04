@@ -2,10 +2,8 @@ package com.yuxuan.lingo.domain
 
 import kotlin.math.abs
 
-/** Shared distance weight for formal learning; diagnostic calibration stays separate. */
+/** Nearby new words stay most likely; diagnostic calibration and reviews stay separate. */
 internal object LearningDistanceWeight {
-    const val BASE = .02
-    const val MIN_WEIGHT = .002
     const val MAX_DISTANCE = 2.0
 
     fun safeLevel(level: Double): Double =
@@ -16,13 +14,11 @@ internal object LearningDistanceWeight {
         return difficulty in 1..10 && distance <= MAX_DISTANCE
     }
 
-    /** One level is 0.02; the small floor keeps same-level words drawable and rewarded. */
-    fun weight(level: Double, difficulty: Int): Double =
-        (BASE * abs(difficulty.coerceIn(1, 10) - safeLevel(level))).coerceAtLeast(MIN_WEIGHT)
-
-    fun rewardedLevel(level: Double, difficulty: Int): Double {
-        val current = safeLevel(level)
-        return (current + weight(current, difficulty)).coerceAtMost(10.0)
+    /** Symmetric inverse-square distance weight centered at the current learner level. */
+    fun weight(level: Double, difficulty: Int): Double {
+        if (!isNewEligible(level, difficulty)) return 0.0
+        val distance = abs(difficulty - safeLevel(level))
+        return 1.0 / (1.0 + 2.0 * distance * distance)
     }
 
     /** Callers sort candidates by stable ID before drawing, so storage order cannot reroll. */

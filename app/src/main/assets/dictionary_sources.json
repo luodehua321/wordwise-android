@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 20,
-  "wordCount": 28167,
-  "completeCoreWordCount": 3480,
+  "contentVersion": 33,
+  "wordCount": 28043,
+  "completeCoreWordCount": 3835,
   "sources": {
     "ecdict": {
       "project": "ECDICT",
@@ -29,7 +29,7 @@
       "sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
       "license": "MIT; includes CMUdict-derived data (BSD-style notice retained)",
       "fields": [
-        "pronunciationUs"
+        "originalPronunciationUs"
       ]
     },
     "ipaUk": {
@@ -120,6 +120,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "creditsAsset": "public_pronunciations_v15.json",
       "policy": "Exact spelling, explicit UK/US dialect tag or exact phoneme match to dialect-labelled WikiPron; existing readings unchanged; no inferred pronunciations."
+    },
+    "cmudictLearnerIpa": {
+      "project": "CMU Pronouncing Dictionary",
+      "repository": "https://github.com/cmusphinx/cmudict",
+      "commit": "74790861f652b15e4ac49015a90074ad62a27690",
+      "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+      "license": "BSD-style; tools/licenses/CMUDICT-74790861.txt and packaged dictionary_licenses.txt",
+      "fields": [
+        "pronunciationUs"
+      ]
     }
   },
   "difficultyDescriptionZh": "学习顺序v5：在原分级基础上对504个具体词复核，修正日常词误判过难、同义英美拼写不一致及词族惩罚；保留同形异义词差别。这是项目内部学习顺序，不是CEFR或考试成绩。",
@@ -149,7 +159,11 @@
     "noteZh": "这是项目内部学习顺序，不是标准化等级。低等级更偏基础与日常，高等级保留大量低频词。",
     "explicitCorrectionCount": 305,
     "reviewInput": "tools/level_review_v16.json",
-    "explicitReviewCount": 504
+    "explicitReviewCount": 504,
+    "reviewInputV21": "tools/level_review_v21.json",
+    "reviewV21Count": 43,
+    "reviewInputV22": "tools/level_review_v22.json",
+    "reviewV22Count": 232
   },
   "selectionDescriptionZh": "保留已有词头与学习ID，新增项目复核的日常及数字生活缺词。共28167词，均有美式音标、中文释义和词性；新增词的音标为显式项目复核记录。无语料词频时rank=1000000仅用于排序，不表示真实词频。",
   "enhancementDescriptionZh": "保留原创核心例句与提示；Tatoeba/ManyThings 中英原句优先，缺口以其更大公开语料的英文原句及 Open English WordNet 2025 例句补充。英文原句没有中文时明确留空，不把提示当翻译；逐句保留作者、ID和许可。词形变化直接读取 ECDICT exchange 的明确屈折关系并标注过去式、过去分词、现在分词、第三人称单数、复数、比较级、最高级。搭配采用词典短语与原创实用组合；派生与词族使用明确 derivation 关系、人工词族，以及有 -ly 形态证据且中文词性对应的显式形容词/副词 pertainym 关系，不使用其他语义所属关系。",
@@ -157,8 +171,8 @@
   "collocationDescriptionZh": "搭配含词典收录的固定短语和复合词，不等同于基于语料频率统计的完整搭配词典。",
   "tatoebaSentencePairCount": 6255,
   "additionalEnglishSentenceCount": 13796,
-  "bilingualExampleWordCount": 21381,
-  "englishOnlyExampleWordCount": 2088,
+  "bilingualExampleWordCount": 21856,
+  "englishOnlyExampleWordCount": 1852,
   "derivativeDescriptionZh": "派生与词族包含明确派生关系、人工词族，以及有形态证据的显式形容词/副词 pertainym，后者标注“词族关联”；排除语义所属关系与中文词性不对应的同形异义关系。单复数及动词时态不冒充派生词。没有常见派生或未覆盖关系可为空，不保证每个词都有派生。",
   "originalEnrichmentDescriptionZh": "v4 原创输入含 335 条项目原创中英语境、459 条搭配、111 组人工词族和 50 组常见易混词辨析；并人工修正 23 词常用中文义项及相关词提示。各词条按展示上限合并，实际覆盖数量见 enhancedCounts。项目原创内容为 CC0；人工词族中文仍取自 ECDICT（MIT）。",
   "originalInputSha256": {
@@ -175,7 +189,7 @@
     "practical_enrichment_v9.json": "7c31145ce13d1b8ce8f16510e4bdcc11b0a3107bd940886410879fb7de38666d",
     "content_review_v10.json": "56fd3917967be5825777578e63d2b254856fa4249c57d3d6a99657a5bc831c47",
     "american_ipa_corrections.json": "0ee8a454e8e6c8a4302b7bbd25af81d27d0f554228376762cec07deecfbed9af",
-    "vocabulary_levels.py": "b1da20f7934ec935fc31518b7830244337b4f31a7151574cc10c60b4d8b6c0a0",
+    "vocabulary_levels.py": "bb7bbff6b846292b632bc2a2ac1133b3bd746c51bbb4748e6fece84993056343",
     "data/retained-word-ids-v9.json": "5b36c0ede6883fa4708c52bdb7d2c64a5c174ee421162f8de5505c12e1fe8e84",
     "learner_enrichment_v11.json": "aed86ddc639867ed18c45984490a8e24583996cd7bd907bdab0785fdfef5047a",
     "internal_content_v12.json": "66ee6aa3361d02f2308370e85c6dd16b0dbe6a71fc3ca71ca2562dac0a95259d",
@@ -229,53 +243,64 @@
     "public_content_v17.json": "fb421b8f45f8d4581fd480d3475a85e97d8db64556d6b66f7d1deb818cb868fb",
     "public_wordforms_v17.json": "94353f9cda72766beb24de87b766b563cf5650b32cb92cdbc48e2c271aa569c7",
     "public_bilingual_corpus_v17.json": "ba3805269668d9e4f2fb55454dd0ca41988297b720e496a9a918730fdf8ad1d3",
-    "data/open-dictionary-v2.0.jsonl.gz": "69af69cdc685b5dce465613d1cc8fffb598eb46714f57cf73bd6606c2ceb7e43"
+    "data/open-dictionary-v2.0.jsonl.gz": "69af69cdc685b5dce465613d1cc8fffb598eb46714f57cf73bd6606c2ceb7e43",
+    "level_review_v21.json": "c381080a8f53d6e37404f87b1f961127c776fe9c5598267848abeeadf0279c93",
+    "level_review_v22.json": "2b49d49609c930746efcc247e02016c45a1f09aa521c9a21d2cb597acb4a54ca",
+    "apply_level_review_v22.py": "2c8675a98446ab228b2c2076f73d57196d4668fdbf5821fa64ca450d7bb190f2",
+    "content_review_v23.json": "a4434c34565e66ecd6dbbc6e15d4148296e8e2fb315a4e37f8bcdeb0b0786de1",
+    "apply_content_review_v23.py": "54f575ddeab95e7134a92c5c0e139bd3e04f6b067ba81a1ca83520ce77f4056a",
+    "authored_examples_v24.tsv": "5b74803c1e563ba58ed06c3b8a344d4d9166eec9d0d2fc502bb72ef56e282afc",
+    "authored_translations_v24.json": "8a32f1da24bf0c80b57c5f22027c85d60c70f14db56f95dc6bbf80ece98b9bb9",
+    "replacement_examples_v24.json": "7c3759b8c1f658b8e162d7b8219e06615292f2d0b713ac39b2f1a512b63fc58a",
+    "apply_content_v24.py": "f65acf034064a32fe6f12cff603da637d548522156973dcd7044f67dcff082e5",
+    "meaning_fixes_v24.json": "76db88b6b1134cbdfc84a4c471075c3bace9828b422479b1f255aee5a195a699"
   },
   "meaningCorrectionWordCount": 24,
-  "exampleItemCount": 33597,
-  "collocationItemCount": 24651,
-  "derivativeItemCount": 21063,
-  "wordFormItemCount": 29419,
+  "exampleItemCount": 42475,
+  "collocationItemCount": 24643,
+  "derivativeItemCount": 23693,
+  "wordFormItemCount": 31519,
   "difficultyCounts": {
     "1": 1062,
-    "2": 939,
-    "3": 1370,
-    "4": 1474,
-    "5": 1881,
-    "6": 2891,
-    "7": 3548,
-    "8": 4112,
-    "9": 4107,
-    "10": 6783
+    "10": 6742,
+    "2": 945,
+    "3": 1400,
+    "4": 1631,
+    "5": 1941,
+    "6": 2913,
+    "7": 3505,
+    "8": 3942,
+    "9": 4086
   },
   "enhancedCountsByDifficulty": {
-    "1": 1062,
-    "2": 939,
-    "3": 1370,
-    "4": 1474,
-    "5": 1881,
-    "6": 2891,
-    "7": 3548,
-    "8": 4112,
-    "9": 3481,
-    "10": 2711
+    "1": 939,
+    "2": 1018,
+    "3": 1562,
+    "4": 1905,
+    "5": 2188,
+    "6": 2990,
+    "7": 4006,
+    "8": 5219,
+    "9": 3077,
+    "10": 804
   },
   "enhancedCounts": {
-    "examples": 23469,
-    "collocations": 10268,
-    "derivatives": 14461,
-    "confusables": 12549,
-    "wordForms": 16712
+    "examples": 23708,
+    "collocations": 10262,
+    "derivatives": 15736,
+    "confusables": 13380,
+    "wordForms": 18333,
+    "synonyms": 16047
   },
-  "vocabularySha256": "a60e333b4617a11f25ca3f6f1784fd99e26e75bf1a47531e5bb2aa25bbbac45b",
+  "vocabularySha256": "61bf7982638cae4d2078ebc2c577f599ca28d64fd95eb10a7e455a3d0c748c1a",
   "licenseNoticeAsset": "dictionary_licenses.txt",
   "sentenceAttributionAsset": "tatoeba_attribution.tsv",
   "additionalEnglishAttributionAsset": "english_examples_attribution.tsv",
   "britishSupplementWordCount": 236,
   "britishSupplementSha256": "e27f048a67ca59ef2ab7479d545cc5d7d71a7bdb5d7397fb5cf990812562b0a2",
-  "britishPronunciationWordCount": 27071,
-  "missingBritishPronunciationWordCount": 1096,
-  "britishPronunciationDescriptionZh": "英式音标取自独立 en_UK Received Pronunciation 数据集，原文不改写。复核的大写学习词可匹配相同小写拼写，月份等独立读音使用明确补充项。补充表包含236个项目复核词（参考ECDICT及词典），随包保留补充表；其余缺失时留空，不用美式音标替代，不机械转换。英国数据源自 ipacards，遵循 GPL-3.0；与美式数据的 MIT/BSD 许可分别保留。完整原始快照、上游说明、GPL原文及可复现抽取代码随包放在 british_ipa/。缺口另以Open English WordNet 2025中明确标记variety=GB的发音补充；不将未标地区的音标当英式。",
+  "britishPronunciationWordCount": 27275,
+  "missingBritishPronunciationWordCount": 768,
+  "britishPronunciationDescriptionZh": "UK readings come from separate en_UK / ipacards and reviewed supplements; source-specific learner-IPA normalization estimates stress placement and preserves missing values. Original source and GPL-3.0 license are retained; automatic conversion requires review.",
   "automaticDetailCompletions": [
     {
       "word": "abacus",
@@ -4272,8 +4297,8 @@
   "reviewedContentWordCount": 93,
   "reviewedContentDescriptionZh": "v10 项目原创常用义、词性、双语语境和实用搭配复核；月份与小写同形义分开。来源与原因保存在 tools/content_review_v10.json。",
   "americanPronunciationCorrectionCount": 3,
-  "synonymWordCount": 15829,
-  "relationMethodSha256": "c012906d69e5810b8d2ed809e3dd7913a311fafa3480487950c565de0a5724f4",
+  "synonymWordCount": 16047,
+  "relationMethodSha256": "5b7d5d2e40961861fe5e9b49a038c10bb0fcfb07a15146406cf537d709ff7389",
   "relationDescriptionZh": "同义与近义词来自WordNet同一义项，保留义项释义；易混对照保留人工辨析，补充同音词与明确标注的形近候选，不冒称已验证错误率。",
   "learnerUpdate": {
     "version": "v11",
@@ -4318,8 +4343,8 @@
   },
   "relatedPronunciations": {
     "asset": "related_pronunciations.json",
-    "sha256": "325f9f58895d141f87776e7c01dd145d547cd3a7774803e61873669f0b9bc692",
-    "source": "既有读音及 v17 中文维基词典明确标注口音的公开读音；不推测缺失口音。",
+    "sha256": "200f63337ab91f08f33acfb0ae2bdee2112cd4a6d92688388184148e97b5116d",
+    "source": "美音按 CMUdict 原始音素及项目复核表转换；英音按独立来源分类转换；不推测缺失口音。",
     "originalUsSnapshotSha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
     "missingAccentPolicy": "缺所选口音而有另一口音时明确标美/英；两者都无时标音标待补。"
   },
@@ -4447,5 +4472,341 @@
       "9": 626,
       "10": 4072
     }
-  }
+  },
+  "contentReviewV21": {
+    "before": {
+      "words": 28167,
+      "twoBilingual": 9187,
+      "noExamples": 4698,
+      "untranslated": 3029
+    },
+    "after": {
+      "words": 28167,
+      "twoBilingual": 17402,
+      "noExamples": 4698,
+      "untranslated": 2982
+    },
+    "changes": {
+      "cleanedSpellingNotes": 24039,
+      "addedExamples": 8207,
+      "replacedUntranslated": 47
+    },
+    "levelChanges": [
+      {
+        "word": "encouragement",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "disappearance",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "unpredictable",
+        "before": 7,
+        "after": 6
+      },
+      {
+        "word": "understandable",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "descriptive",
+        "before": 7,
+        "after": 6
+      },
+      {
+        "word": "forgiveness",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "autobiography",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "periodically",
+        "before": 7,
+        "after": 6
+      },
+      {
+        "word": "accidentally",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "knowledgeable",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "respectable",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "readiness",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "resemblance",
+        "before": 7,
+        "after": 6
+      },
+      {
+        "word": "compliment",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "animation",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "enjoyment",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "fashionable",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "allowance",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "endurance",
+        "before": 7,
+        "after": 6
+      },
+      {
+        "word": "intentionally",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "nationality",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "incapable",
+        "before": 7,
+        "after": 6
+      },
+      {
+        "word": "adulthood",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "comprehension",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "recollection",
+        "before": 7,
+        "after": 6
+      },
+      {
+        "word": "imaginative",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "generosity",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "brightness",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "irresponsible",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "categorize",
+        "before": 7,
+        "after": 6
+      },
+      {
+        "word": "expressive",
+        "before": 7,
+        "after": 6
+      },
+      {
+        "word": "familiarity",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "relaxation",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "hesitation",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "exhaustion",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "scenic",
+        "before": 7,
+        "after": 6
+      },
+      {
+        "word": "courageous",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "navigation",
+        "before": 7,
+        "after": 6
+      },
+      {
+        "word": "pianist",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "recognizable",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "memorize",
+        "before": 7,
+        "after": 4
+      },
+      {
+        "word": "satisfactory",
+        "before": 7,
+        "after": 5
+      },
+      {
+        "word": "subscription",
+        "before": 7,
+        "after": 5
+      }
+    ],
+    "inputs": {
+      "public_bilingual_corpus_v21.json": "16dcd522756629f551e1777287f700077d611615341b564cf4f877881cd04947",
+      "level_review_v21.json": "c381080a8f53d6e37404f87b1f961127c776fe9c5598267848abeeadf0279c93"
+    },
+    "note": "自动筛选双语语料，保留机器扩写来源标识；缺项未用模板填充。"
+  },
+  "contentReviewV22": {
+    "scope": "原8—10级15002词；显式复核232词。其余词保留原级，并非逐词人工认证。",
+    "reviewSha256": "2b49d49609c930746efcc247e02016c45a1f09aa521c9a21d2cb597acb4a54ca"
+  },
+  "contentReviewV23": {
+    "reviewInput": "tools/content_review_v23.json",
+    "reviewSha256": "a4434c34565e66ecd6dbbc6e15d4148296e8e2fb315a4e37f8bcdeb0b0786de1",
+    "scope": "逐条结构扫描，修正明确错误和语义近重复；小范围项目原创双语补充，不代表全库已逐义项人工审定。"
+  },
+  "contentReviewV24": {
+    "inputs": [
+      "tools/authored_examples_v24.tsv",
+      "tools/authored_translations_v24.json",
+      "tools/replacement_examples_v24.json",
+      "tools/meaning_fixes_v24.json",
+      "tools/apply_content_v24.py"
+    ],
+    "note": "AI辅助原创，未经过专业人工逐句复核；保留原英文出处及替换前归档。"
+  },
+  "americanLearnerIpaV25": {
+    "reference": "Oxford Advanced Learner’s Dictionary, English/Academic phonemic conventions",
+    "source": "CMU ARPABET with stress-aware conversion and maximal-onset stress placement",
+    "overrides": 78,
+    "omittedUnverifiedSupplementalUs": 361,
+    "originalArchiveSha256": "d902ce29bf260e92bd5b202609b591d7cd81301e4500df800876d829ae709864",
+    "note": "Automated pronunciation and syllabification can contain errors; non-CMU exceptions are project-reviewed, not Oxford entries."
+  },
+  "britishLearnerIpaV26": {
+    "source": "ipa-dict en_UK / ipacards eSpeak RP and independently sourced UK supplements",
+    "reference": "Oxford Advanced Learner’s Dictionary English/Academic phonemic conventions",
+    "method": "source-specific eSpeak stress placement and broad phonemic transcription; separate source normalization",
+    "sourceSha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+    "originalArchiveSha256": "0b688f136d69e788277e3b581b6e19f6309d9e3c26629ddc4e4978ef0f71f06e",
+    "counts": {
+      "matchedSource": 25731,
+      "otherSource": 1303,
+      "noUk": 1096,
+      "overrides": 33,
+      "unsupportedSource": 4
+    },
+    "flaggedCount": 54,
+    "note": "Automated stress placement is approximate; unsupported source-specific phonemes are retained for later review."
+  },
+  "britishLearnerIpaV27": {
+    "source": "ipa-dict en_UK / ipacards eSpeak RP and independently sourced UK supplements",
+    "reference": "Oxford Advanced Learner’s Dictionary English/Academic phonemic conventions",
+    "method": "source-specific eSpeak stress placement and broad phonemic transcription; separate source normalization",
+    "sourceSha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+    "originalArchiveSha256": "7692eb12e8ea7209d42105966bf270eaff5700df93a86e02fdad5c44d1f65712",
+    "counts": {
+      "matchedSource": 25731,
+      "otherSource": 1303,
+      "noUk": 862,
+      "overrides": 33,
+      "unsupportedSource": 4,
+      "spellingSupplement": 230,
+      "reviewedSupplement": 4
+    },
+    "flaggedCount": 54,
+    "note": "Automated stress placement is approximate; unsupported source-specific phonemes are retained for later review."
+  },
+  "contentReviewV27": {
+    "exampleWords": 94,
+    "translationFixSentences": 5,
+    "note": "Project-authored examples and corrected translations are AI-assisted and not independently expert reviewed; prior examples and source credits are archived."
+  },
+  "contentReviewV28": {
+    "note": "AI-assisted examples and translations, not independently expert reviewed; replaced source material is archived.",
+    "inputs": [
+      "tools/authored_examples_v28.tsv",
+      "tools/reviewed_replacements_v28.tsv",
+      "tools/translations_v28.json",
+      "tools/translations_extra_v28.json",
+      "tools/translations_level6_v28.json",
+      "tools/meaning_fixes_v28.json"
+    ]
+  },
+  "contentReviewV29": {
+    "reviewFile": "tools/content_review_v29.json",
+    "note": "Explicit lexical, inflection and pronunciation corrections; the complete automated audit is a candidate list, not a claim of exhaustive semantic verification."
+  },
+  "contentReviewV30": {
+    "reviewFile": "tools/lexical_review_v30.json",
+    "note": "Reviewed lexical/POS changes; unchanged senses and sense-specific relation descriptions are preserved."
+  },
+  "contentReviewV31": {
+    "note": "AI-assisted examples/translations; not independently expert reviewed; changes and prior sources archived.",
+    "inputs": [
+      "tools/authored_examples_v31.tsv",
+      "tools/meaning_fixes_v31.json",
+      "tools/replacements_v31.json",
+      "tools/translations_v31.json"
+    ]
+  },
+  "learningOrderVersion": "learning-order-v6"
 }

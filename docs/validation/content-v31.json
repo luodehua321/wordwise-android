@@ -1,0 +1,31 @@
+{
+  "before": {
+    "words": 28167,
+    "twoBilingual": 17661,
+    "noExamples": 4668,
+    "untranslated": 2840
+  },
+  "after": {
+    "words": 28167,
+    "twoBilingual": 17806,
+    "noExamples": 4652,
+    "untranslated": 2767
+  },
+  "newExamplesApplied": 128,
+  "replacedExamplesApplied": 2,
+  "meaningsCorrected": 14,
+  "translationsApplied": 73,
+  "referencesUpdated": 56,
+  "belowTwoBilingualByLevel": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 100,
+    "7": 819,
+    "8": 1672,
+    "9": 2451,
+    "10": 5319
+  }
+}

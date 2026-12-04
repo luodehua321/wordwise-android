@@ -8,10 +8,10 @@ import kotlin.math.min
 /** One independent first encounter, supplied before the answer being scored. */
 internal data class RecognitionEvidence(val difficulty: Double, val known: Boolean)
 
-/** Recognition model for stream balance and first-encounter unknown penalties.
- * Known answers and review mastery use the explicit LearningDistanceWeight reward. */
+/** Recognition model for stream balance and both outcomes of an independent first encounter.
+ * Repeated reviews update memory progress, not the estimate of unseen-word recognition. */
 internal object LearningAbilityUpdater {
-    const val MAX_STEP = .12
+    const val MAX_STEP = .16
     private const val BASE_GAIN = .12
     private const val HISTORY_WINDOW = 20
     private const val MIN_TREND_SAMPLES = 8

@@ -23,6 +23,7 @@ data class Word(
     val synonyms: List<Synonym> = emptyList(),
     /** Received Pronunciation from a separate UK dataset; empty when not attested. */
     val pronunciationUk: String = "",
+    val studyHeadword: Boolean = true,
 )
 
 /** All timestamps are milliseconds since Unix epoch; null means never. */
@@ -42,7 +43,8 @@ data class ReviewProgress(
 ) {
     val answerCount: Int get() = correctCount + incorrectCount
     val accuracy: Double get() = if (answerCount == 0) 0.0 else correctCount.toDouble() / answerCount
-    val isMastered: Boolean get() = masteredAt != null || correctCount >= 2
+    /** A dated consolidation milestone; it does not retire the word from future reviews. */
+    val isMastered: Boolean get() = masteredAt != null
     val isMistake: Boolean get() = incorrectCount > 0 && !isMastered
 }
 
@@ -119,8 +121,16 @@ data class AnswerResult(
     val previousProfile: UserProfile? = null,
 )
 
+data class BackupImportSummary(
+    val restoredProgressCount: Int,
+    val restoredLogCount: Int,
+    val restoredStudyDays: Int,
+    val skippedUnknownWords: Int,
+)
+
 interface LearningRepository {
     suspend fun snapshot(): LearningSnapshot
+    suspend fun supplementalPronunciations(): Map<String, Pair<String, String>> = emptyMap()
     suspend fun nextWord(reviewOnly: Boolean = false): Word?
     suspend fun answer(wordId: String, known: Boolean): AnswerResult
     suspend fun undoAnswer(result: AnswerResult)
@@ -129,4 +139,7 @@ interface LearningRepository {
     suspend fun recordStudyTime(startedAt: Long, durationMillis: Long)
     suspend fun unmarkLearned(wordId: String)
     suspend fun markLearned(wordId: String)
+    suspend fun exportBackup(): String = throw UnsupportedOperationException("当前不支持导出备份")
+    suspend fun importBackup(backupJson: String): BackupImportSummary =
+        throw UnsupportedOperationException("当前不支持导入备份")
 }

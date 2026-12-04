@@ -1,0 +1,1007 @@
+[
+  {
+    "wordId": "uncanny",
+    "original": {
+      "en": "The resemblance between these two men is uncanny.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #2724058 (Hybrid) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/2724058",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "He bore an uncanny resemblance to the dead sailor.",
+      "zh": "他生来长得很像那位死去的水手，很诡异。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/uncanny",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/uncanny",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "penchant",
+    "original": {
+      "en": "the Irish have a penchant for blarney",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-07513449-n · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-07513449-n",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "He has a penchant for fine wine.",
+      "zh": "他爱好美酒。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/penchant",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/penchant",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "teeter",
+    "original": {
+      "en": "Tom and Mary were playing on the teeter-totter.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #7464003 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/7464003",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "He teetered on the brink of the precipice.",
+      "zh": "他在峭壁的边缘摇摇欲坠。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/teeter",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/teeter",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "gingerly",
+    "original": {
+      "en": "the issue was handled only in a gingerly way",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-00326893-s · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-00326893-s",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "He placed the glass jar gingerly on the concrete step.",
+      "zh": "他小心翼翼地将玻璃瓶放在水泥台阶上。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/gingerly",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/gingerly",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "surmise",
+    "original": {
+      "en": "I surmised that the butler did it",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-00923043-v · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-00923043-v",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "This opinion, however, is merely a surmise, which may or may not be the case.",
+      "zh": "但是这个观点只是猜测，可能对也可能不对。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/surmise",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/surmise",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "stammer",
+    "original": {
+      "en": "She stammers when she feels nervous.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #310241 (sacredceltic) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/310241",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "He blushed, and stammered a few words of apology.",
+      "zh": "他红了脸，结结巴巴地说了几句道歉的话。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/stammer",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/stammer",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "stammer",
+    "original": {
+      "en": "Tom stammered a little.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #3722606 (CM) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3722606",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "She said goodbye in a stammer.",
+      "zh": "她结结巴巴地说了再见。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/stammer",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/stammer",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "extol",
+    "original": {
+      "en": "He spends all his time extolling her virtues.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #660082 (darinmex) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/660082",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "Behold, my servant shall deal prudently, he shall be exalted and extolled, and be very high.",
+      "zh": "我的僕人行事必有智慧，必被高舉上升，且成為至高。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/extol",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/extol",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867",
+      "originalReference": "1611，The Holy Bible, […]（King James Version），London： […] Robert Barker, […]，→OCLC，「Isaiah 52:13」："
+    }
+  },
+  {
+    "wordId": "cower",
+    "original": {
+      "en": "My dog cowers under the table whenever he hears thunder.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #3726314 (CM) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3726314",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "He'd be useless in war. He'd just cower in his bunker until the enemy came in and shot him, or until the war was over.",
+      "zh": "打仗的时候他肯定没用，他肯定会缩在地堡里，一直到敌人进来把他枪毙了，或者战争打完。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/cower",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/cower",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "carnivore",
+    "original": {
+      "en": "Carnivores are at the top of the food chain. Plankton are near the bottom.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #11121311 (CM) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/11121311",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "As juveniles the crocodiles are frequently predated by larger carnivores.",
+      "zh": "幼年鳄鱼经常被较大的食肉动物捕食。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/carnivore",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/carnivore",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "carnivore",
+    "original": {
+      "en": "Tyrannosaurus Rex was a large carnivore",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-01327072-n · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-01327072-n",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "The panda and the panther are both carnivores.",
+      "zh": "熊猫和黑豹都属于食肉目。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/carnivore",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/carnivore",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "flunk",
+    "original": {
+      "en": "Tom hopes that he doesn't flunk out of school.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #10126921 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/10126921",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "He flunked math, again.",
+      "zh": "他数学又没及格。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/flunk",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/flunk",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "encroach",
+    "original": {
+      "en": "A good salesman will not encroach on his customer's time.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #266734 (CM) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/266734",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "I won't encroach on your time any longer.",
+      "zh": "我就不占用你的时间了。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/encroach",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/encroach",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "trepidation",
+    "original": {
+      "en": "Do I hear a note of trepidation in your voice?",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #9032589 (AlanF_US) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/9032589",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "I decided, with considerable trepidation, to let him drive my car without me.",
+      "zh": "我迟疑了好久，最后还是决定让他不带我开我的车走了。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/trepidation",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/trepidation",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "slosh",
+    "original": {
+      "en": "I think that Tom is sloshed.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #7110753 (CM) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/7110753",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "The boy sloshed water over the edge of the bath.",
+      "zh": "男孩把水晃出了浴缸的边缘。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/slosh",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/slosh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "slosh",
+    "original": {
+      "en": "I think Tom is sloshed.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #7110752 (CM) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/7110752",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "The coffee was nice and hot, so she sloshed some into a cup and went back to her desk.",
+      "zh": "咖啡做得很好，还很热，她哗啦地倒进一个杯子里，回到她的桌子那。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/slosh",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/slosh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "earshot",
+    "original": {
+      "en": "Tom was just out of earshot and could only make out a few words of what was being said.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #3627364 (patgfisher) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3627364",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "I'll row out on the lake but stay within earshot.",
+      "zh": "我准备划进湖里，但是我会待在能听得到的地方。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/earshot",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/earshot",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "slather",
+    "original": {
+      "en": "I can't eat bagels without slathering them with cream cheese",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-01382114-v · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-01382114-v",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "I slathered jam on my toast.",
+      "zh": "我在吐司上抹了果酱。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/slather",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/slather",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "gloat",
+    "original": {
+      "en": "I’m trying not to gloat too much.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #11450558 (ddnktr) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/11450558",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "You did well to win the game, but there's no need to gloat about it.",
+      "zh": "你发挥好赢了比赛，但没有必要那么得意洋洋。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/gloat",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/gloat",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "tiresome",
+    "original": {
+      "en": "This is getting tiresome.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #2892203 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/2892203",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "Eventually his long stories became tiresome.",
+      "zh": "最终，他那些冗长的故事让人感到厌烦。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/tiresome",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/tiresome",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "admirably",
+    "original": {
+      "en": "the children's responses were admirably normal",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-00220366-r · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-00220366-r",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "They have made admirably great improvements in quality.",
+      "zh": "他們在質量上取得了巨大的改善。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/admirably",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/admirably",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "demote",
+    "original": {
+      "en": "Tom has been demoted.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #4666998 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/4666998",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "James was demoted from branch manager to assistant manager due to his poor discipline.",
+      "zh": "James由于不守纪律，被从副经理降职成了分店经理。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/demote",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/demote",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "groggy",
+    "original": {
+      "en": "He'll be groggy for another few hours until the drug wears off.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #652576 (darinmex) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/652576",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "The medicine made him groggy and irritable.",
+      "zh": "药让他昏昏沉沉的，脾气还很差。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/groggy",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/groggy",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "sardonic",
+    "original": {
+      "en": "his rebellion is the bitter, sardonic laughter of all great satirists",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-02086960-s · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-02086960-s",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "He distances himself from people with his nasty, sardonic laughter.",
+      "zh": "他的笑讨厌而轻蔑，让大家都疏远他了。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/sardonic",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/sardonic",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "impregnate",
+    "original": {
+      "en": "He impregnated his wife again",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-00052876-v · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-00052876-v",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "I was impregnated at a clinic but don't know who the sperm donor is.",
+      "zh": "我在診所受孕，但不知道精子捐贈者是誰。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/impregnate",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/impregnate",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "scrupulous",
+    "original": {
+      "en": "Tom is scrupulous in matters of business.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #37125 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/37125",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "He is scrupulous in his finances.",
+      "zh": "他在自己的资金方面一丝不苟。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/scrupulous",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/scrupulous",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "workaholic",
+    "original": {
+      "en": "I know that Tom is a workaholic.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #7519763 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/7519763",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "All workaholics should move to Hong Kong, where working hours average over 50 per week.",
+      "zh": "所有工作狂都应该搬到香港去，那里每周平均工作时间超过50小时。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/workaholic",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/workaholic",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "shenanigans",
+    "original": {
+      "en": "I've had enough of your shenanigans.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #4545446 (CM) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/4545446",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "Shanti and Tom are playing noisily upstairs again. They’re up to their usual shenanigans.",
+      "zh": "香蒂和湯姆又在樓上吵吵鬧鬧地玩耍。他們又在搞慣常的惡作劇。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/shenanigans",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/shenanigans",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "flabbergasted",
+    "original": {
+      "en": "Tom was flabbergasted when he heard the news.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #1092417 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/1092417",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "He was flabbergasted at how much weight he had gained.",
+      "zh": "他對體重增加的幅度感到非常吃驚。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/flabbergasted",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/flabbergasted",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "circumspect",
+    "original": {
+      "en": "physicians are now more circumspect about recommending its use",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-01904557-s · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-01904557-s",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "Being aware of the danger of upsetting her audience, she was somewhat circumspect in her comments.",
+      "zh": "她注意到可能会让观众们不快，在发表评论时较为谨慎。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/circumspect",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/circumspect",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "rambunctious",
+    "original": {
+      "en": "a social gathering that became rambunctious and out of hand",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-01670742-s · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-01670742-s",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "The kids are being especially rambunctious today.",
+      "zh": "今天孩子们闹得特别欢。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/rambunctious",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/rambunctious",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "uninitiated",
+    "original": {
+      "en": "it seemed a bizarre ceremony to uninitiated western eyes",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-00940610-s · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-00940610-s",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "His jargon-filled talk was gibberish to the uninitiated, but clear and concise to practitioners.",
+      "zh": "他的谈话充满了专业术语，对门外汉来说听着莫名其妙，但对从业者来说清晰而简练。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/uninitiated",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/uninitiated",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "fanny",
+    "original": {
+      "en": "in England ‘fanny’ is vulgar slang for female genitals",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-05522061-n · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-05522061-n",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "Children, sit down on your fannies, and eat your lunch.",
+      "zh": "孩子们，屁股坐好了，该吃午餐了。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/fanny",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/fanny",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "sunbathe",
+    "original": {
+      "en": "Some people were sunbathing, others were swimming.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #2953284 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/2953284",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "Do you think it's warm enough outside for a sunbathe?",
+      "zh": "你覺得現在外面是否暖和到可以曬日光浴？",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/sunbathe",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/sunbathe",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "perspire",
+    "original": {
+      "en": "I perspire a lot at night.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #268924 (CM) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/268924",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "I was perspiring freely after running the marathon.",
+      "zh": "跑完马拉松后，我汗流浃背。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/perspire",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/perspire",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "foment",
+    "original": {
+      "en": "His legs should be fomented",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-00035441-v · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-00035441-v",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "He was arrested for fomenting a riot; after all, it's bad enough being in a riot but starting one is much worse.",
+      "zh": "他因为煽动暴乱而被逮捕，毕竟参与暴乱已经够坏了，煽动暴乱则更甚。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/foment",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/foment",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "squeamish",
+    "original": {
+      "en": "Tom isn't the squeamish type.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #3733268 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3733268",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "He might have made a good doctor, had he not been so squeamish at the sight of blood.",
+      "zh": "如果他不像现在这样那么怕血的话，可能可以当个好医生。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/squeamish",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/squeamish",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "jibe",
+    "original": {
+      "en": "Something here doesn't jibe.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #10544517 (AlanF_US) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/10544517",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "That explanation doesn’t jibe with the facts.",
+      "zh": "那个说法和事实相悖。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/jibe",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/jibe",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "woozy",
+    "original": {
+      "en": "I feel a little woozy.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #2325971 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/2325971",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "I got off the rollercoaster feeling a bit woozy.",
+      "zh": "我下了过山车，有点晕乎乎的。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/woozy",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/woozy",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "dereliction",
+    "original": {
+      "en": "his derelictions were not really intended as crimes",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-04673440-n · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-04673440-n",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "The new soldier did not clean his cabin and was scolded for dereliction and disobedience.",
+      "zh": "新兵没有清理自己的隔间，被骂渎职，违抗命令。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/dereliction",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/dereliction",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "anticlimactic",
+    "original": {
+      "en": "everything after the discovery of the murderer was anticlimactic",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-02497584-a · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-02497584-a",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "After all the build up, the ending of the story was an anticlimactic letdown.",
+      "zh": "铺垫了那么多，结果故事的结尾令人失望透顶。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/anticlimactic",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/anticlimactic",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "truant",
+    "original": {
+      "en": "Did Tom use to play truant?",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #11931026 (sundown) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/11931026",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "He didn't graduate because he was chronically truant and didn't have enough attendances to meet the requirement.",
+      "zh": "因为他习惯性地翘课导致出席时间达不到要求，所以他没能毕业。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/truant",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/truant",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "undercooked",
+    "original": {
+      "en": "This meat is undercooked.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #9080239 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/9080239",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "I can't eat this chicken – it's undercooked.",
+      "zh": "這雞肉我吃不了——都沒煮熟。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/undercooked",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/undercooked",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "stringed",
+    "original": {
+      "en": "I play several stringed instruments.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #9199386 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/9199386",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "The violin is a stringed instrument but without frets.",
+      "zh": "小提琴是一種無品的弦樂器。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/stringed",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/stringed",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "manumission",
+    "original": {
+      "en": "he believed in the manumission of the slaves",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-01250354-n · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-01250354-n",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "replacement": {
+      "en": "The most important law of Augustus, was the lex oelia sentia, deserving of all praise, which related to the manumission of slaves.",
+      "zh": "奥古斯都最重要的法律是《艾里亞·森迪亞法》，值得一切赞扬，该法律与解放奴隶有关。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/manumission",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/manumission",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867",
+      "originalReference": "1867，John Lord，The Old Roman World: the Grandeur and Failure of Its Civilization："
+    }
+  },
+  {
+    "wordId": "flabbergast",
+    "original": {
+      "en": "Tom was flabbergasted when he heard the news.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #1092417 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/1092417",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "He was flabbergasted to find that his work had been done for him before he began.",
+      "zh": "他发现他的活在他开始做之前就已经做好了的时候目瞪口呆。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/flabbergast",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/flabbergast",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  },
+  {
+    "wordId": "flabbergast",
+    "original": {
+      "en": "My husband was so flabbergasted he dropped his car keys.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #1992178 (CM) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/1992178",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacement": {
+      "en": "Her stupidity flabbergasts me, and I have to force myself to keep a straight face while she explains her beliefs.",
+      "zh": "她的愚蠢真是惊到我了，她在解释她那些信念的时候我得憋着我的表情。",
+      "source": "中文维基词典 / Kaikki 公开双语语境",
+      "attribution": "Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://zh.wiktionary.org/wiki/flabbergast",
+      "translationSourceUrl": "https://zh.wiktionary.org/wiki/flabbergast",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceSnapshotSHA256": "9ccf1fe1abd500b6bf912fa6393756b30551f0b4cfa21ccc51449ebd72a74867"
+    }
+  }
+]

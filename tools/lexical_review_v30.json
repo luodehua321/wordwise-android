@@ -1,0 +1,215 @@
+{
+  "steal": {
+    "partOfSpeech": "vt. / vi. / n.",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/steal"
+  },
+  "filing": {
+    "partOfSpeech": "n. / v."
+  },
+  "lingering": {
+    "partOfSpeech": "adj. / v."
+  },
+  "billing": {
+    "partOfSpeech": "n. / v."
+  },
+  "marking": {
+    "partOfSpeech": "n. / v."
+  },
+  "vinyl": {
+    "partOfSpeech": "n. / adj."
+  },
+  "contrarian": {
+    "partOfSpeech": "n. / adj."
+  },
+  "irregardless": {
+    "partOfSpeech": "adv.",
+    "meaningZh": "adv. （非标准用法）不管；不顾（同 regardless）",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/irregardless"
+  },
+  "suss": {
+    "partOfSpeech": "vt. / vi.",
+    "meaningZh": "v. （非正式）弄明白；推断出（常与 out 连用）",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/suss",
+    "replaceExample": {
+      "oldEn": "The platform sussed the account after several abusive posts.",
+      "en": "She quickly sussed out the cause of the problem.",
+      "zh": "她很快弄清了问题的原因。"
+    }
+  },
+  "thirtysomething": {
+    "partOfSpeech": "adj. / n.",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/thirtysomething"
+  },
+  "soonest": {
+    "partOfSpeech": "adv.",
+    "meaningZh": "adv. 最早；最快（soon 的最高级）",
+    "reference": "https://dictionary.cambridge.org/grammar/british-grammar/comparison"
+  },
+  "issuing": {
+    "partOfSpeech": "v.",
+    "meaningZh": "v. 发行；发布；发放（issue 的现在分词）",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/issue"
+  },
+  "retrieved": {
+    "partOfSpeech": "v.",
+    "meaningZh": "v. 取回；找回；检索（retrieve 的过去式和过去分词）",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/retrieved"
+  },
+  "up": {
+    "partOfSpeech": "adv. / prep. / vt.",
+    "appendMeaning": "vt. 提高；增加"
+  },
+  "out": {
+    "partOfSpeech": "adv. / prep. / vt.",
+    "appendMeaning": "vt. 公开（秘密或某人的身份）"
+  },
+  "well": {
+    "partOfSpeech": "adv. / adj. / n. / vi.",
+    "appendMeaning": "vi. 涌出；流出"
+  },
+  "even": {
+    "partOfSpeech": "adv. / adj. / vt. / vi.",
+    "appendMeaning": "v. 使平坦；使均匀（常与 out 连用）"
+  },
+  "down": {
+    "partOfSpeech": "adj. / adv. / prep. / n. / vt.",
+    "appendMeaning": "vt. 击落；一口喝下"
+  },
+  "still": {
+    "partOfSpeech": "adv. / adj. / vt. / vi.",
+    "appendMeaning": "v. （使）平静；（使）静止"
+  },
+  "home": {
+    "partOfSpeech": "n. / adj. / adv. / vi.",
+    "appendMeaning": "vi. 返回；归巢；（与 in on 连用）瞄准"
+  },
+  "source": {
+    "partOfSpeech": "n. / vt.",
+    "appendMeaning": "vt. 寻找货源；从……获取",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/source"
+  },
+  "author": {
+    "partOfSpeech": "n. / vt.",
+    "appendMeaning": "vt. 撰写；编写"
+  },
+  "network": {
+    "partOfSpeech": "n. / vi. / vt.",
+    "appendMeaning": "v. 建立人际关系网；联网",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/network"
+  },
+  "distance": {
+    "partOfSpeech": "n. / vt.",
+    "appendMeaning": "vt. 使疏远；使与……保持距离",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/distance"
+  },
+  "bank": {
+    "partOfSpeech": "n. / vt. / vi.",
+    "appendMeaning": "v. 将钱存入银行；经营银行业务"
+  },
+  "bike": {
+    "partOfSpeech": "n. / vi.",
+    "appendMeaning": "vi. 骑自行车"
+  },
+  "weekend": {
+    "partOfSpeech": "n. / vi.",
+    "appendMeaning": "vi. 度周末"
+  },
+  "lunch": {
+    "partOfSpeech": "n. / vi.",
+    "appendMeaning": "vi. 吃午饭"
+  },
+  "vacation": {
+    "partOfSpeech": "n. / vi.",
+    "appendMeaning": "vi. 度假"
+  },
+  "better": {
+    "partOfSpeech": "adj. / adv. / vt.",
+    "appendMeaning": "vt. 改善；超过"
+  },
+  "wrong": {
+    "partOfSpeech": "adj. / adv. / n. / vt.",
+    "appendMeaning": "n. 错事；不公正行为\nvt. 冤枉；对……不公"
+  },
+  "round": {
+    "partOfSpeech": "adj. / n. / prep. / vt. / vi.",
+    "appendMeaning": "v. （使）变圆；绕过；四舍五入"
+  },
+  "yellow": {
+    "partOfSpeech": "n. / adj. / vi. / vt.",
+    "appendMeaning": "v. （使）变黄"
+  },
+  "fruit": {
+    "partOfSpeech": "n. / vi.",
+    "appendMeaning": "vi. 结果实"
+  },
+  "belt": {
+    "partOfSpeech": "n. / vt.",
+    "appendMeaning": "vt. 用带子系住；猛击"
+  },
+  "beach": {
+    "partOfSpeech": "n. / vt. / vi.",
+    "appendMeaning": "v. （使船）搁浅；将船拖上岸"
+  },
+  "pepper": {
+    "partOfSpeech": "n. / vt.",
+    "appendMeaning": "vt. 撒胡椒粉于；密集地撒布"
+  },
+  "dish": {
+    "partOfSpeech": "n. / vt.",
+    "appendMeaning": "vt. 盛（食物）；分发（常与 out 连用）"
+  },
+  "muscle": {
+    "partOfSpeech": "n. / vt. / vi.",
+    "appendMeaning": "v. 用力推动；挤入"
+  },
+  "gas": {
+    "partOfSpeech": "n. / vt.",
+    "appendMeaning": "vt. 以气体处理；（美）给……加油"
+  },
+  "crew": {
+    "partOfSpeech": "n. / vt. / vi.",
+    "appendMeaning": "v. 充当（船、飞机等的）工作人员；为……配备工作人员"
+  },
+  "baby": {
+    "partOfSpeech": "n. / vt.",
+    "appendMeaning": "vt. 过度照顾；娇惯"
+  },
+  "factor": {
+    "partOfSpeech": "n. / vt.",
+    "appendMeaning": "vt. 把……因素考虑进去（常与 in 连用）；分解因式"
+  },
+  "evidence": {
+    "partOfSpeech": "n. / vt.",
+    "appendMeaning": "vt. 表明；证明（较正式）"
+  },
+  "appropriate": {
+    "partOfSpeech": "adj. / vt.",
+    "appendMeaning": "vt. 挪用；拨（款）作专用",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/appropriate"
+  },
+  "bonk": {
+    "partOfSpeech": "n. / vt. / vi.",
+    "meaningZh": "n. （轻轻的）一击；（英，非正式）性交；（运动中）体力耗尽\nv. 轻击；（英，非正式）性交；（运动中）体力耗尽",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/bonk"
+  },
+  "improv": {
+    "partOfSpeech": "n.",
+    "meaningZh": "n. （非正式）即兴表演（也可作定语）",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/improv"
+  },
+  "maglev": {
+    "partOfSpeech": "n.",
+    "meaningZh": "n. 磁悬浮；磁悬浮交通系统或列车（也可作定语）",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/maglev"
+  },
+  "screenwriting": {
+    "partOfSpeech": "n.",
+    "meaningZh": "n. 电影或电视剧本创作；编剧工作（也可作定语）",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/screenwriting"
+  },
+  "vroom": {
+    "partOfSpeech": "interj. / n. / v.",
+    "meaningZh": "interj. （模仿发动机高速运转）嗡；呜\nn. 发动机的轰鸣声\nv. 发出轰鸣声；呼啸着行驶",
+    "reference": "https://dictionary.cambridge.org/dictionary/english/vroom"
+  }
+}

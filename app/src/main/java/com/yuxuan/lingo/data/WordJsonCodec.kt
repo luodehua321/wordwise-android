@@ -10,7 +10,6 @@ import com.yuxuan.lingo.domain.WordForm
 import android.util.JsonReader
 import android.util.JsonToken
 import java.io.Reader
-import java.io.DataInputStream
 import java.io.FilterInputStream
 import java.io.InputStream
 import java.io.IOException
@@ -19,42 +18,152 @@ import java.security.MessageDigest
 import org.json.JSONArray
 import org.json.JSONObject
 
+internal data class PreparedVocabularyBundle(
+    val words: List<Word>,
+    val byId: Map<String, Word>,
+    val supplementalPronunciations: Map<String, Pair<String, String>>,
+)
+
 /** The packaged public-data vocabulary is validated before its atomic first-run import. */
 internal object WordJsonCodec {
-    /** Complete build-time cache; no JSON trees or database CursorWindows on the hot path. */
-    fun readPreparedVocabulary(input: InputStream, sourceHash: String, expectedCount: Int): List<Word> {
+    private val HEX_CHARS = "0123456789abcdef".toCharArray()
+
+    /** Complete build-time unified cache (LINGOV06): words, headword flags, and supplemental IPAs in one pass. */
+    fun readPreparedBundle(
+        input: InputStream,
+        sourceHash: String,
+        expectedCount: Int,
+        inflections: Set<String>? = null,
+    ): PreparedVocabularyBundle {
         val data = VocabularyInput(input)
         val magic = ByteArray(8).also(data::readFully)
-        require(magic.contentEquals("LINGOV04".toByteArray(Charsets.US_ASCII))) { "词库缓存版本错误" }
+        require(magic.contentEquals("LINGOV06".toByteArray(Charsets.US_ASCII))) { "词库缓存版本错误" }
         require(data.rawString() == sourceHash) { "词库缓存来源错误" }
         val count = data.readInt()
         require(count == expectedCount && count in 1..100_000) { "词库缓存数量错误" }
         data.readStringTable()
-        val ids = HashSet<String>(count)
-        val words = List(count) {
-            Word(
-                id = data.string(), word = data.string(), pronunciationUs = data.string(),
-                partOfSpeech = data.string(), meaningZh = data.string(),
-                difficulty = data.readInt(), rank = data.readInt(),
-                examples = data.items { Example(string(), string(), string(), string()) },
-                collocations = data.items { Collocation(string(), string()) },
-                derivatives = data.items { Derivative(string(), string()) },
-                confusables = data.items { Confusable(string(), string(), string()) },
-                wordForms = data.items { WordForm(string(), string()) },
-                synonyms = data.items { Synonym(string(), string(), string()) },
-                pronunciationUk = data.string(),
-            ).also { word ->
-                require(ids.add(word.id) && word.id == word.word && word.id.isNotBlank()) { "词库缓存单词错误" }
-                require(word.difficulty in 1..10 && word.meaningZh.isNotBlank()) { "词库缓存内容错误" }
+        val byId = HashMap<String, Word>(count * 4 / 3 + 1)
+        val words = ArrayList<Word>(count)
+        repeat(count) {
+            val id = data.string()
+            val wordText = data.string()
+            val pronUs = data.string()
+            val pos = data.string()
+            val meaning = data.string()
+            val difficulty = data.readInt()
+            val rank = data.readInt()
+            val examples = data.items { Example(string(), string()) }
+            val collocations = data.items { Collocation(string(), string()) }
+            val derivatives = data.items { Derivative(string(), string()) }
+            val confusables = data.items { Confusable(string(), string(), string()) }
+            val wordForms = data.items { WordForm(string(), string()) }
+            val synonyms = data.items { Synonym(string(), string(), string()) }
+            val pronUk = data.string()
+            val headwordFlag = data.readUnsignedByte()
+            require(headwordFlag == 0 || headwordFlag == 1) { "词库缓存词头标记错误" }
+            val word = Word(
+                id = id, word = wordText, pronunciationUs = pronUs,
+                partOfSpeech = pos, meaningZh = meaning,
+                difficulty = difficulty, rank = rank,
+                examples = examples, collocations = collocations,
+                derivatives = derivatives, confusables = confusables,
+                wordForms = wordForms, synonyms = synonyms,
+                pronunciationUk = pronUk,
+                studyHeadword = if (inflections != null) id !in inflections else headwordFlag == 1,
+            )
+            require(word.id == word.word && word.id.isNotBlank() && byId.put(word.id, word) == null) { "词库缓存单词错误" }
+            require(word.difficulty in 1..10 && word.meaningZh.isNotBlank()) { "词库缓存内容错误" }
+            words.add(word)
+        }
+        val suppCount = data.readInt()
+        require(suppCount in 0..100_000) { "词库补充音标数量错误" }
+        val supplemental: Map<String, Pair<String, String>> = if (suppCount == 0) {
+            emptyMap()
+        } else {
+            HashMap<String, Pair<String, String>>(suppCount * 4 / 3 + 1).also { map ->
+                repeat(suppCount) {
+                    val spelling = data.string()
+                    val us = data.string()
+                    val uk = data.string()
+                    require(spelling.isNotBlank() && map.put(spelling, us to uk) == null) { "词库补充音标错误" }
+                }
             }
         }
-        require(data.read() == -1) { "词库缓存包含多余数据" }
-        return words
+        require(data.isEof()) { "词库缓存包含多余数据" }
+        return PreparedVocabularyBundle(words, byId, supplemental)
     }
 
-    private class VocabularyInput(input: InputStream) : DataInputStream(input) {
+    fun readPreparedVocabulary(
+        input: InputStream,
+        sourceHash: String,
+        expectedCount: Int,
+        inflections: Set<String>? = null,
+    ): List<Word> = readPreparedBundle(input, sourceHash, expectedCount, inflections).words
+
+    private class VocabularyInput(private val input: InputStream) {
+        private val buffer = ByteArray(65_536)
+        private var pos = 0
+        private var limit = 0
         private var scratch = ByteArray(1024)
         private lateinit var strings: Array<String>
+
+        private fun ensureAvailable(needed: Int) {
+            if (limit - pos >= needed) return
+            val remaining = limit - pos
+            if (remaining > 0) System.arraycopy(buffer, pos, buffer, 0, remaining)
+            pos = 0
+            limit = remaining
+            while (limit < needed) {
+                val read = input.read(buffer, limit, buffer.size - limit)
+                if (read == -1) throw java.io.EOFException("Unexpected end of vocabulary stream")
+                limit += read
+            }
+        }
+
+        fun isEof(): Boolean {
+            if (pos < limit) return false
+            return input.read() == -1
+        }
+
+        fun readUnsignedByte(): Int {
+            ensureAvailable(1)
+            return buffer[pos++].toInt() and 0xFF
+        }
+
+        fun readInt(): Int {
+            ensureAvailable(4)
+            val b0 = buffer[pos].toInt() and 0xFF
+            val b1 = buffer[pos + 1].toInt() and 0xFF
+            val b2 = buffer[pos + 2].toInt() and 0xFF
+            val b3 = buffer[pos + 3].toInt() and 0xFF
+            pos += 4
+            return (b0 shl 24) or (b1 shl 16) or (b2 shl 8) or b3
+        }
+
+        fun readFully(target: ByteArray, offset: Int = 0, length: Int = target.size) {
+            var out = offset
+            var remaining = length
+            while (remaining > 0) {
+                val available = limit - pos
+                if (available > 0) {
+                    val chunk = minOf(available, remaining)
+                    System.arraycopy(buffer, pos, target, out, chunk)
+                    pos += chunk
+                    out += chunk
+                    remaining -= chunk
+                } else if (remaining >= buffer.size) {
+                    val read = input.read(target, out, remaining)
+                    if (read == -1) throw java.io.EOFException("Unexpected end of vocabulary stream")
+                    out += read
+                    remaining -= read
+                } else {
+                    pos = 0
+                    val read = input.read(buffer, 0, buffer.size)
+                    if (read == -1) throw java.io.EOFException("Unexpected end of vocabulary stream")
+                    limit = read
+                }
+            }
+        }
 
         fun readStringTable() {
             val count = readInt()
@@ -72,15 +181,23 @@ internal object WordJsonCodec {
             val length = readInt()
             require(length in 0..1_048_576) { "词库缓存字符串长度错误" }
             if (length == 0) return ""
+            if (pos + length <= limit) {
+                val result = String(buffer, pos, length, Charsets.UTF_8)
+                pos += length
+                return result
+            }
             if (scratch.size < length) scratch = ByteArray(length)
             readFully(scratch, 0, length)
             return String(scratch, 0, length, Charsets.UTF_8)
         }
 
-        fun <T> items(readItem: VocabularyInput.() -> T): List<T> {
+        inline fun <T> items(readItem: VocabularyInput.() -> T): List<T> {
             val count = readInt()
-            require(count in 0..10_000) { "词库缓存列表长度错误" }
-            return List(count) { readItem() }
+            if (count == 0) return emptyList()
+            require(count in 1..10_000) { "词库缓存列表长度错误" }
+            val result = ArrayList<T>(count)
+            repeat(count) { result.add(readItem()) }
+            return result
         }
     }
 
@@ -91,25 +208,19 @@ internal object WordJsonCodec {
             private var verified = false
             private fun verify() {
                 if (verified) return
-                val hash = digest.digest().joinToString("") { "%02x".format(it) }
-                if (hash != expectedHash) throw IOException("预编译词库校验失败")
+                val bytes = digest.digest()
+                val chars = CharArray(bytes.size * 2)
+                for (i in bytes.indices) {
+                    val v = bytes[i].toInt() and 0xFF
+                    chars[i * 2] = HEX_CHARS[v ushr 4]
+                    chars[i * 2 + 1] = HEX_CHARS[v and 0x0F]
+                }
+                if (!String(chars).equals(expectedHash, ignoreCase = false)) throw IOException("预编译词库校验失败")
                 verified = true
             }
             override fun read(): Int = super.read().also { if (it == -1) verify() }
             override fun read(buffer: ByteArray, offset: Int, length: Int): Int =
                 `in`.read(buffer, offset, length).also { if (it == -1) verify() }
-        }
-    }
-
-    fun parseVocabulary(json: String): List<WordEntity> {
-        val array = JSONArray(json)
-        require(array.length() > 0) { "内置词库为空" }
-        val ids = HashSet<String>()
-        return List(array.length()) { index ->
-            val payload = array.getJSONObject(index)
-            val word = decode(payload)
-            require(ids.add(word.id)) { "词库包含重复单词：${word.id}" }
-            WordEntity(word.id, word.difficulty, word.rank, payload.toString())
         }
     }
 
@@ -148,7 +259,7 @@ internal object WordJsonCodec {
             val payload = readValue(json) as JSONObject
             val word = decode(payload)
             require(ids.add(word.id)) { "词库包含重复单词：${word.id}" }
-            yield(WordEntity(word.id, word.difficulty, word.rank, payload.toString()))
+            yield(WordEntity(word.id, word.difficulty, word.rank, encode(word)))
         }
         json.endArray()
         require(ids.isNotEmpty()) { "内置词库为空" }
@@ -169,11 +280,47 @@ internal object WordJsonCodec {
         JsonToken.STRING -> reader.nextString()
         JsonToken.NUMBER -> reader.nextString().let { it.toLongOrNull() ?: it.toDouble() }
         JsonToken.BOOLEAN -> reader.nextBoolean()
-        JsonToken.NULL -> { reader.nextNull(); JSONObject.NULL }
+        JsonToken.NULL -> {
+            reader.nextNull()
+            JSONObject.NULL
+        }
         else -> error("无效词库 JSON")
     }
 
     fun decode(payload: String): Word = decode(JSONObject(payload))
+
+    /** Recovery import stores learning fields only; empty optional fields are omitted. */
+    fun encode(word: Word): String = JSONObject().apply {
+        put("id", word.id)
+        put("word", word.word)
+        put("pronunciationUs", word.pronunciationUs)
+        if (word.pronunciationUk.isNotEmpty()) put("pronunciationUk", word.pronunciationUk)
+        if (!word.studyHeadword) put("studyHeadword", false)
+        put("partOfSpeech", word.partOfSpeech)
+        put("meaningZh", word.meaningZh)
+        put("difficulty", word.difficulty)
+        put("rank", word.rank)
+        fun rows(values: List<JSONObject>) = JSONArray().apply { values.forEach { put(it) } }
+        fun row(vararg fields: Pair<String, String>) = JSONObject().apply { fields.forEach { put(it.first, it.second) } }
+        if (word.examples.isNotEmpty()) put("examples", rows(word.examples.map { row("en" to it.en, "zh" to it.zh) }))
+        if (word.collocations.isNotEmpty()) put("collocations", rows(word.collocations.map { row("en" to it.en, "zh" to it.zh) }))
+        if (word.derivatives.isNotEmpty()) put("derivatives", rows(word.derivatives.map { row("word" to it.word, "meaningZh" to it.meaningZh) }))
+        if (word.confusables.isNotEmpty()) {
+            put("confusables", rows(word.confusables.map {
+                row("word" to it.word, "meaningZh" to it.meaningZh, "note" to it.note)
+            }))
+        }
+        if (word.wordForms.isNotEmpty()) put("wordForms", rows(word.wordForms.map { row("word" to it.form, "meaningZh" to it.label) }))
+        if (word.synonyms.isNotEmpty()) {
+            put("synonyms", rows(word.synonyms.map {
+                JSONObject().apply {
+                    put("word", it.word)
+                    put("meaningZh", it.meaningZh)
+                    if (it.senseEn.isNotEmpty()) put("senseEn", it.senseEn)
+                }
+            }))
+        }
+    }.toString()
 
     private fun decode(value: JSONObject): Word {
         val spelling = value.getString("word").trim()
@@ -206,8 +353,11 @@ internal object WordJsonCodec {
             wordForms = value.optJSONArray("wordForms").objects {
                 WordForm(it.getString("word"), it.getString("meaningZh"))
             },
-            synonyms = value.optJSONArray("synonyms").objects { Synonym(it.getString("word"),it.getString("meaningZh"),it.optString("senseEn")) },
+            synonyms = value.optJSONArray("synonyms").objects {
+                Synonym(it.getString("word"), it.getString("meaningZh"), it.optString("senseEn"))
+            },
             pronunciationUk = value.optString("pronunciationUk", ""),
+            studyHeadword = value.optBoolean("studyHeadword", true),
         )
     }
 

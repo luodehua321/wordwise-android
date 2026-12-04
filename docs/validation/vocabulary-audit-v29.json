@@ -1,0 +1,4173 @@
+{
+  "statistics": {
+    "words": 28167,
+    "missingBritishIpa": 862,
+    "wordsWithoutExamples": 4668,
+    "examples": 42022,
+    "untranslatedExamples": 2840
+  },
+  "applied": {
+    "removedWordForms": 81,
+    "translationFixes": 2,
+    "confusableFixes": 22,
+    "pronunciationFixes": 3,
+    "addedWordForms": 5,
+    "formLabelFixes": 2
+  },
+  "candidateCounts": {
+    "similarExamples": 454,
+    "negationCandidates": 34,
+    "homophoneCandidates": 42,
+    "unusualSelfForms": 0,
+    "invalidFields": 0
+  },
+  "candidates": {
+    "similarExamples": [
+      {
+        "word": "same",
+        "score": 0.789,
+        "examples": [
+          "Tom and I are both on the same team.",
+          "Tom and I were born in the same city."
+        ]
+      },
+      {
+        "word": "foot",
+        "score": 0.857,
+        "examples": [
+          "Her house is at the foot of a mountain.",
+          "The church is at the foot of a mountain."
+        ]
+      },
+      {
+        "word": "rate",
+        "score": 0.852,
+        "examples": [
+          "What is the exchange rate?",
+          "What's the exchange rate today?"
+        ]
+      },
+      {
+        "word": "free",
+        "score": 0.85,
+        "examples": [
+          "What do you like doing in your free time?",
+          "What do you usually do in your free time?"
+        ]
+      },
+      {
+        "word": "whose",
+        "score": 0.867,
+        "examples": [
+          "I have a friend whose father is a teacher.",
+          "I have a friend whose father is a magician."
+        ]
+      },
+      {
+        "word": "opportunity",
+        "score": 0.81,
+        "examples": [
+          "You should make good use of this opportunity.",
+          "He made good use of the opportunity."
+        ]
+      },
+      {
+        "word": "represent",
+        "score": 0.822,
+        "examples": [
+          "The blue lines on the map represent rivers.",
+          "The red lines on the map represent railway lines."
+        ]
+      },
+      {
+        "word": "finish",
+        "score": 0.789,
+        "examples": [
+          "I want to finish the work on my own.",
+          "She managed to finish the work on her own."
+        ]
+      },
+      {
+        "word": "employee",
+        "score": 0.874,
+        "examples": [
+          "She's not a full-time employee of this company.",
+          "She's not a regular employee of this company."
+        ]
+      },
+      {
+        "word": "politics",
+        "score": 0.8,
+        "examples": [
+          "He has no interest in politics.",
+          "Are you interested in politics?"
+        ]
+      },
+      {
+        "word": "necessary",
+        "score": 0.854,
+        "examples": [
+          "It is necessary for you to go there immediately.",
+          "It is necessary for you to go there."
+        ]
+      },
+      {
+        "word": "beat",
+        "score": 0.898,
+        "examples": [
+          "Don't beat about the bush.",
+          "Don't beat around the bush."
+        ]
+      },
+      {
+        "word": "stare",
+        "score": 0.806,
+        "examples": [
+          "It is rude to stare at someone.",
+          "It is rude to stare at strangers."
+        ]
+      },
+      {
+        "word": "achieve",
+        "score": 0.824,
+        "examples": [
+          "Practice helps you achieve your goals.",
+          "Regular practice will help you achieve your goal."
+        ]
+      },
+      {
+        "word": "conversation",
+        "score": 0.783,
+        "examples": [
+          "An old man broke into our conversation.",
+          "He broke in on our conversation."
+        ]
+      },
+      {
+        "word": "possibility",
+        "score": 0.789,
+        "examples": [
+          "Is there any possibility of his resigning?",
+          "There's no possibility of his coming."
+        ]
+      },
+      {
+        "word": "mountain",
+        "score": 0.857,
+        "examples": [
+          "Her house is at the foot of a mountain.",
+          "The church is at the foot of a mountain."
+        ]
+      },
+      {
+        "word": "refuse",
+        "score": 0.805,
+        "examples": [
+          "I refuse to be treated like a child.",
+          "I refuse to be treated like a slave by you."
+        ]
+      },
+      {
+        "word": "independent",
+        "score": 0.831,
+        "examples": [
+          "He is independent of his parents.",
+          "He is economically independent of his parents."
+        ]
+      },
+      {
+        "word": "unless",
+        "score": 0.831,
+        "examples": [
+          "He did not speak unless spoken to.",
+          "He never speaks unless spoken to."
+        ]
+      },
+      {
+        "word": "path",
+        "score": 0.879,
+        "examples": [
+          "There is a path through the wood.",
+          "There is a path through the fields."
+        ]
+      },
+      {
+        "word": "cross",
+        "score": 0.8,
+        "examples": [
+          "Look out for cars when you cross the road.",
+          "Watch out for cars when you cross the street."
+        ]
+      },
+      {
+        "word": "shoe",
+        "score": 0.784,
+        "examples": [
+          "Some chewing gum was stuck to the sole of Tom's shoe.",
+          "There was some chewing gum on the sole of Tom's shoe."
+        ]
+      },
+      {
+        "word": "context",
+        "score": 0.862,
+        "examples": [
+          "It depends on the context.",
+          "I think it depends on the context."
+        ]
+      },
+      {
+        "word": "relatively",
+        "score": 0.8,
+        "examples": [
+          "She speaks relatively fast.",
+          "She speaks relatively quickly."
+        ]
+      },
+      {
+        "word": "photograph",
+        "score": 0.806,
+        "examples": [
+          "Here is a photograph of my family.",
+          "He took a photograph of the family."
+        ]
+      },
+      {
+        "word": "damage",
+        "score": 0.875,
+        "examples": [
+          "The flood caused a lot of damage.",
+          "The storm caused a lot of damage."
+        ]
+      },
+      {
+        "word": "balance",
+        "score": 0.805,
+        "examples": [
+          "He lost his balance and fell off the ladder.",
+          "He lost his balance and fell off his bicycle."
+        ]
+      },
+      {
+        "word": "conclusion",
+        "score": 0.817,
+        "examples": [
+          "How do you come to that conclusion?",
+          "How did you arrive at that conclusion?"
+        ]
+      },
+      {
+        "word": "generate",
+        "score": 0.879,
+        "examples": [
+          "An electric current can generate magnetism.",
+          "An electric current can generate a magnetic field."
+        ]
+      },
+      {
+        "word": "root",
+        "score": 0.879,
+        "examples": [
+          "Money is the root of all evil.",
+          "Love of money is the root of all evil."
+        ]
+      },
+      {
+        "word": "extent",
+        "score": 0.873,
+        "examples": [
+          "I agree with what you say to some extent.",
+          "I agree with you to some extent."
+        ]
+      },
+      {
+        "word": "ourselves",
+        "score": 0.866,
+        "examples": [
+          "We enjoyed ourselves at the party.",
+          "We enjoyed ourselves at the picnic."
+        ]
+      },
+      {
+        "word": "fashion",
+        "score": 0.831,
+        "examples": [
+          "Long hair is out of fashion now.",
+          "Long skirts are out of fashion now."
+        ]
+      },
+      {
+        "word": "consist",
+        "score": 0.854,
+        "examples": [
+          "A soccer team consists of eleven players.",
+          "A football team consists of eleven players."
+        ]
+      },
+      {
+        "word": "designer",
+        "score": 0.786,
+        "examples": [
+          "She wants to be a designer.",
+          "She hopes to become a designer."
+        ]
+      },
+      {
+        "word": "assist",
+        "score": 0.783,
+        "examples": [
+          "I'll be able to assist you.",
+          "I'm here to assist you."
+        ]
+      },
+      {
+        "word": "cooperation",
+        "score": 0.845,
+        "examples": [
+          "Thank you in advance for your cooperation.",
+          "Thank you for your cooperation."
+        ]
+      },
+      {
+        "word": "cheek",
+        "score": 0.8,
+        "examples": [
+          "She kissed him on the cheek.",
+          "Tom kissed Mary on the cheek."
+        ]
+      },
+      {
+        "word": "blind",
+        "score": 0.862,
+        "examples": [
+          "The old man is blind in one eye.",
+          "The dog is blind in one eye."
+        ]
+      },
+      {
+        "word": "boundary",
+        "score": 0.826,
+        "examples": [
+          "The river forms a natural boundary between the two towns.",
+          "The river forms the boundary between the two counties."
+        ]
+      },
+      {
+        "word": "license",
+        "score": 0.837,
+        "examples": [
+          "Tom was arrested for driving without a license.",
+          "Tom was caught driving without a license."
+        ]
+      },
+      {
+        "word": "profession",
+        "score": 0.8,
+        "examples": [
+          "He is a dentist by profession.",
+          "He's a doctor by profession."
+        ]
+      },
+      {
+        "word": "fate",
+        "score": 0.788,
+        "examples": [
+          "She had to accept her fate.",
+          "She had no choice but to accept her fate."
+        ]
+      },
+      {
+        "word": "shelf",
+        "score": 0.857,
+        "examples": [
+          "He got down the book from the shelf.",
+          "He got the book down from the shelf."
+        ]
+      },
+      {
+        "word": "overlook",
+        "score": 0.881,
+        "examples": [
+          "This kind of mistake is easy to overlook.",
+          "These kinds of mistakes are easy to overlook."
+        ]
+      },
+      {
+        "word": "hungry",
+        "score": 0.794,
+        "examples": [
+          "When I got home, I was very hungry.",
+          "When I came home, I felt very hungry."
+        ]
+      },
+      {
+        "word": "odds",
+        "score": 0.789,
+        "examples": [
+          "The drawer is stuffed full of odds and ends.",
+          "The room is full of odds and ends."
+        ]
+      },
+      {
+        "word": "prescription",
+        "score": 0.895,
+        "examples": [
+          "You cannot purchase this medicine without a prescription.",
+          "You can't buy this medicine without a prescription."
+        ]
+      },
+      {
+        "word": "gallery",
+        "score": 0.878,
+        "examples": [
+          "When was the last time you visited an art gallery?",
+          "When was the last time you went to an art gallery?"
+        ]
+      },
+      {
+        "word": "interrupt",
+        "score": 0.833,
+        "examples": [
+          "I didn't mean to interrupt you.",
+          "Sorry, I didn't mean to interrupt."
+        ]
+      },
+      {
+        "word": "corridor",
+        "score": 0.835,
+        "examples": [
+          "Her office is at the end of the corridor.",
+          "Your room is at the end of the corridor."
+        ]
+      },
+      {
+        "word": "overwhelming",
+        "score": 0.82,
+        "examples": [
+          "The proposal was approved by an overwhelming majority.",
+          "The bill was passed by an overwhelming majority."
+        ]
+      },
+      {
+        "word": "maximum",
+        "score": 0.814,
+        "examples": [
+          "The room can hold a maximum of forty people.",
+          "The bus can carry a maximum of forty people."
+        ]
+      },
+      {
+        "word": "prosecution",
+        "score": 0.829,
+        "examples": [
+          "The prosecution presented new evidence during the trial.",
+          "The prosecution presented two witnesses during the trial."
+        ]
+      },
+      {
+        "word": "pond",
+        "score": 0.881,
+        "examples": [
+          "He threw a rock into the pond.",
+          "He threw a stone into the pond."
+        ]
+      },
+      {
+        "word": "skirt",
+        "score": 0.828,
+        "examples": [
+          "My aunt made a new skirt for me.",
+          "My aunt made me a new skirt."
+        ]
+      },
+      {
+        "word": "transmission",
+        "score": 0.886,
+        "examples": [
+          "Can you drive a manual transmission?",
+          "Can you drive a car with manual transmission?"
+        ]
+      },
+      {
+        "word": "await",
+        "score": 0.889,
+        "examples": [
+          "No one knew what awaited us.",
+          "Nobody knew what awaited us."
+        ]
+      },
+      {
+        "word": "invisible",
+        "score": 0.812,
+        "examples": [
+          "If I were invisible I wouldn't have to dress myself.",
+          "If I were invisible, I wouldn't have to wear anything."
+        ]
+      },
+      {
+        "word": "decent",
+        "score": 0.826,
+        "examples": [
+          "Tom is a decent sort of guy.",
+          "Tom is a decent guy."
+        ]
+      },
+      {
+        "word": "expertise",
+        "score": 0.788,
+        "examples": [
+          "This is not my area of expertise.",
+          "That's outside my area of expertise."
+        ]
+      },
+      {
+        "word": "peel",
+        "score": 0.816,
+        "examples": [
+          "Help me peel the potatoes.",
+          "Please peel the potatoes."
+        ]
+      },
+      {
+        "word": "toilet",
+        "score": 0.885,
+        "examples": [
+          "I have to go to the toilet.",
+          "I need to go to the toilet."
+        ]
+      },
+      {
+        "word": "grin",
+        "score": 0.882,
+        "examples": [
+          "I stifled a grin.",
+          "Tom stifled a grin."
+        ]
+      },
+      {
+        "word": "tumor",
+        "score": 0.842,
+        "examples": [
+          "The tumor seems to be benign.",
+          "The tumor proved to be benign."
+        ]
+      },
+      {
+        "word": "instantly",
+        "score": 0.861,
+        "examples": [
+          "He was hit by a car and died instantly.",
+          "Tom was hit by a truck and died instantly."
+        ]
+      },
+      {
+        "word": "patience",
+        "score": 0.824,
+        "examples": [
+          "Mastering a foreign language involves a lot of patience.",
+          "Mastering a foreign language calls for patience."
+        ]
+      },
+      {
+        "word": "fascinating",
+        "score": 0.893,
+        "examples": [
+          "It was a fascinating story.",
+          "It was a fascinating discovery."
+        ]
+      },
+      {
+        "word": "bull",
+        "score": 0.877,
+        "examples": [
+          "You have to take the bull by the horns.",
+          "You must take the bull by the horns."
+        ]
+      },
+      {
+        "word": "eleven",
+        "score": 0.831,
+        "examples": [
+          "He usually went to bed at eleven.",
+          "I usually got to bed about eleven."
+        ]
+      },
+      {
+        "word": "entrepreneur",
+        "score": 0.81,
+        "examples": [
+          "Tom is an entrepreneur.",
+          "I am an entrepreneur."
+        ]
+      },
+      {
+        "word": "ambitious",
+        "score": 0.821,
+        "examples": [
+          "Both Tom and I are ambitious.",
+          "Tom and I are both ambitious."
+        ]
+      },
+      {
+        "word": "rolling",
+        "score": 0.827,
+        "examples": [
+          "\"A rolling stone gathers no moss\" is a proverb.",
+          "A rolling stone gathers no moss."
+        ]
+      },
+      {
+        "word": "spell",
+        "score": 0.875,
+        "examples": [
+          "How do you spell your last name?",
+          "How do you spell your family name?"
+        ]
+      },
+      {
+        "word": "lion",
+        "score": 0.853,
+        "examples": [
+          "The lion is the king of the beasts.",
+          "The lion is the king of the jungle."
+        ]
+      },
+      {
+        "word": "anonymous",
+        "score": 0.788,
+        "examples": [
+          "You want to remain anonymous.",
+          "Tom said he wanted to remain anonymous."
+        ]
+      },
+      {
+        "word": "punch",
+        "score": 0.889,
+        "examples": [
+          "I want to punch you in the face.",
+          "I want to punch you in your face."
+        ]
+      },
+      {
+        "word": "icon",
+        "score": 0.817,
+        "examples": [
+          "To edit a sentence, click on the pencil icon.",
+          "To adopt a sentence, click on the white person icon."
+        ]
+      },
+      {
+        "word": "sack",
+        "score": 0.826,
+        "examples": [
+          "I need to hit the sack.",
+          "It's time to hit the sack."
+        ]
+      },
+      {
+        "word": "genre",
+        "score": 0.825,
+        "examples": [
+          "Historical novels are a popular genre of literature.",
+          "Historical novels are a popular literary genre."
+        ]
+      },
+      {
+        "word": "pat",
+        "score": 0.871,
+        "examples": [
+          "She patted her son on the shoulder.",
+          "He patted me on the shoulder."
+        ]
+      },
+      {
+        "word": "spare",
+        "score": 0.854,
+        "examples": [
+          "What do you like doing in your spare time?",
+          "What do you usually do in your spare time?"
+        ]
+      },
+      {
+        "word": "regret",
+        "score": 0.87,
+        "examples": [
+          "He will regret it sooner or later.",
+          "Tom will regret that sooner or later."
+        ]
+      },
+      {
+        "word": "blink",
+        "score": 0.812,
+        "examples": [
+          "He left in the blink of an eye.",
+          "It happened in the blink of an eye."
+        ]
+      },
+      {
+        "word": "tolerance",
+        "score": 0.889,
+        "examples": [
+          "I have a low tolerance for pain.",
+          "Tom has a low tolerance for pain."
+        ]
+      },
+      {
+        "word": "rental",
+        "score": 0.833,
+        "examples": [
+          "This is a rental car.",
+          "It's a rental car."
+        ]
+      },
+      {
+        "word": "warmth",
+        "score": 0.789,
+        "examples": [
+          "I can remember the warmth of her hands.",
+          "I remember the warmth of his arms."
+        ]
+      },
+      {
+        "word": "consecutive",
+        "score": 0.841,
+        "examples": [
+          "It snowed for ten consecutive days.",
+          "It rained for five consecutive days."
+        ]
+      },
+      {
+        "word": "lighting",
+        "score": 0.875,
+        "examples": [
+          "Tom is lighting the candle with a match.",
+          "Tom is lighting the candle with a lighter."
+        ]
+      },
+      {
+        "word": "honestly",
+        "score": 0.842,
+        "examples": [
+          "Do you honestly think Tom would do that?",
+          "Did you honestly think Tom would come?"
+        ]
+      },
+      {
+        "word": "sustainable",
+        "score": 0.929,
+        "examples": [
+          "The city is investing in sustainable transport.",
+          "The city is investing in sustainable public transport."
+        ]
+      },
+      {
+        "word": "devil",
+        "score": 0.787,
+        "examples": [
+          "The man sold his soul to the devil.",
+          "I sold my soul to the devil."
+        ]
+      },
+      {
+        "word": "dictate",
+        "score": 0.854,
+        "examples": [
+          "Tom dictated a letter to his secretary.",
+          "He dictated several letters to his secretary."
+        ]
+      },
+      {
+        "word": "bizarre",
+        "score": 0.821,
+        "examples": [
+          "What a bizarre tale!",
+          "What a bizarre story!"
+        ]
+      },
+      {
+        "word": "skeptical",
+        "score": 0.928,
+        "examples": [
+          "I admit that I was skeptical at first.",
+          "I admit I was skeptical at first."
+        ]
+      },
+      {
+        "word": "intensive",
+        "score": 0.889,
+        "examples": [
+          "Tom is still in intensive care.",
+          "Tom is in intensive care."
+        ]
+      },
+      {
+        "word": "worm",
+        "score": 0.881,
+        "examples": [
+          "The early bird gets the worm.",
+          "The early bird catches the worm."
+        ]
+      },
+      {
+        "word": "concession",
+        "score": 0.943,
+        "examples": [
+          "We had to make concessions.",
+          "We have to make concessions."
+        ]
+      },
+      {
+        "word": "restoration",
+        "score": 0.919,
+        "examples": [
+          "The museum is closed for restoration.",
+          "The museum is closing for restorations."
+        ]
+      },
+      {
+        "word": "suspension",
+        "score": 0.846,
+        "examples": [
+          "Bad weather caused the suspension of ferry services.",
+          "The storm caused the suspension of all ferry services."
+        ]
+      },
+      {
+        "word": "hover",
+        "score": 0.817,
+        "examples": [
+          "Tom is hovering between life and death.",
+          "He hovered between life and death."
+        ]
+      },
+      {
+        "word": "cowboy",
+        "score": 0.867,
+        "examples": [
+          "Tom often wears cowboy boots and a cowboy hat.",
+          "Tom wore cowboy boots and a cowboy hat."
+        ]
+      },
+      {
+        "word": "prosperity",
+        "score": 0.872,
+        "examples": [
+          "The prosperity of a country depends upon its citizens.",
+          "The prosperity of a country depends more or less on its citizens."
+        ]
+      },
+      {
+        "word": "breakdown",
+        "score": 0.894,
+        "examples": [
+          "She is on the verge of a nervous breakdown.",
+          "Tom was on the verge of a nervous breakdown."
+        ]
+      },
+      {
+        "word": "healing",
+        "score": 0.8,
+        "examples": [
+          "The wound on my leg is healing.",
+          "The wound is healing."
+        ]
+      },
+      {
+        "word": "explicitly",
+        "score": 0.88,
+        "examples": [
+          "I explicitly told Tom not to do that.",
+          "Tom explicitly told Mary not to do that."
+        ]
+      },
+      {
+        "word": "dinosaur",
+        "score": 0.786,
+        "examples": [
+          "Dinosaurs died out a very long time ago.",
+          "Dinosaurs became extinct a very long time ago."
+        ]
+      },
+      {
+        "word": "winning",
+        "score": 0.783,
+        "examples": [
+          "There is little chance of his winning.",
+          "We have little chance of winning."
+        ]
+      },
+      {
+        "word": "discard",
+        "score": 0.783,
+        "examples": [
+          "His plan was discarded.",
+          "The plans were discarded."
+        ]
+      },
+      {
+        "word": "restraint",
+        "score": 0.8,
+        "examples": [
+          "I admire your restraint.",
+          "I appreciate your restraint."
+        ]
+      },
+      {
+        "word": "environmentalist",
+        "score": 0.902,
+        "examples": [
+          "He is an environmentalist.",
+          "Tom is an environmentalist."
+        ]
+      },
+      {
+        "word": "contradiction",
+        "score": 0.842,
+        "examples": [
+          "I see no contradiction here.",
+          "Is there a contradiction there?"
+        ]
+      },
+      {
+        "word": "rattle",
+        "score": 0.831,
+        "examples": [
+          "The baby was playing with a rattle.",
+          "The baby was shaking the rattle."
+        ]
+      },
+      {
+        "word": "shatter",
+        "score": 0.783,
+        "examples": [
+          "The vase was shattered.",
+          "The mirror was shattered."
+        ]
+      },
+      {
+        "word": "optical",
+        "score": 0.88,
+        "examples": [
+          "This is an optical illusion.",
+          "It's an optical illusion."
+        ]
+      },
+      {
+        "word": "fourteen",
+        "score": 0.884,
+        "examples": [
+          "My father died of a subarachnoid hemorrhage when I was fourteen.",
+          "I lost my father to a subarachnoid haemorrhage when I was fourteen."
+        ]
+      },
+      {
+        "word": "ambulance",
+        "score": 0.818,
+        "examples": [
+          "Do you need an ambulance?",
+          "We need an ambulance."
+        ]
+      },
+      {
+        "word": "modification",
+        "score": 0.863,
+        "examples": [
+          "I made a few modifications.",
+          "I made some modifications."
+        ]
+      },
+      {
+        "word": "renew",
+        "score": 0.889,
+        "examples": [
+          "I have to renew my passport.",
+          "I need to renew my passport."
+        ]
+      },
+      {
+        "word": "furious",
+        "score": 0.851,
+        "examples": [
+          "When Tom found out about that, he was furious.",
+          "When Tom found out the truth, he was furious."
+        ]
+      },
+      {
+        "word": "physicist",
+        "score": 0.81,
+        "examples": [
+          "His father is a physicist.",
+          "He is a physicist."
+        ]
+      },
+      {
+        "word": "goodbye",
+        "score": 0.879,
+        "examples": [
+          "He left the house without so much as saying goodbye.",
+          "He left the house without saying goodbye."
+        ]
+      },
+      {
+        "word": "magical",
+        "score": 0.864,
+        "examples": [
+          "It was a magical time.",
+          "It was a magical moment."
+        ]
+      },
+      {
+        "word": "evenly",
+        "score": 0.807,
+        "examples": [
+          "The money will probably be split evenly between those two.",
+          "Apparently, the money will be split evenly between the two."
+        ]
+      },
+      {
+        "word": "eternal",
+        "score": 0.876,
+        "examples": [
+          "Do you believe in eternal life after death?",
+          "Some people believe in eternal life after death."
+        ]
+      },
+      {
+        "word": "confused",
+        "score": 0.865,
+        "examples": [
+          "I was very confused by his questions.",
+          "I was awfully confused by his question."
+        ]
+      },
+      {
+        "word": "independently",
+        "score": 0.8,
+        "examples": [
+          "The students completed the task independently.",
+          "The students solved the problem independently."
+        ]
+      },
+      {
+        "word": "millennium",
+        "score": 0.892,
+        "examples": [
+          "A millennium comprises ten centuries.",
+          "A millennium is ten centuries."
+        ]
+      },
+      {
+        "word": "obey",
+        "score": 0.792,
+        "examples": [
+          "We ought to obey the law.",
+          "You have to obey the law."
+        ]
+      },
+      {
+        "word": "thoughtful",
+        "score": 0.781,
+        "examples": [
+          "He is a very thoughtful person.",
+          "She is very thoughtful and patient."
+        ]
+      },
+      {
+        "word": "loudly",
+        "score": 0.866,
+        "examples": [
+          "He was snoring loudly while he slept.",
+          "He snored loudly while he slept."
+        ]
+      },
+      {
+        "word": "stabilize",
+        "score": 0.793,
+        "examples": [
+          "The authorities are striving in vain to stabilize the currency.",
+          "The authorities managed to stabilize the currency."
+        ]
+      },
+      {
+        "word": "harbor",
+        "score": 0.862,
+        "examples": [
+          "We saw many ships in the harbor.",
+          "There are many ships in the harbor."
+        ]
+      },
+      {
+        "word": "intersection",
+        "score": 0.923,
+        "examples": [
+          "Turn right at the next intersection.",
+          "Turn right at the intersection."
+        ]
+      },
+      {
+        "word": "armor",
+        "score": 0.865,
+        "examples": [
+          "Tom came to save Mary like a knight in shining armor.",
+          "Tom came to my rescue, like a knight in shining armor."
+        ]
+      },
+      {
+        "word": "sophomore",
+        "score": 0.833,
+        "examples": [
+          "She is a sophomore.",
+          "Tom is a sophomore."
+        ]
+      },
+      {
+        "word": "lick",
+        "score": 0.866,
+        "examples": [
+          "Kissing a smoker is like licking an ashtray.",
+          "Kissing a person who smokes is like licking an ashtray."
+        ]
+      },
+      {
+        "word": "finely",
+        "score": 0.806,
+        "examples": [
+          "Peel and finely chop the horseradish.",
+          "Peel and finely chop the onions."
+        ]
+      },
+      {
+        "word": "petition",
+        "score": 0.94,
+        "examples": [
+          "We hope that you all will sign this petition.",
+          "We hope you all will sign this petition."
+        ]
+      },
+      {
+        "word": "correction",
+        "score": 0.906,
+        "examples": [
+          "Thank you for the correction.",
+          "Thanks for the correction."
+        ]
+      },
+      {
+        "word": "broadway",
+        "score": 0.892,
+        "examples": [
+          "The musical opened on Broadway last spring.",
+          "The musical opened on Broadway last month."
+        ]
+      },
+      {
+        "word": "stool",
+        "score": 0.892,
+        "examples": [
+          "Tom sat on a stool in the corner.",
+          "Tom sat on a stool at the counter."
+        ]
+      },
+      {
+        "word": "warrant",
+        "score": 0.886,
+        "examples": [
+          "We have a warrant to search your apartment.",
+          "We have a warrant to search your home."
+        ]
+      },
+      {
+        "word": "census",
+        "score": 0.811,
+        "examples": [
+          "In the United States, there is a census every ten years.",
+          "In the United States, a census takes place every ten years."
+        ]
+      },
+      {
+        "word": "soy",
+        "score": 0.864,
+        "examples": [
+          "I need to buy some mayonnaise and soy sauce.",
+          "I have to buy mayonnaise and soy sauce."
+        ]
+      },
+      {
+        "word": "naive",
+        "score": 0.915,
+        "examples": [
+          "I'm surprised that you're so naive.",
+          "I'm surprised you're so naive."
+        ]
+      },
+      {
+        "word": "exert",
+        "score": 0.873,
+        "examples": [
+          "Don't exert yourself so much.",
+          "You don't exert yourself much."
+        ]
+      },
+      {
+        "word": "standpoint",
+        "score": 0.863,
+        "examples": [
+          "The plan makes sense from a financial standpoint.",
+          "The plan makes sense from a business standpoint."
+        ]
+      },
+      {
+        "word": "abundant",
+        "score": 0.863,
+        "examples": [
+          "The United States is abundant in natural resources.",
+          "The district is abundant in natural resources."
+        ]
+      },
+      {
+        "word": "poise",
+        "score": 0.884,
+        "examples": [
+          "He has a lot of poise.",
+          "Tom has a lot of poise."
+        ]
+      },
+      {
+        "word": "photographic",
+        "score": 0.893,
+        "examples": [
+          "He has a photographic memory.",
+          "I have a photographic memory."
+        ]
+      },
+      {
+        "word": "server",
+        "score": 0.791,
+        "examples": [
+          "The server was down.",
+          "The server is down again."
+        ]
+      },
+      {
+        "word": "acquaintance",
+        "score": 0.833,
+        "examples": [
+          "I'm very happy to make your acquaintance.",
+          "I'm glad to make your acquaintance."
+        ]
+      },
+      {
+        "word": "seasonal",
+        "score": 0.806,
+        "examples": [
+          "Do you suffer from seasonal allergies?",
+          "Do you have seasonal allergies?"
+        ]
+      },
+      {
+        "word": "sorrow",
+        "score": 0.861,
+        "examples": [
+          "No words can express her deep sorrow.",
+          "No words can relieve her deep sorrow."
+        ]
+      },
+      {
+        "word": "decisive",
+        "score": 0.927,
+        "examples": [
+          "Tom is very decisive.",
+          "Tom was very decisive."
+        ]
+      },
+      {
+        "word": "racist",
+        "score": 0.938,
+        "examples": [
+          "Tom is a racist.",
+          "Tom isn't a racist."
+        ]
+      },
+      {
+        "word": "thinker",
+        "score": 0.865,
+        "examples": [
+          "Tom is a fast thinker.",
+          "Tom is a thinker."
+        ]
+      },
+      {
+        "word": "conflicting",
+        "score": 0.867,
+        "examples": [
+          "The eyewitnesses gave conflicting accounts of what they had seen.",
+          "The witnesses gave conflicting accounts of what happened."
+        ]
+      },
+      {
+        "word": "keen",
+        "score": 0.812,
+        "examples": [
+          "Dogs have a keen sense of smell.",
+          "The dog has a very keen sense of smell."
+        ]
+      },
+      {
+        "word": "mathematical",
+        "score": 0.82,
+        "examples": [
+          "He is a mathematical genius.",
+          "Einstein was a mathematical genius."
+        ]
+      },
+      {
+        "word": "rivalry",
+        "score": 0.833,
+        "examples": [
+          "There is a friendly rivalry between the two teams.",
+          "There is a friendly rivalry between my brothers."
+        ]
+      },
+      {
+        "word": "adjacent",
+        "score": 0.783,
+        "examples": [
+          "The library is adjacent to the park.",
+          "The café is adjacent to the library."
+        ]
+      },
+      {
+        "word": "unpredictable",
+        "score": 0.93,
+        "examples": [
+          "The weather here is unpredictable.",
+          "The weather here is very unpredictable."
+        ]
+      },
+      {
+        "word": "reopen",
+        "score": 0.795,
+        "examples": [
+          "We hope that the museum will reopen soon.",
+          "We hope the road will reopen soon."
+        ]
+      },
+      {
+        "word": "siren",
+        "score": 0.824,
+        "examples": [
+          "Don't you guys hear the siren?",
+          "Can't you hear the siren?"
+        ]
+      },
+      {
+        "word": "scarce",
+        "score": 0.915,
+        "examples": [
+          "Oil is scarce in this country.",
+          "Rain is scarce in this country."
+        ]
+      },
+      {
+        "word": "paradox",
+        "score": 0.889,
+        "examples": [
+          "This is a paradox.",
+          "This is the paradox."
+        ]
+      },
+      {
+        "word": "laborer",
+        "score": 0.837,
+        "examples": [
+          "He worked as a laborer on a building site.",
+          "He worked as a laborer on a construction site."
+        ]
+      },
+      {
+        "word": "continuously",
+        "score": 0.806,
+        "examples": [
+          "It rained continuously for three days.",
+          "It rained continuously all day."
+        ]
+      },
+      {
+        "word": "irrigation",
+        "score": 0.95,
+        "examples": [
+          "The farms rely on irrigation during the dry season.",
+          "The farm relies on irrigation during the dry season."
+        ]
+      },
+      {
+        "word": "expel",
+        "score": 0.881,
+        "examples": [
+          "His son was expelled from school.",
+          "He was expelled from school."
+        ]
+      },
+      {
+        "word": "benign",
+        "score": 0.842,
+        "examples": [
+          "The tumor seems to be benign.",
+          "The tumor proved to be benign."
+        ]
+      },
+      {
+        "word": "allocation",
+        "score": 0.8,
+        "examples": [
+          "The committee reviewed the allocation of funds to local schools.",
+          "The committee reviewed the allocation of funds for the project."
+        ]
+      },
+      {
+        "word": "tactical",
+        "score": 0.92,
+        "examples": [
+          "The coach made a tactical change at halftime.",
+          "The team made a tactical change at halftime."
+        ]
+      },
+      {
+        "word": "disastrous",
+        "score": 0.833,
+        "examples": [
+          "This is going to have disastrous consequences.",
+          "This could have disastrous consequences."
+        ]
+      },
+      {
+        "word": "throne",
+        "score": 0.825,
+        "examples": [
+          "He will succeed to the throne.",
+          "The prince succeeded to the throne."
+        ]
+      },
+      {
+        "word": "imitation",
+        "score": 0.95,
+        "examples": [
+          "Tom tried to pass off an imitation as the original.",
+          "Tom tried to pass off an imitation for the original."
+        ]
+      },
+      {
+        "word": "sickness",
+        "score": 0.81,
+        "examples": [
+          "She is absent because of sickness.",
+          "She was absent from school because of sickness."
+        ]
+      },
+      {
+        "word": "inherently",
+        "score": 0.943,
+        "examples": [
+          "Do you believe that people are inherently good?",
+          "Do you believe people are inherently good?"
+        ]
+      },
+      {
+        "word": "boiling",
+        "score": 0.845,
+        "examples": [
+          "Put the eggs into the boiling water.",
+          "Put some salt into the boiling water."
+        ]
+      },
+      {
+        "word": "trained",
+        "score": 0.881,
+        "examples": [
+          "My son is being potty trained.",
+          "My son is being toilet trained."
+        ]
+      },
+      {
+        "word": "painfully",
+        "score": 0.977,
+        "examples": [
+          "He was painfully thin.",
+          "She was painfully thin."
+        ]
+      },
+      {
+        "word": "pardon",
+        "score": 0.877,
+        "examples": [
+          "Please pardon me for coming late.",
+          "Pardon me for coming late."
+        ]
+      },
+      {
+        "word": "outreach",
+        "score": 0.887,
+        "examples": [
+          "The library runs an outreach program for local schools.",
+          "The library has started an outreach program for local schools."
+        ]
+      },
+      {
+        "word": "fasten",
+        "score": 0.857,
+        "examples": [
+          "Fasten your seat belt, please.",
+          "Fasten your seat belt."
+        ]
+      },
+      {
+        "word": "compass",
+        "score": 0.8,
+        "examples": [
+          "The compass points to the north.",
+          "Compass needles point to the north."
+        ]
+      },
+      {
+        "word": "wavelength",
+        "score": 0.962,
+        "examples": [
+          "Tom and Mary are on the same wavelength.",
+          "Tom and Mary were on the same wavelength."
+        ]
+      },
+      {
+        "word": "contingency",
+        "score": 0.885,
+        "examples": [
+          "Do we have a contingency plan?",
+          "Does Tom have a contingency plan?"
+        ]
+      },
+      {
+        "word": "whirl",
+        "score": 0.882,
+        "examples": [
+          "Give it a whirl.",
+          "I'll give it a whirl."
+        ]
+      },
+      {
+        "word": "intern",
+        "score": 0.791,
+        "examples": [
+          "Tom is just an intern.",
+          "Tom works as an intern."
+        ]
+      },
+      {
+        "word": "cookbook",
+        "score": 0.842,
+        "examples": [
+          "Tom has begun writing a cookbook.",
+          "Tom is writing a cookbook."
+        ]
+      },
+      {
+        "word": "carved",
+        "score": 0.944,
+        "examples": [
+          "The boy carved his name on the tree.",
+          "The boy carved his name into the tree."
+        ]
+      },
+      {
+        "word": "mince",
+        "score": 0.977,
+        "examples": [
+          "He doesn't mince words.",
+          "She doesn't mince words."
+        ]
+      },
+      {
+        "word": "trivial",
+        "score": 0.875,
+        "examples": [
+          "This isn't a trivial matter.",
+          "It is a trivial matter."
+        ]
+      },
+      {
+        "word": "scanner",
+        "score": 0.911,
+        "examples": [
+          "Tom, can you show Mary how to use the scanner?",
+          "Tom, would you show Mary how to use the scanner?"
+        ]
+      },
+      {
+        "word": "arrogance",
+        "score": 0.97,
+        "examples": [
+          "I cannot put up with his arrogance.",
+          "I can't put up with his arrogance."
+        ]
+      },
+      {
+        "word": "frank",
+        "score": 0.881,
+        "examples": [
+          "Do you really want me to be frank?",
+          "Do you want me to be frank?"
+        ]
+      },
+      {
+        "word": "superficial",
+        "score": 0.889,
+        "examples": [
+          "He has only a superficial knowledge of the matter.",
+          "He has only a superficial knowledge of the subject."
+        ]
+      },
+      {
+        "word": "sharpen",
+        "score": 0.827,
+        "examples": [
+          "Could you sharpen this knife for me, please?",
+          "Could you sharpen my knife for me?"
+        ]
+      },
+      {
+        "word": "weekday",
+        "score": 0.914,
+        "examples": [
+          "On weekdays, there are always more people.",
+          "On weekdays, there are always fewer people."
+        ]
+      },
+      {
+        "word": "relay",
+        "score": 0.807,
+        "examples": [
+          "I'll relay your message to Tom.",
+          "I relayed the message to Tom."
+        ]
+      },
+      {
+        "word": "pony",
+        "score": 0.883,
+        "examples": [
+          "Tom wants his father to buy him a pony.",
+          "Tom wants his parents to buy him a pony."
+        ]
+      },
+      {
+        "word": "howl",
+        "score": 0.913,
+        "examples": [
+          "If you live with wolves, you must howl like one.",
+          "If you live with wolves, you will howl like one."
+        ]
+      },
+      {
+        "word": "butcher",
+        "score": 0.815,
+        "examples": [
+          "The bakery is located next to the butcher shop.",
+          "The bakery is near the butcher shop."
+        ]
+      },
+      {
+        "word": "cannon",
+        "score": 0.875,
+        "examples": [
+          "The police used a water cannon.",
+          "The police employed a water cannon."
+        ]
+      },
+      {
+        "word": "drummer",
+        "score": 0.923,
+        "examples": [
+          "Tom is the best drummer that I know.",
+          "Tom is the best drummer I know."
+        ]
+      },
+      {
+        "word": "humane",
+        "score": 0.932,
+        "examples": [
+          "The shelter is committed to humane treatment of animals.",
+          "The shelter is committed to humane treatment of injured animals."
+        ]
+      },
+      {
+        "word": "apprentice",
+        "score": 0.8,
+        "examples": [
+          "Do you want to be my apprentice?",
+          "Would you like to be my apprentice?"
+        ]
+      },
+      {
+        "word": "supernatural",
+        "score": 0.921,
+        "examples": [
+          "He believes in the supernatural.",
+          "Tom believes in the supernatural."
+        ]
+      },
+      {
+        "word": "rein",
+        "score": 0.86,
+        "examples": [
+          "They reined in in front of the post office",
+          "He reined in his horses in front of the post office"
+        ]
+      },
+      {
+        "word": "cradle",
+        "score": 0.788,
+        "examples": [
+          "A baby is sleeping in the cradle.",
+          "The baby fell asleep in the cradle."
+        ]
+      },
+      {
+        "word": "lending",
+        "score": 0.912,
+        "examples": [
+          "Would you mind lending me your car?",
+          "Would you mind lending me your pen?"
+        ]
+      },
+      {
+        "word": "crook",
+        "score": 0.894,
+        "examples": [
+          "I know that Tom is a crook.",
+          "I know Tom is a crook."
+        ]
+      },
+      {
+        "word": "moss",
+        "score": 0.827,
+        "examples": [
+          "\"A rolling stone gathers no moss\" is a proverb.",
+          "A rolling stone gathers no moss."
+        ]
+      },
+      {
+        "word": "downside",
+        "score": 0.901,
+        "examples": [
+          "The downside of fame is public scrutiny.",
+          "The downside of fame is scrutiny."
+        ]
+      },
+      {
+        "word": "dizzy",
+        "score": 0.909,
+        "examples": [
+          "I feel dizzy every time I get up.",
+          "I feel dizzy every time I stand up."
+        ]
+      },
+      {
+        "word": "intentional",
+        "score": 0.806,
+        "examples": [
+          "I think what Tom did was intentional.",
+          "I think it was intentional."
+        ]
+      },
+      {
+        "word": "mike",
+        "score": 0.917,
+        "examples": [
+          "I handed the mike to him.",
+          "I handed the mike to Tom."
+        ]
+      },
+      {
+        "word": "rhythmic",
+        "score": 0.789,
+        "examples": [
+          "The dancers moved to a rhythmic beat.",
+          "The dancers moved in slow, rhythmic steps."
+        ]
+      },
+      {
+        "word": "beckon",
+        "score": 0.885,
+        "examples": [
+          "She beckoned me to come in.",
+          "Tom beckoned me to come in."
+        ]
+      },
+      {
+        "word": "graffiti",
+        "score": 0.955,
+        "examples": [
+          "The wall is covered with graffiti.",
+          "The wall was covered with graffiti."
+        ]
+      },
+      {
+        "word": "clench",
+        "score": 0.818,
+        "examples": [
+          "Tom clenched his fists.",
+          "Tom clenched his teeth."
+        ]
+      },
+      {
+        "word": "stunned",
+        "score": 0.949,
+        "examples": [
+          "Everyone in the room was stunned by what happened.",
+          "Everybody in the room was stunned by what happened."
+        ]
+      },
+      {
+        "word": "salvage",
+        "score": 0.933,
+        "examples": [
+          "I hope that we can salvage the situation.",
+          "I hope we can salvage the situation."
+        ]
+      },
+      {
+        "word": "trumpet",
+        "score": 0.938,
+        "examples": [
+          "I want to learn how to play the trumpet.",
+          "Tom wants to learn how to play the trumpet."
+        ]
+      },
+      {
+        "word": "autograph",
+        "score": 0.972,
+        "examples": [
+          "Could you please autograph this book?",
+          "Would you please autograph this book?"
+        ]
+      },
+      {
+        "word": "doubtful",
+        "score": 0.821,
+        "examples": [
+          "I am doubtful whether he will come.",
+          "It is doubtful whether she will come on time."
+        ]
+      },
+      {
+        "word": "outgoing",
+        "score": 0.857,
+        "examples": [
+          "Tom is very outgoing.",
+          "Tom is really outgoing."
+        ]
+      },
+      {
+        "word": "midwestern",
+        "score": 0.905,
+        "examples": [
+          "She grew up in a small Midwestern farming town.",
+          "She grew up in a small Midwestern town."
+        ]
+      },
+      {
+        "word": "amusing",
+        "score": 0.875,
+        "examples": [
+          "She read an amusing story to the children.",
+          "I told an amusing story to the children."
+        ]
+      },
+      {
+        "word": "herbal",
+        "score": 0.8,
+        "examples": [
+          "I like herbal tea.",
+          "This is herbal tea."
+        ]
+      },
+      {
+        "word": "banquet",
+        "score": 0.865,
+        "examples": [
+          "Tom was unable to attend the banquet.",
+          "Tom won't be able to attend the banquet."
+        ]
+      },
+      {
+        "word": "murky",
+        "score": 0.918,
+        "examples": [
+          "The water in the lake is murky.",
+          "The water in the glass is murky."
+        ]
+      },
+      {
+        "word": "lava",
+        "score": 0.943,
+        "examples": [
+          "The lava flow destroyed everything in its path.",
+          "The lava destroyed everything in its path."
+        ]
+      },
+      {
+        "word": "concur",
+        "score": 0.864,
+        "examples": [
+          "I concur with your assessment of the risks.",
+          "I concur with your assessment of the situation."
+        ]
+      },
+      {
+        "word": "cranberry",
+        "score": 0.937,
+        "examples": [
+          "There is cranberry juice in the fridge.",
+          "There's some cranberry juice in the fridge."
+        ]
+      },
+      {
+        "word": "disregard",
+        "score": 0.846,
+        "examples": [
+          "He disregarded my advice.",
+          "Tom disregarded Mary's advice."
+        ]
+      },
+      {
+        "word": "pentagon",
+        "score": 0.881,
+        "examples": [
+          "Draw a regular pentagon with five equal sides.",
+          "A regular pentagon has five equal sides."
+        ]
+      },
+      {
+        "word": "limestone",
+        "score": 0.944,
+        "examples": [
+          "The old bridge was built from pale limestone.",
+          "The old bridge was built from local limestone."
+        ]
+      },
+      {
+        "word": "sprawl",
+        "score": 0.918,
+        "examples": [
+          "He is sprawled out on the sofa.",
+          "Tom is sprawled out on the sofa."
+        ]
+      },
+      {
+        "word": "asparagus",
+        "score": 0.94,
+        "examples": [
+          "Tom eats asparagus, but his brother doesn't.",
+          "Tom likes asparagus, but his brother doesn't."
+        ]
+      },
+      {
+        "word": "shriek",
+        "score": 0.911,
+        "examples": [
+          "A sudden shriek came from the room upstairs.",
+          "A shriek came from the room upstairs."
+        ]
+      },
+      {
+        "word": "pouch",
+        "score": 0.875,
+        "examples": [
+          "A female kangaroo carries her young in her pouch.",
+          "A female kangaroo carries its young in its pouch."
+        ]
+      },
+      {
+        "word": "footing",
+        "score": 0.884,
+        "examples": [
+          "Tom lost his footing and fell off the pier.",
+          "Tom lost his footing and fell into the water."
+        ]
+      },
+      {
+        "word": "radius",
+        "score": 0.829,
+        "examples": [
+          "The radius of Earth is about 6,000 kilometers.",
+          "Earth's radius is about 6,000 kilometers."
+        ]
+      },
+      {
+        "word": "candid",
+        "score": 0.833,
+        "examples": [
+          "Can I be candid with you?",
+          "I'm being candid with you."
+        ]
+      },
+      {
+        "word": "beet",
+        "score": 0.889,
+        "examples": [
+          "Tom turned red as a beet.",
+          "Tom's face turned red as a beet."
+        ]
+      },
+      {
+        "word": "rearrange",
+        "score": 0.939,
+        "examples": [
+          "Why did you rearrange the furniture?",
+          "Did you rearrange the furniture?"
+        ]
+      },
+      {
+        "word": "predicament",
+        "score": 0.93,
+        "examples": [
+          "Missing the last ferry left us in a difficult predicament.",
+          "Missing the last train left us in a difficult predicament."
+        ]
+      },
+      {
+        "word": "mortal",
+        "score": 0.912,
+        "examples": [
+          "We know that all men are mortal.",
+          "We know all men are mortal."
+        ]
+      },
+      {
+        "word": "rectangular",
+        "score": 0.866,
+        "examples": [
+          "A soccer field is rectangular in shape.",
+          "A soccer field is rectangular."
+        ]
+      },
+      {
+        "word": "havoc",
+        "score": 0.78,
+        "examples": [
+          "The storm caused havoc along the coast.",
+          "The storm wreaked havoc on the coastal roads."
+        ]
+      },
+      {
+        "word": "mailing",
+        "score": 0.921,
+        "examples": [
+          "I remember mailing the letter.",
+          "I don't remember mailing the letter."
+        ]
+      },
+      {
+        "word": "defiant",
+        "score": 0.816,
+        "examples": [
+          "The child gave a defiant look and refused to move.",
+          "He gave the officer a defiant look and refused to move."
+        ]
+      },
+      {
+        "word": "unto",
+        "score": 0.96,
+        "examples": [
+          "Do unto others as you would have them do unto you.",
+          "Do unto others as you would have others do unto you."
+        ]
+      },
+      {
+        "word": "leftover",
+        "score": 0.787,
+        "examples": [
+          "I fed the leftovers to my dog.",
+          "Tom fed his leftovers to his dog."
+        ]
+      },
+      {
+        "word": "walkway",
+        "score": 0.782,
+        "examples": [
+          "A covered walkway connects the library to the main building.",
+          "A covered walkway connects the hotel to the station."
+        ]
+      },
+      {
+        "word": "diocese",
+        "score": 0.852,
+        "examples": [
+          "The bishop traveled to several churches within the diocese.",
+          "The bishop visited several churches in the diocese."
+        ]
+      },
+      {
+        "word": "inviting",
+        "score": 0.849,
+        "examples": [
+          "Thank you for inviting me to the party.",
+          "Thank you for inviting me to dinner."
+        ]
+      },
+      {
+        "word": "seductive",
+        "score": 0.804,
+        "examples": [
+          "The promise of an easy solution can be highly seductive.",
+          "The promise of easy money can be very seductive."
+        ]
+      },
+      {
+        "word": "unanswered",
+        "score": 0.929,
+        "examples": [
+          "There are still too many unanswered questions.",
+          "There are too many unanswered questions."
+        ]
+      },
+      {
+        "word": "careless",
+        "score": 0.898,
+        "examples": [
+          "I admit that I was careless.",
+          "I admit I was careless."
+        ]
+      },
+      {
+        "word": "unfairly",
+        "score": 0.83,
+        "examples": [
+          "You were treated unfairly.",
+          "You're being treated unfairly."
+        ]
+      },
+      {
+        "word": "mashed",
+        "score": 0.883,
+        "examples": [
+          "Could you pass the mashed potatoes to me?",
+          "Could you pass me the mashed potatoes?"
+        ]
+      },
+      {
+        "word": "rejoin",
+        "score": 0.822,
+        "examples": [
+          "After lunch, she will rejoin the group at the museum entrance.",
+          "After lunch, we rejoined the group at the museum."
+        ]
+      },
+      {
+        "word": "shattered",
+        "score": 0.783,
+        "examples": [
+          "The vase was shattered.",
+          "The mirror was shattered."
+        ]
+      },
+      {
+        "word": "foray",
+        "score": 0.811,
+        "examples": [
+          "The soldiers returned from a brief foray across the border.",
+          "The soldiers launched a night foray across the border."
+        ]
+      },
+      {
+        "word": "sow",
+        "score": 0.909,
+        "examples": [
+          "As you sow, so will you reap.",
+          "As you sow, so shall you reap."
+        ]
+      },
+      {
+        "word": "snore",
+        "score": 0.866,
+        "examples": [
+          "He was snoring loudly while he slept.",
+          "He snored loudly while he slept."
+        ]
+      },
+      {
+        "word": "gracefully",
+        "score": 0.805,
+        "examples": [
+          "The dancer turned gracefully across the stage.",
+          "She moved gracefully across the stage."
+        ]
+      },
+      {
+        "word": "undecided",
+        "score": 0.906,
+        "examples": [
+          "Thirteen percent were undecided.",
+          "Thirteen percent remain undecided."
+        ]
+      },
+      {
+        "word": "edible",
+        "score": 0.955,
+        "examples": [
+          "This fish is not edible.",
+          "This fish isn't edible."
+        ]
+      },
+      {
+        "word": "emphatically",
+        "score": 0.833,
+        "examples": [
+          "She emphatically denied making the statement.",
+          "She emphatically denied taking the money."
+        ]
+      },
+      {
+        "word": "faucet",
+        "score": 0.791,
+        "examples": [
+          "The faucet is dripping.",
+          "The faucet is leaking."
+        ]
+      },
+      {
+        "word": "welcoming",
+        "score": 0.786,
+        "examples": [
+          "The staff were welcoming guests at the door.",
+          "They are welcoming guests at the entrance."
+        ]
+      },
+      {
+        "word": "racing",
+        "score": 0.861,
+        "examples": [
+          "Kentucky is famous for its horse racing.",
+          "Newmarket is famous for its horse racing."
+        ]
+      },
+      {
+        "word": "saucer",
+        "score": 0.924,
+        "examples": [
+          "The tea set includes a pot, six cups, and matching saucers.",
+          "The tea service includes a teapot, six cups, and matching saucers."
+        ]
+      },
+      {
+        "word": "blatant",
+        "score": 0.85,
+        "examples": [
+          "This is a blatant lie.",
+          "That's a blatant lie."
+        ]
+      },
+      {
+        "word": "fielder",
+        "score": 0.8,
+        "examples": [
+          "The fielder threw the ball back to the bowler.",
+          "The fielder threw the ball to first base."
+        ]
+      },
+      {
+        "word": "plutonium",
+        "score": 0.809,
+        "examples": [
+          "Plutonium-244 has a half-life of 80 million years.",
+          "Plutonium-239 has a half-life of 24,100 years."
+        ]
+      },
+      {
+        "word": "watermelon",
+        "score": 0.857,
+        "examples": [
+          "This is a kind of watermelon.",
+          "This is a type of watermelon."
+        ]
+      },
+      {
+        "word": "quarrel",
+        "score": 0.844,
+        "examples": [
+          "Every time they meet, they quarrel.",
+          "Whenever they meet, they quarrel."
+        ]
+      },
+      {
+        "word": "pertaining",
+        "score": 0.816,
+        "examples": [
+          "Please send me all documents pertaining to the lease.",
+          "Please file all documents pertaining to the project."
+        ]
+      },
+      {
+        "word": "undocumented",
+        "score": 0.951,
+        "examples": [
+          "It isn't a bug. It's an undocumented feature.",
+          "It's not a bug. It's an undocumented feature."
+        ]
+      },
+      {
+        "word": "clarification",
+        "score": 0.915,
+        "examples": [
+          "Thank you for the clarification.",
+          "Thanks for the clarification."
+        ]
+      },
+      {
+        "word": "guinea",
+        "score": 0.912,
+        "examples": [
+          "Lala is spoken in Papua New Guinea.",
+          "Sera is spoken in Papua New Guinea."
+        ]
+      },
+      {
+        "word": "patterned",
+        "score": 0.788,
+        "examples": [
+          "He wore a patterned scarf with his plain coat.",
+          "She chose a patterned scarf to brighten her plain coat."
+        ]
+      },
+      {
+        "word": "secretive",
+        "score": 0.889,
+        "examples": [
+          "Why are you being so secretive?",
+          "Why are you so secretive?"
+        ]
+      },
+      {
+        "word": "unborn",
+        "score": 0.845,
+        "examples": [
+          "They had already chosen a name for their unborn child.",
+          "The parents were already choosing a name for their unborn child."
+        ]
+      },
+      {
+        "word": "inspirational",
+        "score": 0.942,
+        "examples": [
+          "The coach gave an inspirational speech before the final match.",
+          "The coach gave an inspirational speech before the final game."
+        ]
+      },
+      {
+        "word": "totalitarian",
+        "score": 0.785,
+        "examples": [
+          "The novel portrays life under a totalitarian government.",
+          "The novel describes life under a totalitarian regime."
+        ]
+      },
+      {
+        "word": "outcry",
+        "score": 0.818,
+        "examples": [
+          "The decision to close the library provoked a public outcry.",
+          "The plan to close the library caused a public outcry."
+        ]
+      },
+      {
+        "word": "restroom",
+        "score": 0.833,
+        "examples": [
+          "May I go to the restroom?",
+          "I'm going to the restroom."
+        ]
+      },
+      {
+        "word": "helium",
+        "score": 0.986,
+        "examples": [
+          "Tom filled the balloon with helium.",
+          "Tom filled the balloons with helium."
+        ]
+      },
+      {
+        "word": "bagel",
+        "score": 0.945,
+        "examples": [
+          "We shared a toasted bagel with cream cheese for breakfast.",
+          "I had a toasted bagel with cream cheese for breakfast."
+        ]
+      },
+      {
+        "word": "bullpen",
+        "score": 0.904,
+        "examples": [
+          "The relief pitcher began warming up in the bullpen.",
+          "The left-handed pitcher began warming up in the bullpen."
+        ]
+      },
+      {
+        "word": "leopard",
+        "score": 0.909,
+        "examples": [
+          "Tom is as fast as a leopard.",
+          "Tom ran as fast as a leopard."
+        ]
+      },
+      {
+        "word": "mash",
+        "score": 0.883,
+        "examples": [
+          "Could you pass the mashed potatoes to me?",
+          "Could you pass me the mashed potatoes?"
+        ]
+      },
+      {
+        "word": "exodus",
+        "score": 0.927,
+        "examples": [
+          "The factory closure led to an exodus of workers from the town.",
+          "The factory closures caused an exodus of workers from the town."
+        ]
+      },
+      {
+        "word": "defending",
+        "score": 0.877,
+        "examples": [
+          "Why are you always defending Tom?",
+          "Why are you defending Tom?"
+        ]
+      },
+      {
+        "word": "muffled",
+        "score": 0.825,
+        "examples": [
+          "We heard a muffled voice from behind the thick door.",
+          "I heard a muffled voice behind the closed door."
+        ]
+      },
+      {
+        "word": "ashtray",
+        "score": 0.866,
+        "examples": [
+          "Kissing a smoker is like licking an ashtray.",
+          "Kissing a person who smokes is like licking an ashtray."
+        ]
+      },
+      {
+        "word": "sculpt",
+        "score": 0.806,
+        "examples": [
+          "She sculpted a small horse out of clay.",
+          "They sculpted a statue out of clay."
+        ]
+      },
+      {
+        "word": "proficient",
+        "score": 0.846,
+        "examples": [
+          "He is proficient in Farsi.",
+          "She is proficient in French."
+        ]
+      },
+      {
+        "word": "engraving",
+        "score": 0.792,
+        "examples": [
+          "An engraving of the castle hangs above the desk.",
+          "An old engraving of the city hangs above the fireplace."
+        ]
+      },
+      {
+        "word": "toad",
+        "score": 0.783,
+        "examples": [
+          "I cannot distinguish a frog from a toad.",
+          "I can't tell a frog from a toad."
+        ]
+      },
+      {
+        "word": "blindly",
+        "score": 0.919,
+        "examples": [
+          "You should not blindly accept everything you read online.",
+          "You should not blindly trust everything you read online."
+        ]
+      },
+      {
+        "word": "workable",
+        "score": 0.952,
+        "examples": [
+          "The plan is workable.",
+          "The plan isn't workable."
+        ]
+      },
+      {
+        "word": "dumplings",
+        "score": 0.861,
+        "examples": [
+          "We steamed some dumplings for lunch.",
+          "I'll steam up some dumplings for lunch."
+        ]
+      },
+      {
+        "word": "incline",
+        "score": 0.931,
+        "examples": [
+          "I'm inclined to agree with Tom.",
+          "I'm inclined to agree with you."
+        ]
+      },
+      {
+        "word": "equator",
+        "score": 0.92,
+        "examples": [
+          "The equator divides the earth into two hemispheres.",
+          "The equator divides the globe into two hemispheres."
+        ]
+      },
+      {
+        "word": "lastly",
+        "score": 0.886,
+        "examples": [
+          "Lastly, remember to save a copy of the document.",
+          "Lastly, remember to save a copy of the file."
+        ]
+      },
+      {
+        "word": "camcorder",
+        "score": 0.83,
+        "examples": [
+          "My uncle used a camcorder to record the school concert.",
+          "She brought a camcorder to record the school concert."
+        ]
+      },
+      {
+        "word": "kissing",
+        "score": 0.866,
+        "examples": [
+          "Kissing a smoker is like licking an ashtray.",
+          "Kissing a person who smokes is like licking an ashtray."
+        ]
+      },
+      {
+        "word": "finder",
+        "score": 0.917,
+        "examples": [
+          "The finder of the missing wallet handed it to the police.",
+          "The finder of the lost wallet handed it to the police."
+        ]
+      },
+      {
+        "word": "memento",
+        "score": 0.81,
+        "examples": [
+          "He kept the train ticket as a memento of their first trip together.",
+          "I kept the ticket as a memento of our first concert together."
+        ]
+      },
+      {
+        "word": "dole",
+        "score": 0.813,
+        "examples": [
+          "After losing his job, he had to sign on for the dole.",
+          "After losing his job, he went on the dole."
+        ]
+      },
+      {
+        "word": "biographical",
+        "score": 0.789,
+        "examples": [
+          "She included a short biographical note about the artist.",
+          "The book includes biographical information about the artist."
+        ]
+      },
+      {
+        "word": "monoxide",
+        "score": 0.881,
+        "examples": [
+          "Carbon monoxide is colorless and odorless.",
+          "Carbon monoxide is a colorless, odorless gas."
+        ]
+      },
+      {
+        "word": "murdered",
+        "score": 0.921,
+        "examples": [
+          "Tom admitted that he murdered Mary.",
+          "Tom admitted he murdered Mary."
+        ]
+      },
+      {
+        "word": "anatomical",
+        "score": 0.931,
+        "examples": [
+          "The two species have some anatomical similarities.",
+          "The two species have several anatomical similarities."
+        ]
+      },
+      {
+        "word": "discarded",
+        "score": 0.783,
+        "examples": [
+          "His plan was discarded.",
+          "The plans were discarded."
+        ]
+      },
+      {
+        "word": "outgrow",
+        "score": 0.807,
+        "examples": [
+          "Tom has outgrown his clothes.",
+          "I have outgrown these clothes"
+        ]
+      },
+      {
+        "word": "brunt",
+        "score": 0.783,
+        "examples": [
+          "Coastal cities will take the brunt of the storm.",
+          "The coastal towns took the brunt of the storm."
+        ]
+      },
+      {
+        "word": "madman",
+        "score": 0.87,
+        "examples": [
+          "He acted like a madman.",
+          "He behaved like a madman."
+        ]
+      },
+      {
+        "word": "orthopedic",
+        "score": 0.866,
+        "examples": [
+          "She was referred to an orthopedic specialist for her knee injury.",
+          "She was referred to an orthopedic surgeon after her knee injury."
+        ]
+      },
+      {
+        "word": "tit",
+        "score": 0.889,
+        "examples": [
+          "A blue tit landed on the garden fence.",
+          "A tom-tit landed on the garden fence."
+        ]
+      },
+      {
+        "word": "protege",
+        "score": 0.789,
+        "examples": [
+          "This is my protege.",
+          "Tom is Mary's protege."
+        ]
+      },
+      {
+        "word": "glistening",
+        "score": 0.829,
+        "examples": [
+          "The leaves were glistening with raindrops.",
+          "The leaves were glistening after the rain."
+        ]
+      },
+      {
+        "word": "chirp",
+        "score": 0.903,
+        "examples": [
+          "Tom could hear birds chirping outside his window.",
+          "I could hear birds chirping outside my window."
+        ]
+      },
+      {
+        "word": "eyesight",
+        "score": 0.93,
+        "examples": [
+          "He lost his eyesight in an accident.",
+          "He lost his eyesight in the accident."
+        ]
+      },
+      {
+        "word": "invincible",
+        "score": 0.8,
+        "examples": [
+          "I thought I was invincible.",
+          "We thought we were invincible."
+        ]
+      },
+      {
+        "word": "laundering",
+        "score": 0.912,
+        "examples": [
+          "He was accused of money-laundering.",
+          "Tom was accused of money laundering."
+        ]
+      },
+      {
+        "word": "marshmallow",
+        "score": 0.86,
+        "examples": [
+          "She added a marshmallow to her hot chocolate.",
+          "She put a marshmallow in her hot chocolate."
+        ]
+      },
+      {
+        "word": "moisturizer",
+        "score": 0.851,
+        "examples": [
+          "She applied moisturizer after washing her face.",
+          "I apply moisturizer after washing my face."
+        ]
+      },
+      {
+        "word": "launder",
+        "score": 0.912,
+        "examples": [
+          "He was accused of money-laundering.",
+          "Tom was accused of money laundering."
+        ]
+      },
+      {
+        "word": "foreshadow",
+        "score": 0.85,
+        "examples": [
+          "The dark clouds seemed to foreshadow a storm.",
+          "The dark clouds foreshadowed a storm."
+        ]
+      },
+      {
+        "word": "treated",
+        "score": 0.805,
+        "examples": [
+          "I refuse to be treated like a child.",
+          "I refuse to be treated like a slave by you."
+        ]
+      },
+      {
+        "word": "snare",
+        "score": 0.976,
+        "examples": [
+          "A fox is not caught twice in the same snare.",
+          "A fox isn't caught twice in the same snare."
+        ]
+      },
+      {
+        "word": "wimp",
+        "score": 0.889,
+        "examples": [
+          "I know that Tom is a wimp.",
+          "I know Tom is a wimp."
+        ]
+      },
+      {
+        "word": "fixing",
+        "score": 0.944,
+        "examples": [
+          "I'm fixing the radio I found on my way home.",
+          "I'm fixing the radio that I found on my way home."
+        ]
+      },
+      {
+        "word": "clover",
+        "score": 0.781,
+        "examples": [
+          "Have you ever found a four-leaf clover?",
+          "Tom found a four-leaf clover."
+        ]
+      },
+      {
+        "word": "intoxicate",
+        "score": 0.952,
+        "examples": [
+          "Tom told Mary that she should quit pretending to be intoxicated.",
+          "Tom told Mary that she should stop pretending to be intoxicated."
+        ]
+      },
+      {
+        "word": "dimple",
+        "score": 0.812,
+        "examples": [
+          "Her cheeks dimple when she smiles.",
+          "She has cute dimples when she smiles."
+        ]
+      },
+      {
+        "word": "clenched",
+        "score": 0.818,
+        "examples": [
+          "Tom clenched his fists.",
+          "Tom clenched his teeth."
+        ]
+      },
+      {
+        "word": "transducer",
+        "score": 0.784,
+        "examples": [
+          "A microphone is a transducer that converts sound into an electrical signal.",
+          "The device uses a transducer to convert pressure into an electrical signal."
+        ]
+      },
+      {
+        "word": "audacity",
+        "score": 0.963,
+        "examples": [
+          "I am amazed at your audacity.",
+          "I'm amazed at your audacity."
+        ]
+      },
+      {
+        "word": "echelon",
+        "score": 0.807,
+        "examples": [
+          "The decision came from the highest echelon of management.",
+          "The decision was made at the highest echelon of government."
+        ]
+      },
+      {
+        "word": "ajar",
+        "score": 0.789,
+        "examples": [
+          "The door was left ajar.",
+          "The door is ajar."
+        ]
+      },
+      {
+        "word": "forged",
+        "score": 0.928,
+        "examples": [
+          "Tom admitted that he forged the check.",
+          "Tom admitted he forged the check."
+        ]
+      },
+      {
+        "word": "sorcerer",
+        "score": 0.791,
+        "examples": [
+          "Tom is a powerful sorcerer.",
+          "Tom is a sorcerer."
+        ]
+      },
+      {
+        "word": "drowsy",
+        "score": 0.82,
+        "examples": [
+          "She became drowsy after supper.",
+          "She becomes drowsy after dinner."
+        ]
+      },
+      {
+        "word": "peeled",
+        "score": 0.889,
+        "examples": [
+          "I peeled an apple.",
+          "Tom peeled an apple."
+        ]
+      },
+      {
+        "word": "rainstorm",
+        "score": 0.945,
+        "examples": [
+          "I got caught in a rainstorm.",
+          "We got caught in a rainstorm."
+        ]
+      },
+      {
+        "word": "epoxy",
+        "score": 0.866,
+        "examples": [
+          "The floor has an epoxy coating.",
+          "The floor has a durable epoxy coating."
+        ]
+      },
+      {
+        "word": "beholder",
+        "score": 0.971,
+        "examples": [
+          "Beauty is in the eye of the beholder.",
+          "Beauty's in the eye of the beholder."
+        ]
+      },
+      {
+        "word": "shoplifting",
+        "score": 0.906,
+        "examples": [
+          "Tom got arrested for shoplifting.",
+          "Tom was arrested for shoplifting."
+        ]
+      },
+      {
+        "word": "chipped",
+        "score": 0.878,
+        "examples": [
+          "We all chipped in to buy Tom a birthday present.",
+          "We all chipped in to buy a birthday present for Tom."
+        ]
+      },
+      {
+        "word": "overeat",
+        "score": 0.913,
+        "examples": [
+          "It isn't good to overeat.",
+          "It's not good to overeat."
+        ]
+      },
+      {
+        "word": "botch",
+        "score": 0.954,
+        "examples": [
+          "I hope that I don't botch the job.",
+          "I hope that I didn't botch the job."
+        ]
+      },
+      {
+        "word": "bridesmaid",
+        "score": 0.833,
+        "examples": [
+          "She was a bridesmaid at the wedding.",
+          "Mary was a bridesmaid at Tom's wedding."
+        ]
+      },
+      {
+        "word": "stethoscope",
+        "score": 0.857,
+        "examples": [
+          "The children played doctor with a toy stethoscope.",
+          "The child play-acts being a doctor with a toy stethoscope."
+        ]
+      },
+      {
+        "word": "furnished",
+        "score": 0.94,
+        "examples": [
+          "They furnished the library with new books.",
+          "They furnished the library with many books."
+        ]
+      },
+      {
+        "word": "graduated",
+        "score": 0.81,
+        "examples": [
+          "Tom graduated from high school three years ago.",
+          "I graduated from high school last year."
+        ]
+      },
+      {
+        "word": "bye",
+        "score": 0.795,
+        "examples": [
+          "He went off without saying good-bye.",
+          "She walked away without saying good bye."
+        ]
+      },
+      {
+        "word": "dreaming",
+        "score": 0.906,
+        "examples": [
+          "I thought that I was dreaming.",
+          "I thought I was dreaming."
+        ]
+      },
+      {
+        "word": "moccasin",
+        "score": 0.939,
+        "examples": [
+          "Tom is wearing moccasins.",
+          "Tom was wearing moccasins."
+        ]
+      },
+      {
+        "word": "breadwinner",
+        "score": 0.847,
+        "examples": [
+          "Tom is the only breadwinner in the family.",
+          "Tom is the primary breadwinner in his family."
+        ]
+      },
+      {
+        "word": "psychopath",
+        "score": 0.789,
+        "examples": [
+          "Tom is a psychopath.",
+          "I'm not a psychopath."
+        ]
+      },
+      {
+        "word": "dinnertime",
+        "score": 0.909,
+        "examples": [
+          "It isn't dinnertime yet.",
+          "It's not dinnertime yet."
+        ]
+      },
+      {
+        "word": "foretell",
+        "score": 0.877,
+        "examples": [
+          "No one can foretell the future.",
+          "Tom can foretell the future."
+        ]
+      },
+      {
+        "word": "overstep",
+        "score": 0.845,
+        "examples": [
+          "Tom has overstepped his authority again.",
+          "He has overstepped his authority."
+        ]
+      },
+      {
+        "word": "granular",
+        "score": 0.788,
+        "examples": [
+          "The powder has a granular texture.",
+          "The rock has a granular structure."
+        ]
+      },
+      {
+        "word": "coughing",
+        "score": 0.792,
+        "examples": [
+          "Tom is coughing again.",
+          "The child is coughing again."
+        ]
+      },
+      {
+        "word": "impressionable",
+        "score": 0.867,
+        "examples": [
+          "I was young and impressionable at that time.",
+          "I was young and impressionable back then."
+        ]
+      },
+      {
+        "word": "offing",
+        "score": 0.857,
+        "examples": [
+          "there was a ship in the offing",
+          "there was a wedding in the offing"
+        ]
+      },
+      {
+        "word": "crossbow",
+        "score": 0.951,
+        "examples": [
+          "Tom shot at Mary with a crossbow.",
+          "Tom shot Mary with a crossbow."
+        ]
+      },
+      {
+        "word": "stinky",
+        "score": 0.958,
+        "examples": [
+          "What is that stinky smell?",
+          "What's that stinky smell?"
+        ]
+      },
+      {
+        "word": "suppressed",
+        "score": 0.857,
+        "examples": [
+          "Tom suppressed a grin.",
+          "Tom suppressed a yawn."
+        ]
+      },
+      {
+        "word": "teem",
+        "score": 0.862,
+        "examples": [
+          "The forest is teeming with monkeys.",
+          "The forest is teeming with life."
+        ]
+      },
+      {
+        "word": "unsatisfied",
+        "score": 0.925,
+        "examples": [
+          "He is unsatisfied with the result.",
+          "Tom is unsatisfied with the result."
+        ]
+      },
+      {
+        "word": "heartwarming",
+        "score": 0.83,
+        "examples": [
+          "This is a heartwarming story.",
+          "What a heartwarming story!"
+        ]
+      },
+      {
+        "word": "introduced",
+        "score": 0.781,
+        "examples": [
+          "He introduced me to a pretty girl.",
+          "He introduced me to his parents."
+        ]
+      },
+      {
+        "word": "suited",
+        "score": 0.939,
+        "examples": [
+          "The red dress suited her.",
+          "That red dress suited her."
+        ]
+      },
+      {
+        "word": "tines",
+        "score": 0.951,
+        "examples": [
+          "The tines of the fork are bent.",
+          "The tines of the fork were bent."
+        ]
+      },
+      {
+        "word": "shirtsleeve",
+        "score": 0.9,
+        "examples": [
+          "Tom rolled his shirtsleeves up.",
+          "Tom rolled up his shirtsleeves."
+        ]
+      },
+      {
+        "word": "photogenic",
+        "score": 0.909,
+        "examples": [
+          "I think that Tom is photogenic.",
+          "I think Tom is photogenic."
+        ]
+      },
+      {
+        "word": "pagoda",
+        "score": 0.828,
+        "examples": [
+          "There are a lot of pagodas here.",
+          "There are many pagodas here."
+        ]
+      },
+      {
+        "word": "pittance",
+        "score": 0.831,
+        "examples": [
+          "He works for a mere pittance.",
+          "they work all day for a mere pittance"
+        ]
+      },
+      {
+        "word": "gazelle",
+        "score": 0.982,
+        "examples": [
+          "The lion killed the gazelle.",
+          "The lions killed the gazelle."
+        ]
+      },
+      {
+        "word": "blackbird",
+        "score": 0.97,
+        "examples": [
+          "That black bird is not a blackbird.",
+          "That black bird isn't a blackbird."
+        ]
+      },
+      {
+        "word": "floss",
+        "score": 0.906,
+        "examples": [
+          "Do you have some dental floss?",
+          "Do you have dental floss?"
+        ]
+      },
+      {
+        "word": "admitted",
+        "score": 0.941,
+        "examples": [
+          "Tom has admitted that he was there that night.",
+          "Tom has admitted he was there that night."
+        ]
+      },
+      {
+        "word": "somersault",
+        "score": 0.895,
+        "examples": [
+          "I did a somersault.",
+          "Tom did a somersault."
+        ]
+      },
+      {
+        "word": "butte",
+        "score": 0.881,
+        "examples": [
+          "A solitary butte rose above the desert plain.",
+          "A lone butte rose above the desert plain."
+        ]
+      },
+      {
+        "word": "rosewood",
+        "score": 0.805,
+        "examples": [
+          "The antique box was made of dark rosewood.",
+          "The cabinet is made of dark rosewood."
+        ]
+      },
+      {
+        "word": "birdhouse",
+        "score": 0.78,
+        "examples": [
+          "Tom made a birdhouse.",
+          "Tom built a birdhouse."
+        ]
+      },
+      {
+        "word": "arsonist",
+        "score": 0.893,
+        "examples": [
+          "The arsonist sets fire into the warehouse at night.",
+          "The arsonist sets fire to an empty warehouse at night."
+        ]
+      },
+      {
+        "word": "knickers",
+        "score": 0.907,
+        "examples": [
+          "She packed a spare pair of knickers for the trip.",
+          "She packed an extra pair of knickers for the trip."
+        ]
+      },
+      {
+        "word": "appetizing",
+        "score": 0.806,
+        "examples": [
+          "The food didn't look very appetizing.",
+          "That doesn't look very appetizing."
+        ]
+      },
+      {
+        "word": "aftershave",
+        "score": 0.857,
+        "examples": [
+          "Do you use aftershave lotion?",
+          "Do you use aftershave?"
+        ]
+      },
+      {
+        "word": "sombrero",
+        "score": 0.844,
+        "examples": [
+          "Tom is wearing a sombrero.",
+          "Tom wears a sombrero."
+        ]
+      },
+      {
+        "word": "incorrigible",
+        "score": 0.915,
+        "examples": [
+          "I think that Tom is incorrigible.",
+          "I think Tom is incorrigible."
+        ]
+      },
+      {
+        "word": "cartwheel",
+        "score": 0.914,
+        "examples": [
+          "I did a cartwheel.",
+          "He did a cartwheel."
+        ]
+      },
+      {
+        "word": "recalled",
+        "score": 0.818,
+        "examples": [
+          "The ambassador was recalled from Warsaw.",
+          "The ambassador was recalled."
+        ]
+      },
+      {
+        "word": "lumberjack",
+        "score": 0.906,
+        "examples": [
+          "I want to be a lumberjack.",
+          "Tom wants to be a lumberjack."
+        ]
+      },
+      {
+        "word": "interrupted",
+        "score": 0.921,
+        "examples": [
+          "He interrupted our conversation.",
+          "Tom interrupted our conversation."
+        ]
+      },
+      {
+        "word": "permitted",
+        "score": 0.848,
+        "examples": [
+          "Smoking is not permitted on the train.",
+          "Smoking is not permitted here."
+        ]
+      },
+      {
+        "word": "cured",
+        "score": 0.783,
+        "examples": [
+          "The doctor cured him of his cancer.",
+          "The doctor cured her of her disease."
+        ]
+      },
+      {
+        "word": "mispronounce",
+        "score": 0.96,
+        "examples": [
+          "Tom mispronounced my name.",
+          "Tom mispronounces my name."
+        ]
+      },
+      {
+        "word": "humus",
+        "score": 0.923,
+        "examples": [
+          "That soil is rich in humus.",
+          "This soil is rich in humus."
+        ]
+      },
+      {
+        "word": "hotdog",
+        "score": 0.792,
+        "examples": [
+          "Tom bought a hotdog for me.",
+          "Tom bought me a hotdog."
+        ]
+      },
+      {
+        "word": "policewoman",
+        "score": 0.857,
+        "examples": [
+          "A policewoman helped the lost child find his family.",
+          "The policewoman helped the lost child find his parents."
+        ]
+      },
+      {
+        "word": "kicking",
+        "score": 0.818,
+        "examples": [
+          "Are you kicking me out?",
+          "Why are you kicking me?"
+        ]
+      },
+      {
+        "word": "carbonated",
+        "score": 0.946,
+        "examples": [
+          "Tom told me that he doesn't like carbonated drinks.",
+          "Tom told me he doesn't like carbonated drinks."
+        ]
+      },
+      {
+        "word": "xylophone",
+        "score": 0.92,
+        "examples": [
+          "I want to learn how to play the xylophone.",
+          "Do you want to learn how to play the xylophone?"
+        ]
+      },
+      {
+        "word": "ticklish",
+        "score": 0.909,
+        "examples": [
+          "Tom told me that he was ticklish.",
+          "Tom told me that Mary was ticklish."
+        ]
+      },
+      {
+        "word": "licking",
+        "score": 0.866,
+        "examples": [
+          "Kissing a smoker is like licking an ashtray.",
+          "Kissing a person who smokes is like licking an ashtray."
+        ]
+      },
+      {
+        "word": "scriptwriter",
+        "score": 0.955,
+        "examples": [
+          "Tom is a scriptwriter.",
+          "Tom isn't a scriptwriter."
+        ]
+      },
+      {
+        "word": "caw",
+        "score": 0.92,
+        "examples": [
+          "A crow was cawing loudly.",
+          "The crow was cawing loudly."
+        ]
+      },
+      {
+        "word": "tine",
+        "score": 0.951,
+        "examples": [
+          "The tines of the fork are bent.",
+          "The tines of the fork were bent."
+        ]
+      },
+      {
+        "word": "encoded",
+        "score": 0.8,
+        "examples": [
+          "This file is encoded in Latin-1.",
+          "The file is encoded in US-ASCII."
+        ]
+      },
+      {
+        "word": "bassoon",
+        "score": 0.938,
+        "examples": [
+          "I want to learn how to play the bassoon.",
+          "Tom wants to learn how to play the bassoon."
+        ]
+      },
+      {
+        "word": "complaining",
+        "score": 0.8,
+        "examples": [
+          "He is always complaining.",
+          "You are always complaining."
+        ]
+      },
+      {
+        "word": "storey",
+        "score": 0.784,
+        "examples": [
+          "Their flat is on the top storey of the building.",
+          "Our office is on the fourth storey of the building."
+        ]
+      },
+      {
+        "word": "hogwash",
+        "score": 0.9,
+        "examples": [
+          "I think it's hogwash.",
+          "I think that's hogwash."
+        ]
+      },
+      {
+        "word": "southpaw",
+        "score": 0.906,
+        "examples": [
+          "I know that Tom is a southpaw.",
+          "I know Tom is a southpaw."
+        ]
+      },
+      {
+        "word": "carbonate",
+        "score": 0.946,
+        "examples": [
+          "Tom told me that he doesn't like carbonated drinks.",
+          "Tom told me he doesn't like carbonated drinks."
+        ]
+      },
+      {
+        "word": "molehill",
+        "score": 0.854,
+        "examples": [
+          "Tom made a mountain out of a molehill.",
+          "He loves to make a mountain out of a molehill."
+        ]
+      },
+      {
+        "word": "bush",
+        "score": 0.891,
+        "examples": [
+          "A bird in the hand is worth two in the bush.",
+          "A bird in the hand is better than two in the bush."
+        ]
+      },
+      {
+        "word": "sledding",
+        "score": 0.816,
+        "examples": [
+          "Tom and Mary went dog-sledding.",
+          "Tom went dog-sledding."
+        ]
+      },
+      {
+        "word": "fainting",
+        "score": 0.926,
+        "examples": [
+          "I was on verge of fainting.",
+          "She was on verge of fainting."
+        ]
+      },
+      {
+        "word": "expelled",
+        "score": 0.881,
+        "examples": [
+          "His son was expelled from school.",
+          "He was expelled from school."
+        ]
+      },
+      {
+        "word": "staying",
+        "score": 0.819,
+        "examples": [
+          "How long do you plan on staying here?",
+          "How long do you plan on staying in this country?"
+        ]
+      },
+      {
+        "word": "flashcard",
+        "score": 0.854,
+        "examples": [
+          "Tom uses flashcards to study vocabulary.",
+          "I use flashcards to study French vocabulary."
+        ]
+      },
+      {
+        "word": "decaffeinated",
+        "score": 0.928,
+        "examples": [
+          "I only drink decaffeinated coffee.",
+          "Tom only drinks decaffeinated coffee."
+        ]
+      },
+      {
+        "word": "backed",
+        "score": 0.925,
+        "examples": [
+          "He backed his car into the garage.",
+          "She backed her car into the garage."
+        ]
+      },
+      {
+        "word": "ambidextrous",
+        "score": 0.925,
+        "examples": [
+          "Tom told me that he was ambidextrous.",
+          "Tom told me he was ambidextrous."
+        ]
+      },
+      {
+        "word": "evacuated",
+        "score": 0.955,
+        "examples": [
+          "The people were evacuated because of the flood.",
+          "People were evacuated because of the flood."
+        ]
+      },
+      {
+        "word": "lacking",
+        "score": 0.983,
+        "examples": [
+          "He is lacking in common sense.",
+          "She is lacking in common sense."
+        ]
+      },
+      {
+        "word": "sprawled",
+        "score": 0.918,
+        "examples": [
+          "He is sprawled out on the sofa.",
+          "Tom is sprawled out on the sofa."
+        ]
+      },
+      {
+        "word": "miffed",
+        "score": 0.915,
+        "examples": [
+          "I hope that you're not too miffed.",
+          "I hope you're not too miffed."
+        ]
+      },
+      {
+        "word": "dictated",
+        "score": 0.854,
+        "examples": [
+          "Tom dictated a letter to his secretary.",
+          "He dictated several letters to his secretary."
+        ]
+      },
+      {
+        "word": "smirking",
+        "score": 0.941,
+        "examples": [
+          "What are you smirking at?",
+          "What are you smirking about?"
+        ]
+      },
+      {
+        "word": "watered",
+        "score": 0.947,
+        "examples": [
+          "When was the last time you watered the garden?",
+          "When was the last time that you watered the garden?"
+        ]
+      },
+      {
+        "word": "ethane",
+        "score": 0.931,
+        "examples": [
+          "The plant steam-cracks ethane to produce ethylene.",
+          "The plant is steam-cracking ethane to produce ethylene."
+        ]
+      },
+      {
+        "word": "brainwashed",
+        "score": 0.787,
+        "examples": [
+          "Do you think Tom has been brainwashed?",
+          "Tom has been brainwashed."
+        ]
+      },
+      {
+        "word": "repairable",
+        "score": 0.925,
+        "examples": [
+          "Do you think that this is repairable?",
+          "Do you think this is repairable?"
+        ]
+      },
+      {
+        "word": "refused",
+        "score": 0.871,
+        "examples": [
+          "The horse stopped and refused to go any further.",
+          "The horse stopped and refused to go on."
+        ]
+      },
+      {
+        "word": "pint",
+        "score": 0.833,
+        "examples": [
+          "Beer is sold by the pint.",
+          "Milk is sold by the pint."
+        ]
+      },
+      {
+        "word": "theatre",
+        "score": 0.8,
+        "examples": [
+          "We are going to the theatre tonight.",
+          "We are going to the theatre after dinner."
+        ]
+      },
+      {
+        "word": "emoji",
+        "score": 0.867,
+        "examples": [
+          "He added a smiling emoji to the message.",
+          "She added a smiling emoji to the end of her message."
+        ]
+      }
+    ],
+    "negationCandidates": [
+      {
+        "word": "also",
+        "en": "The weather was not only cold, but also wet.",
+        "zh": "天气又冷又湿。"
+      },
+      {
+        "word": "hard",
+        "en": "Tom was trying hard not to laugh out loud.",
+        "zh": "汤姆拼命地忍住笑声。"
+      },
+      {
+        "word": "laugh",
+        "en": "Tom was trying hard not to laugh out loud.",
+        "zh": "汤姆拼命地忍住笑声。"
+      },
+      {
+        "word": "apparently",
+        "en": "Apparently, there is nothing that cannot happen today.",
+        "zh": "显然，今天什么事都有可能发生。"
+      },
+      {
+        "word": "weather",
+        "en": "The weather was not only cold, but also wet.",
+        "zh": "天气又冷又湿。"
+      },
+      {
+        "word": "wet",
+        "en": "The weather was not only cold, but also wet.",
+        "zh": "天气又冷又湿。"
+      },
+      {
+        "word": "loud",
+        "en": "Tom was trying hard not to laugh out loud.",
+        "zh": "汤姆拼命地忍住笑声。"
+      },
+      {
+        "word": "lane",
+        "en": "Don't change lanes without signaling.",
+        "zh": "变道前一定要打转向灯。"
+      },
+      {
+        "word": "cease",
+        "en": "His memory never ceases to astonish me.",
+        "zh": "他的记忆力总让我吃惊。"
+      },
+      {
+        "word": "cease",
+        "en": "His behavior never ceases to surprise me.",
+        "zh": "他的所作所为总是让我惊讶。"
+      },
+      {
+        "word": "routinely",
+        "en": "he routinely parked in a no-parking zone",
+        "zh": "他经常把车停在禁止停车的区域。"
+      },
+      {
+        "word": "damp",
+        "en": "The weather was not only cold, it was also damp.",
+        "zh": "天气又冷又湿。"
+      },
+      {
+        "word": "thirteen",
+        "en": "Thirteen percent said no.",
+        "zh": "13% 表示反對。"
+      },
+      {
+        "word": "smoothly",
+        "en": "This zipper doesn't zip smoothly.",
+        "zh": "這拉鍊卡卡的。"
+      },
+      {
+        "word": "undo",
+        "en": "What is done cannot be undone.",
+        "zh": "覆水難收。"
+      },
+      {
+        "word": "batch",
+        "en": "Mary made a batch of cupcakes for the party, and they were eaten in no time.",
+        "zh": "玛丽为聚会做了一批纸杯蛋糕，很快就被吃光了。"
+      },
+      {
+        "word": "mince",
+        "en": "He doesn't mince words.",
+        "zh": "他说话直截了当。"
+      },
+      {
+        "word": "heater",
+        "en": "The heater doesn't work.",
+        "zh": "暖氣壞了。"
+      },
+      {
+        "word": "nipple",
+        "en": "The baby would not drink from the bottle until its nipple was changed.",
+        "zh": "直到换了奶嘴，宝宝才愿意用奶瓶喝奶。"
+      },
+      {
+        "word": "zip",
+        "en": "This zipper doesn't zip smoothly.",
+        "zh": "這拉鍊卡卡的。"
+      },
+      {
+        "word": "obese",
+        "en": "Tom is obese, isn't he?",
+        "zh": "汤姆很胖，是吧？"
+      },
+      {
+        "word": "zipper",
+        "en": "This zipper doesn't zip smoothly.",
+        "zh": "這拉鍊卡卡的。"
+      },
+      {
+        "word": "astonish",
+        "en": "His memory never ceases to astonish me.",
+        "zh": "他的记忆力总让我吃惊。"
+      },
+      {
+        "word": "bathing",
+        "en": "There is no bathing at this beach.",
+        "zh": "这片海滩禁止游泳。"
+      },
+      {
+        "word": "trying",
+        "en": "Tom was trying hard not to laugh out loud.",
+        "zh": "汤姆拼命地忍住笑声。"
+      },
+      {
+        "word": "vending",
+        "en": "This vending machine isn't working.",
+        "zh": "這台自動販賣機故障了。"
+      },
+      {
+        "word": "adhesion",
+        "en": "Her adhesion to the principle of equal treatment never wavered.",
+        "zh": "她始终坚定支持平等对待这一原则。"
+      },
+      {
+        "word": "teary",
+        "en": "No wonder Ryan was teary; he missed his parents.",
+        "zh": "難怪瑞安之前在哭；他想念父母了。"
+      },
+      {
+        "word": "unturned",
+        "en": "Leave no stone unturned.",
+        "zh": "把这里翻个底朝天！"
+      },
+      {
+        "word": "gab",
+        "en": "There was too much gab and not enough work.",
+        "zh": "闲聊太多，干活太少。"
+      },
+      {
+        "word": "signaling",
+        "en": "Don't change lanes without signaling.",
+        "zh": "变道前一定要打转向灯。"
+      },
+      {
+        "word": "chained",
+        "en": "The steps are chained together, so one cannot begin until the previous one is complete.",
+        "zh": "这些步骤是串联起来的，前一步完成后才能开始下一步。"
+      },
+      {
+        "word": "undone",
+        "en": "What is done cannot be undone.",
+        "zh": "覆水難收。"
+      },
+      {
+        "word": "unflagging",
+        "en": "His unflagging efforts have not gone unnoticed.",
+        "zh": "他的坚持得到了注意。"
+      }
+    ],
+    "homophoneCandidates": [
+      {
+        "word": "a",
+        "other": "uh",
+        "pronunciations": [
+          "/eɪ/, /ə/",
+          "/ʌ/"
+        ]
+      },
+      {
+        "word": "for",
+        "other": "fur",
+        "pronunciations": [
+          "/fɔːr/, /fər/, /frər/",
+          "/fɜːr/"
+        ]
+      },
+      {
+        "word": "forward",
+        "other": "foreword",
+        "pronunciations": [
+          "/ˈfɔːrwərd/",
+          "/ˈfɔːrˌwɜːrd/"
+        ]
+      },
+      {
+        "word": "dialogue",
+        "other": "dialog",
+        "pronunciations": [
+          "/ˈdaɪəˌlɔːɡ/",
+          "/ˈdaɪəlɔːɡ/"
+        ]
+      },
+      {
+        "word": "inquiry",
+        "other": "enquiry",
+        "pronunciations": [
+          "/ˌɪnˈkwaɪˌriː/, /ɪnkwərri/",
+          "/ɪnˈkwaɪˌriː/"
+        ]
+      },
+      {
+        "word": "catalog",
+        "other": "catalogue",
+        "pronunciations": [
+          "/ˈkætəlɔːɡ/",
+          "/ˈkætəˌlɔːɡ/"
+        ]
+      },
+      {
+        "word": "uh",
+        "other": "a",
+        "pronunciations": [
+          "/ʌ/",
+          "/eɪ/, /ə/"
+        ]
+      },
+      {
+        "word": "fur",
+        "other": "for",
+        "pronunciations": [
+          "/fɜːr/",
+          "/fɔːr/, /fər/, /frər/"
+        ]
+      },
+      {
+        "word": "goodbye",
+        "other": "goodby",
+        "pronunciations": [
+          "/ˌɡʊdˈbaɪ/",
+          "/ˈɡʊdˌbaɪ/"
+        ]
+      },
+      {
+        "word": "catalogue",
+        "other": "catalog",
+        "pronunciations": [
+          "/ˈkætəˌlɔːɡ/",
+          "/ˈkætəlɔːɡ/"
+        ]
+      },
+      {
+        "word": "elusive",
+        "other": "illusive",
+        "pronunciations": [
+          "/ɪˈluːsɪv/",
+          "/ˌɪˈluːsɪv/"
+        ]
+      },
+      {
+        "word": "cache",
+        "other": "cachet",
+        "pronunciations": [
+          "/kæʃ/, /kæˈʃeɪ/",
+          "/ˈkæʃeɪ/"
+        ]
+      },
+      {
+        "word": "cocoa",
+        "other": "coco",
+        "pronunciations": [
+          "/ˈkoʊkoʊ/",
+          "/ˈkoʊˌkoʊ/"
+        ]
+      },
+      {
+        "word": "fir",
+        "other": "for",
+        "pronunciations": [
+          "/fɜːr/",
+          "/fɔːr/, /fər/, /frər/"
+        ]
+      },
+      {
+        "word": "borough",
+        "other": "burro",
+        "pronunciations": [
+          "/ˈbɜːrˌoʊ/",
+          "/ˈbɜːroʊ/"
+        ]
+      },
+      {
+        "word": "borough",
+        "other": "burrow",
+        "pronunciations": [
+          "/ˈbɜːrˌoʊ/",
+          "/ˈbɜːroʊ/"
+        ]
+      },
+      {
+        "word": "burrow",
+        "other": "borough",
+        "pronunciations": [
+          "/ˈbɜːroʊ/",
+          "/ˈbɜːrˌoʊ/"
+        ]
+      },
+      {
+        "word": "marquee",
+        "other": "marquis",
+        "pronunciations": [
+          "/mɑːrˈkiː/",
+          "/ˌmɑːrˈkiː/"
+        ]
+      },
+      {
+        "word": "err",
+        "other": "or",
+        "pronunciations": [
+          "/er/, /ɜːr/",
+          "/ɔːr/, /ər/"
+        ]
+      },
+      {
+        "word": "enquirer",
+        "other": "inquirer",
+        "pronunciations": [
+          "/ɪnˈkwaɪrər/",
+          "/ˌɪnˈkwaɪrər/"
+        ]
+      },
+      {
+        "word": "anti",
+        "other": "auntie",
+        "pronunciations": [
+          "/ˈænˌtaɪ/, /ˈænˌtiː/",
+          "/ˈænti/, /ˈɔːnti/"
+        ]
+      },
+      {
+        "word": "anti",
+        "other": "ante",
+        "pronunciations": [
+          "/ˈænˌtaɪ/, /ˈænˌtiː/",
+          "/ˈænti/"
+        ]
+      },
+      {
+        "word": "papa",
+        "other": "poppa",
+        "pronunciations": [
+          "/ˈpɑːˌpʌ/",
+          "/ˈpɑːpə/"
+        ]
+      },
+      {
+        "word": "dialog",
+        "other": "dialogue",
+        "pronunciations": [
+          "/ˈdaɪəlɔːɡ/",
+          "/ˈdaɪəˌlɔːɡ/"
+        ]
+      },
+      {
+        "word": "turbo",
+        "other": "turbot",
+        "pronunciations": [
+          "/ˈtɜːrboʊ/",
+          "/ˈtɜːrˌbʌt/, /ˌtɜːrˈboʊ/"
+        ]
+      },
+      {
+        "word": "cachet",
+        "other": "cache",
+        "pronunciations": [
+          "/ˈkæʃeɪ/",
+          "/kæʃ/, /kæˈʃeɪ/"
+        ]
+      },
+      {
+        "word": "sundae",
+        "other": "Sunday",
+        "pronunciations": [
+          "/ˈsʌndeɪ/",
+          "/ˈsʌnˌdeɪ/, /ˈsʌnˌdiː/"
+        ]
+      },
+      {
+        "word": "foreword",
+        "other": "forward",
+        "pronunciations": [
+          "/ˈfɔːrˌwɜːrd/",
+          "/ˈfɔːrwərd/"
+        ]
+      },
+      {
+        "word": "inquirer",
+        "other": "enquirer",
+        "pronunciations": [
+          "/ˌɪnˈkwaɪrər/",
+          "/ɪnˈkwaɪrər/"
+        ]
+      },
+      {
+        "word": "marquis",
+        "other": "marquee",
+        "pronunciations": [
+          "/ˌmɑːrˈkiː/",
+          "/mɑːrˈkiː/"
+        ]
+      },
+      {
+        "word": "burro",
+        "other": "borough",
+        "pronunciations": [
+          "/ˈbɜːroʊ/",
+          "/ˈbɜːrˌoʊ/"
+        ]
+      },
+      {
+        "word": "enquiry",
+        "other": "inquiry",
+        "pronunciations": [
+          "/ɪnˈkwaɪˌriː/",
+          "/ˌɪnˈkwaɪˌriː/, /ɪnkwərri/"
+        ]
+      },
+      {
+        "word": "auntie",
+        "other": "anti",
+        "pronunciations": [
+          "/ˈænti/, /ˈɔːnti/",
+          "/ˈænˌtaɪ/, /ˈænˌtiː/"
+        ]
+      },
+      {
+        "word": "pizzazz",
+        "other": "pizazz",
+        "pronunciations": [
+          "/ˌpɪˈzæz/",
+          "/pɪˈzæz/"
+        ]
+      },
+      {
+        "word": "ante",
+        "other": "anti",
+        "pronunciations": [
+          "/ˈænti/",
+          "/ˈænˌtaɪ/, /ˈænˌtiː/"
+        ]
+      },
+      {
+        "word": "coco",
+        "other": "cocoa",
+        "pronunciations": [
+          "/ˈkoʊˌkoʊ/",
+          "/ˈkoʊkoʊ/"
+        ]
+      },
+      {
+        "word": "poppa",
+        "other": "papa",
+        "pronunciations": [
+          "/ˈpɑːpə/",
+          "/ˈpɑːˌpʌ/"
+        ]
+      },
+      {
+        "word": "illusive",
+        "other": "elusive",
+        "pronunciations": [
+          "/ˌɪˈluːsɪv/",
+          "/ɪˈluːsɪv/"
+        ]
+      },
+      {
+        "word": "turbot",
+        "other": "turbo",
+        "pronunciations": [
+          "/ˈtɜːrˌbʌt/, /ˌtɜːrˈboʊ/",
+          "/ˈtɜːrboʊ/"
+        ]
+      },
+      {
+        "word": "pizazz",
+        "other": "pizzazz",
+        "pronunciations": [
+          "/pɪˈzæz/",
+          "/ˌpɪˈzæz/"
+        ]
+      },
+      {
+        "word": "goodby",
+        "other": "goodbye",
+        "pronunciations": [
+          "/ˈɡʊdˌbaɪ/",
+          "/ˌɡʊdˈbaɪ/"
+        ]
+      },
+      {
+        "word": "Sunday",
+        "other": "sundae",
+        "pronunciations": [
+          "/ˈsʌnˌdeɪ/, /ˈsʌnˌdiː/",
+          "/ˈsʌndeɪ/"
+        ]
+      }
+    ],
+    "unusualSelfForms": [],
+    "invalidFields": []
+  },
+  "disclaimer": "规则匹配仅提供候选；未进行逐词专业人工校验。"
+}

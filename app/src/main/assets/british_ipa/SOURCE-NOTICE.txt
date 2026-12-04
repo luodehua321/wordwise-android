@@ -8,14 +8,22 @@ Original path: data/en_UK.txt
 SHA-256: 221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77
 https://github.com/melissaboiko/ipacards
 
-en_UK.txt is the complete, unmodified UTF-8 source, not a binary-only copy.
-ipa-dict-README.md reproduces the pinned upstream attribution and licensing.
-LICENSE-GPL-3.0.txt reproduces the upstream GPL-3.0 license in full.
-The app selects exact spellings from this file; pronunciation text is unchanged.
+Corresponding Source repository (GPL-3.0):
+https://github.com/luodehua321/wordwise-android
+
+In the source repository (app/src/main/assets/british_ipa/ and tools/):
+- en_UK.txt is the complete, unmodified UTF-8 source, not a binary-only copy.
+- original-uk-pronunciation-v25.json.gz retains the original pronunciations.
+- The conversion scripts, reviewed override list and v27 spelling aliases are provided alongside the data.
+Compact release APKs ship LICENSE-GPL-3.0.txt, ipa-dict-README.md, and this SOURCE-NOTICE.txt,
+while full Corresponding Source is publicly hosted at the repository URL above under GPL-3.0 §6(d).
+Some v27 British readings are matched through equivalent British spellings; a small set is explicitly reviewed.
 supplement.json contains project-reviewed missing readings, with references.
 No automatic US-to-UK transformation is applied. Unattested entries are empty.
-Run: python3 extract_british_ipa.py ../vocabulary.json output.json
-Omit output.json for read-only verification of every UK field.
+extract_british_ipa.py documents the historical original-source selection only.
+For the current project, run python3 tools/british_pronunciations.py --check.
+To regenerate learner IPA, run python3 tools/convert_british_learner_ipa.py
+from the full project source, followed by tools/prepare_vocabulary.py.
 The same extraction is used by tools/british_pronunciations.py and
 tools/build_vocabulary.py in the project source. The original source and
-extraction code are provided alongside the data under GPL-3.0.
+extraction code are provided under GPL-3.0.

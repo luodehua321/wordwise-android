@@ -1,0 +1,14 @@
+{
+  "immerse": {
+    "oldEn": "He immersed himself into his studies",
+    "en": "He immersed himself in his studies.",
+    "zh": "他全身心地投入学习。",
+    "reason": "固定搭配为 immerse oneself in；补全句末标点。"
+  },
+  "scurry": {
+    "oldEn": "so terrified by the extraordinary ebbing of the sea that they scurried to higher ground",
+    "en": "They were so terrified by the unusual retreat of the sea that they scurried to higher ground.",
+    "zh": "海水异常退去令他们惊恐万分，他们匆忙跑向高处。",
+    "reason": "原句缺少主句谓语，改为完整句子。"
+  }
+}

@@ -1,0 +1,539 @@
+[
+  {
+    "wordId": "overweight",
+    "original": {
+      "en": "Tom was a little overweight when he was a child.",
+      "zh": "湯姆在小时候有點超重。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6882677 (CK) & #6959858 (verdastelo9604)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/6882677",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/6959858",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacementEn": "The doctor discussed healthy habits with the overweight patient.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "deepest",
+    "original": {
+      "en": "The lake is deepest at this point.",
+      "zh": "这是湖的最深处。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #59356 (CK) & #333071 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/59356",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/333071",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacementEn": "She shared her deepest concerns with a friend.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "lieutenant",
+    "original": {
+      "en": "Tom wasn't a lieutenant.",
+      "zh": "汤姆并不是中尉。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #6355410 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/6355410",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "replacementEn": "The lieutenant led the team across the bridge.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "serial",
+    "original": {
+      "en": "Tom had no idea that Mary was a serial killer.",
+      "zh": "汤姆不知道玛丽是个连环杀手。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1042558 (CK) & #8638443 (slo_oth)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/1042558",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/8638443",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacementEn": "The serial number is printed on the back of the device.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "furnish",
+    "original": {
+      "en": "They furnished the library with many books.",
+      "zh": "他们给图书馆提供了很多书。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #306939 (CK) & #333746 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/306939",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/333746",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacementEn": "They plan to furnish the apartment with secondhand furniture.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "shield",
+    "original": {
+      "en": "I tried to shield you from this.",
+      "zh": "我曾试图保护你，不让你受到这件事的影响。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #8017981 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/8017981",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "replacementEn": "A hat can help shield your face from the sun.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "bowling",
+    "original": {
+      "en": "Even though I enjoy bowling, I haven't gone bowling recently.",
+      "zh": "虽然我享受打保龄球，但是我最近没有去打保龄球。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6337865 (CK) & #8658806 (slo_oth)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/6337865",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/8658806",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacementEn": "We went bowling together after dinner.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "siege",
+    "original": {
+      "en": "The city was under siege.",
+      "zh": "那座城市当时被围困着。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #12208265 (Miktsoanit) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/12208265",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "replacementEn": "The siege lasted for several months.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "monk",
+    "original": {
+      "en": "Tom decided to become a monk.",
+      "zh": "汤姆(Tom)决定出家为僧。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4700075 (CK) & #8500224 (black333)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/4700075",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/8500224",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacementEn": "The monk welcomed visitors to the temple.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "inclined",
+    "original": {
+      "en": "I'm inclined to agree with you.",
+      "zh": "我倾向于同意你的意见。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #3904214 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3904214",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "replacementEn": "The path is inclined, so walk carefully.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "statute",
+    "original": {
+      "en": "Such crimes have no statute of limitations.",
+      "zh": "此类犯罪没有诉讼时效限制。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #10147135 (AlanF_US) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/10147135",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创复核 v16（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "replacementEn": "The statute sets out the rights of tenants.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "mysterious",
+    "original": {
+      "en": "This place has a mysterious atmosphere.",
+      "zh": "这个地方有一种神秘的气氛。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2105 (CK) & #1778272 (sadhen)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/2105",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/1778272",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacementEn": "A mysterious light appeared in the sky.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "sturdy",
+    "original": {
+      "en": "This bed looks sturdy.",
+      "zh": "这张床看起来很结实。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #11071011 (sundown) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/11071011",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "replacementEn": "The box is sturdy enough to hold the books.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "proponent",
+    "original": {
+      "en": "She is a strong proponent of free public libraries.",
+      "zh": "她是免费公共图书馆的坚定支持者。",
+      "source": "Open Dictionary v2.0（基于维基词典的机器扩写）",
+      "attribution": "ahpxex/open-dictionary contributors and Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "translationSourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceEntryId": "b5ca10c8-7a9f-59a9-a4fd-01a34f71b053",
+      "sourceSenseId": "s1",
+      "sourcePos": "noun",
+      "sourceSnapshotSHA256": "95026a4b78aa83f1f32481e8ff30ea3f7d942b648b3d6e66ef64ca3a194cb66e",
+      "sourceHeadwordUrl": "https://en.wiktionary.org/wiki/proponent",
+      "generationDisclosure": "Public dataset: Wiktionary-grounded model-generated learner content."
+    },
+    "replacementEn": "A proponent of the proposal explained its benefits.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "anxious",
+    "original": {
+      "en": "Tom is anxious to know the result.",
+      "zh": "汤姆急着想知道结果。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3446973 (CK) & #5095204 (mirrorvan)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3446973",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/5095204",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacementEn": "She felt anxious before the interview.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "dial",
+    "original": {
+      "en": "In case of fire, dial 119.",
+      "zh": "遇到火灾打119。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #23815 (xtofu80) & #512164 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/23815",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/512164",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacementEn": "Turn the dial to adjust the volume.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "insult",
+    "original": {
+      "en": "I didn't mean to insult anybody.",
+      "zh": "我沒有想要冒犯誰。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6221954 (CK) & #13137958 (LeviHighway)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/6221954",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/13137958",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacementEn": "He apologized for the insult.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "linebacker",
+    "original": {
+      "en": "The linebacker stopped the runner before he reached the end zone.",
+      "zh": "线卫在跑球员到达达阵区之前将他拦了下来。",
+      "source": "Open Dictionary v2.0（基于维基词典的机器扩写）",
+      "attribution": "ahpxex/open-dictionary contributors and Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "translationSourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceEntryId": "d4d39e2e-6271-5e65-8a24-92a9d729cedd",
+      "sourceSenseId": "s1",
+      "sourcePos": "noun",
+      "sourceSnapshotSHA256": "95026a4b78aa83f1f32481e8ff30ea3f7d942b648b3d6e66ef64ca3a194cb66e",
+      "sourceHeadwordUrl": "https://en.wiktionary.org/wiki/linebacker",
+      "generationDisclosure": "Public dataset: Wiktionary-grounded model-generated learner content."
+    },
+    "replacementEn": "The linebacker practiced tackling with the team.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "bud",
+    "original": {
+      "en": "The apple trees are beginning to bud.",
+      "zh": "苹果树开始发芽了。",
+      "source": "Open Dictionary v2.0（基于维基词典的机器扩写）",
+      "attribution": "ahpxex/open-dictionary contributors and Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "translationSourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceEntryId": "c57e7d01-0c47-56be-8e89-d601465591de",
+      "sourceSenseId": "s1",
+      "sourcePos": "verb",
+      "sourceSnapshotSHA256": "95026a4b78aa83f1f32481e8ff30ea3f7d942b648b3d6e66ef64ca3a194cb66e",
+      "sourceHeadwordUrl": "https://en.wiktionary.org/wiki/bud",
+      "generationDisclosure": "Public dataset: Wiktionary-grounded model-generated learner content."
+    },
+    "replacementEn": "A flower bud opened in the morning sun.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "reap",
+    "original": {
+      "en": "As you sow, so shall you reap.",
+      "zh": "种瓜得瓜，种豆得豆。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #406268 (blay_paul) & #333123 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/406268",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/333123",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacementEn": "Farmers reap the wheat in summer.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "closing",
+    "original": {
+      "en": "Would you mind closing the window?",
+      "zh": "你介意我關窗戶嗎？",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #274239 (CK) & #865378 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/274239",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/865378",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacementEn": "The museum announced the closing time.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "shopper",
+    "original": {
+      "en": "The shopper compared the prices before choosing a jacket.",
+      "zh": "这位购物者比较了价格后才选了一件夹克。",
+      "source": "Open Dictionary v2.0（基于维基词典的机器扩写）",
+      "attribution": "ahpxex/open-dictionary contributors and Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "translationSourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceEntryId": "b3f2b31c-fb28-5067-adba-f6bf59b33157",
+      "sourceSenseId": "s1",
+      "sourcePos": "noun",
+      "sourceSnapshotSHA256": "95026a4b78aa83f1f32481e8ff30ea3f7d942b648b3d6e66ef64ca3a194cb66e",
+      "sourceHeadwordUrl": "https://en.wiktionary.org/wiki/shopper",
+      "generationDisclosure": "Public dataset: Wiktionary-grounded model-generated learner content."
+    },
+    "replacementEn": "A shopper asked where the checkout was.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "tug",
+    "original": {
+      "en": "Tom tugged on the rope.",
+      "zh": "汤姆拉了拉绳子。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #2958396 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/2958396",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "replacementEn": "The child gave her sleeve a gentle tug.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "speculate",
+    "original": {
+      "en": "I wouldn't want to speculate.",
+      "zh": "我不想妄加猜测。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #2013625 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/2013625",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "replacementEn": "It is too early to speculate about the cause.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "supporting",
+    "original": {
+      "en": "Thanks for supporting me.",
+      "zh": "谢谢你支持我。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #4499724 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/4499724",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "replacementEn": "The film features her in a supporting role.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "southeastern",
+    "original": {
+      "en": "Croatia is a country in the southeastern part of Europe.",
+      "zh": "克罗地亚是欧洲东南部的一个国家。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #1396255 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/1396255",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "replacementEn": "The storm reached the southeastern coast overnight.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "node",
+    "original": {
+      "en": "A small node has formed on the stem.",
+      "zh": "茎上形成了一个小节结。",
+      "source": "Open Dictionary v2.0（基于维基词典的机器扩写）",
+      "attribution": "ahpxex/open-dictionary contributors and Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "translationSourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceEntryId": "5cce88cf-8d1c-5deb-8c4f-bc2d83a7c55e",
+      "sourceSenseId": "s1",
+      "sourcePos": "noun",
+      "sourceSnapshotSHA256": "95026a4b78aa83f1f32481e8ff30ea3f7d942b648b3d6e66ef64ca3a194cb66e",
+      "sourceHeadwordUrl": "https://en.wiktionary.org/wiki/node",
+      "generationDisclosure": "Public dataset: Wiktionary-grounded model-generated learner content."
+    },
+    "reason": "修正中文译文"
+  },
+  {
+    "wordId": "niche",
+    "originalMeaningZh": "n. 壁龛\nvt. 放入壁龛, 安顿",
+    "reason": "补充例句使用的常见义项"
+  },
+  {
+    "wordId": "predictor",
+    "originalMeaningZh": "n. 预言者",
+    "reason": "补充例句使用的常见义项"
+  },
+  {
+    "wordId": "boomer",
+    "originalMeaningZh": "n. 往来无定的临时工",
+    "reason": "补充例句使用的常见义项"
+  },
+  {
+    "wordId": "filing",
+    "originalMeaningZh": "n. 锉, 琢磨, 锉屑",
+    "reason": "补充例句使用的常见义项"
+  },
+  {
+    "wordId": "lingering",
+    "originalMeaningZh": "a. 拖延的",
+    "reason": "补充例句使用的常见义项"
+  },
+  {
+    "wordId": "node",
+    "originalMeaningZh": "n. 节, 结节, 瘤",
+    "reason": "补充例句使用的常见义项"
+  },
+  {
+    "wordId": "nigger",
+    "originalMeaningZh": "n. 黑人, 社会地位低下的人, 深棕色",
+    "reason": "补充例句使用的常见义项"
+  },
+  {
+    "wordId": "funky",
+    "originalMeaningZh": "a. 畏缩的, 怯懦的, 恶臭的",
+    "reason": "补充例句使用的常见义项"
+  },
+  {
+    "wordId": "hospice",
+    "originalMeaningZh": "n. 旅客住宿处, 收容所",
+    "reason": "补充例句使用的常见义项"
+  },
+  {
+    "wordId": "resilient",
+    "originalMeaningZh": "a. 弹回的, 有弹力的",
+    "reason": "补充例句使用的常见义项"
+  },
+  {
+    "wordId": "sucker",
+    "originalMeaningZh": "n. 乳儿, 吸管",
+    "reason": "补充例句使用的常见义项"
+  },
+  {
+    "wordId": "pitching",
+    "originalMeaningZh": "n. 护坡(石), 铺地石, 俯仰, (船的)上下颠簸",
+    "reason": "补充例句使用的常见义项"
+  },
+  {
+    "wordId": "marking",
+    "originalMeaningZh": "n. 印记, 印, 分",
+    "reason": "补充例句使用的常见义项"
+  },
+  {
+    "wordId": "entice",
+    "originalMeaningZh": "vt. 诱骗, 引诱, 怂恿",
+    "reason": "补充例句使用的常见义项"
+  },
+  {
+    "wordId": "acquit",
+    "original": {
+      "en": "Tom has been acquitted three times on lack of evidence.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #12070652 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/12070652",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "replacementEn": "The court decided to acquit him for lack of evidence.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "treadmill",
+    "original": {
+      "en": "Tom was sweating profusely after a half an hour on the treadmill.",
+      "zh": "汤姆在跑步机上跑了半小时后大汗淋漓。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #3630536 (patgfisher) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3630536",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "项目原创或修订译文（AI辅助，CC0）",
+      "translationLicense": "CC0 1.0",
+      "translationGenerationDisclosure": "AI-assisted translation; not independently expert reviewed."
+    },
+    "replacementEn": "Tom was sweating heavily after half an hour on the treadmill.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "hospice",
+    "original": {
+      "en": "Cancer is the leading cause for hospice care.",
+      "zh": "癌症是接受临终关怀的主要原因。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #895420 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/895420",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "项目原创或修订译文（AI辅助，CC0）",
+      "translationLicense": "CC0 1.0",
+      "translationGenerationDisclosure": "AI-assisted translation; not independently expert reviewed."
+    },
+    "replacementEn": "Hospice care can support patients and their families.",
+    "reason": "重复例句，改为不同语境"
+  },
+  {
+    "wordId": "balk",
+    "originalMeaningZh": "n. 障碍, 错误, 失败\nvt. 阻止, 错过, 推诿\nvi. 逡巡不前",
+    "reason": "补充例句使用的常见义项"
+  }
+]

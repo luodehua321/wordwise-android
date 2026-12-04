@@ -627,7 +627,8 @@ def validate(words):
             if not item['zh']:
                 assert all(item.get(key) for key in ['attribution', 'sourceUrl', 'licenseUrl'])
         assert all(set(item) == {'word', 'meaningZh', 'note'} and all(item.values()) for item in entry['confusables'])
-        assert len(entry['wordForms']) <= 6
+        # The verb be has seven distinct inflections; validate without truncation.
+        assert len(entry['wordForms']) <= 8
         assert all(set(item) == {'word', 'meaningZh'} and item['word'] and item['meaningZh'] for item in entry['wordForms'])
         assert len({item['word'] for item in entry['wordForms']}) == len(entry['wordForms'])
     full = sum(all(entry[key] for key in ['examples', 'collocations', 'derivatives', 'confusables']) for entry in words)

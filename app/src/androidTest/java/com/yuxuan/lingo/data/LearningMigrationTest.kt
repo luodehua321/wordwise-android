@@ -47,7 +47,8 @@ class LearningMigrationTest {
                 assertEquals(102L, progress.lastUnknownAt)
                 assertEquals(104L, progress.knownStreakStartedAt)
                 assertEquals(null, progress.masteredAt)
-                assertEquals(900L, progress.nextReviewAt)
+                val expectedDue = 999L + (1L + Math.floorMod(id.hashCode(), 7)) * 86_400_000L
+                assertEquals(expectedDue, progress.nextReviewAt)
                 assertEquals(4L, progress.lastAnsweredSequence)
                 assertEquals(7L, progress.retryAfterSequence)
                 assertEquals(listOf(true, false, true, true), upgraded.logs.map { it.known })
@@ -169,8 +170,15 @@ class LearningMigrationTest {
         } finally { context.deleteDatabase(name) }
     }
 
-    private fun firstAssetWord(): JSONObject = context.assets.open("vocabulary.json").bufferedReader()
-        .use { JSONObject(WordJsonCodec.readVocabulary(it).first().payload) }
+    private fun firstAssetWord(): JSONObject {
+        val prepared = context.assets.open("prepared_vocabulary.json").bufferedReader().use { JSONObject(it.readText()) }
+        val words = context.assets.open("prepared_vocabulary.bin").use { input ->
+            WordJsonCodec.checkedStream(input, prepared.getString("binarySha256")).use {
+                WordJsonCodec.readPreparedVocabulary(it, prepared.getString("sourceVocabularySha256"), prepared.getInt("wordCount"))
+            }
+        }
+        return JSONObject(WordJsonCodec.encode(words.first()))
+    }
 
     private fun createV1Database(name: String, word: JSONObject) {
         val file = context.getDatabasePath(name)

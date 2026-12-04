@@ -169,6 +169,9 @@ internal interface LearningDao {
     @Query("DELETE FROM review_progress WHERE wordId = :wordId")
     suspend fun deleteProgress(wordId: String)
 
+    @Query("SELECT EXISTS(SELECT 1 FROM words LIMIT 1)")
+    suspend fun hasWords(): Boolean
+
     @Query("SELECT COUNT(*) FROM words")
     suspend fun wordCount(): Int
 
@@ -177,9 +180,6 @@ internal interface LearningDao {
 
     @Query("SELECT * FROM words WHERE id = :id")
     suspend fun word(id: String): WordEntity?
-
-    @Query("SELECT * FROM words ORDER BY difficulty, frequencyRank, id LIMIT :limit OFFSET :offset")
-    suspend fun wordsPage(limit: Int, offset: Int): List<WordEntity>
 
     @Query("SELECT * FROM review_progress")
     suspend fun progress(): List<ReviewProgressEntity>
@@ -230,6 +230,36 @@ internal interface LearningDao {
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun saveProfile(profile: UserProfileEntity)
+
+    @Query("DELETE FROM calibration_answers")
+    suspend fun clearCalibrationAnswers()
+
+    @Query("DELETE FROM calibration_sessions")
+    suspend fun clearCalibrationSessions()
+
+    @Query("DELETE FROM answer_logs")
+    suspend fun clearLogs()
+
+    @Query("DELETE FROM review_progress")
+    suspend fun clearProgress()
+
+    @Query("DELETE FROM daily_study_time")
+    suspend fun clearStudyTimes()
+
+    @Query("DELETE FROM app_metadata WHERE `key` = :key OR `key` LIKE :prefix")
+    suspend fun deleteMetadataByKeyOrPrefix(key: String, prefix: String)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun saveProgressList(progress: List<ReviewProgressEntity>)
+
+    @Insert(onConflict = OnConflictStrategy.ABORT)
+    suspend fun insertLogs(logs: List<AnswerLogEntity>)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun saveStudyTimes(times: List<DailyStudyTimeEntity>)
+
+    @Insert(onConflict = OnConflictStrategy.ABORT)
+    suspend fun insertCalibrationAnswers(answers: List<CalibrationAnswerEntity>)
 }
 
 @Database(

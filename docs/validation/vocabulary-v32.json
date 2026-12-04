@@ -1,0 +1,46 @@
+{
+  "learningOrderVersion": "learning-order-v6",
+  "bandCounts": {
+    "1": 938,
+    "2": 1017,
+    "3": 1551,
+    "4": 1863,
+    "5": 2110,
+    "6": 2969,
+    "7": 4014,
+    "8": 5238,
+    "9": 5761,
+    "10": 2706
+  },
+  "studyHeadwordCounts": {
+    "1": 937,
+    "2": 979,
+    "3": 1504,
+    "4": 1859,
+    "5": 2105,
+    "6": 2950,
+    "7": 3959,
+    "8": 5098,
+    "9": 5396,
+    "10": 2384
+  },
+  "changes": {
+    "relevelChanged": 0,
+    "relatedBefore": 5762,
+    "relatedAfter": 5762
+  },
+  "coverage": {
+    "pronunciationUs": 28167,
+    "pronunciationUk": 27377,
+    "examples": 23679,
+    "bilingualExamples": 21742,
+    "untranslatedExamples": 2766,
+    "wordForms": 18237,
+    "derivatives": 14463,
+    "synonyms": 16292,
+    "collocations": 10268,
+    "confusables": 12549,
+    "inflectionHeadwords": 996,
+    "relatedPronunciations": 5762
+  }
+}

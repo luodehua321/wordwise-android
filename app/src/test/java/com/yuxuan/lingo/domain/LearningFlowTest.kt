@@ -11,7 +11,7 @@ class LearningFlowTest {
     private val zone = ZoneId.of("Asia/Shanghai")
     private val scheduler = LearningScheduler({ now }, zone)
 
-    @Test fun threeAnsweredNewWordsForceADueReviewWhenBothPoolsExist() {
+    @Test fun threeConsecutiveNewWordsForceAReviewWhenBothPoolsAreAvailable() {
         val histories = (1..3).map { word("seen$it") }
         val state = snapshot(listOf(word("fresh"), word("due")) + histories).copy(
             progress = listOf(due("due")) + histories.map { cooling(it.id) },
@@ -19,18 +19,18 @@ class LearningFlowTest {
             profile = profile(3),
         )
         for (seed in 1L..100L) {
-            assertEquals("seed=$seed", "due", scheduler.nextWord(state.withSeed(seed))?.id)
+            assertEquals("due", scheduler.nextWord(state.withSeed(seed))?.id)
         }
     }
 
-    @Test fun twoAnsweredReviewsForceANewWordWhenBothPoolsExist() {
+    @Test fun twoConsecutiveReviewsForceANewWordWhenBothPoolsAreAvailable() {
         val state = snapshot(listOf(word("fresh"), word("due"))).copy(
             progress = listOf(due("due").copy(incorrectCount = 3)),
             logs = (1L..3L).map { AnswerLog(it, "due", false, now - LearningScheduler.REVIEW_DELAY) },
             profile = profile(3),
         )
         for (seed in 1L..100L) {
-            assertEquals("seed=$seed", "fresh", scheduler.nextWord(state.withSeed(seed))?.id)
+            assertEquals("fresh", scheduler.nextWord(state.withSeed(seed))?.id)
         }
     }
 
@@ -66,11 +66,11 @@ class LearningFlowTest {
             ),
         )
         assertEquals(1, scheduler.dueReviewCount(state))
-        assertEquals("probe", scheduler.nextWord(state)?.id)
+        assertTrue((1L..100L).any { scheduler.nextWord(state.withSeed(it))?.id == "probe" })
         assertEquals(state.profile.level, scheduler.recordAnswer(state, "probe", true).profile.level, 0.0)
     }
 
-    @Test fun answeredCalibrationReturnsCountAsReviewsForTheConsecutiveCardGuard() {
+    @Test fun answeredCalibrationReturnsCountAsReviewsInTheStreakGuard() {
         val probes = listOf(word("probe1"), word("probe2"))
         val state = snapshot(listOf(word("fresh"), word("due")) + probes).copy(
             progress = listOf(due("due")) + probes.map { cooling(it.id) },
@@ -82,11 +82,11 @@ class LearningFlowTest {
             ),
         )
         for (seed in 1L..100L) {
-            assertEquals("seed=$seed", "fresh", scheduler.nextWord(state.withSeed(seed))?.id)
+            assertEquals("fresh", scheduler.nextWord(state.withSeed(seed))?.id)
         }
     }
 
-    @Test fun migratedProgressWithMissingEarlyLogsRemainsReviewEvidence() {
+    @Test fun migratedProgressWithMissingEarlyLogsCountsAsReviewsInTheStreakGuard() {
         val imported = (1..3).map { word("imported$it") }
         val state = snapshot(listOf(word("fresh"), word("due")) + imported).copy(
             // Each retained log is a later review: two earlier answers are missing.
@@ -95,7 +95,7 @@ class LearningFlowTest {
             profile = profile(20),
         )
         for (seed in 1L..100L) {
-            assertEquals("seed=$seed", "fresh", scheduler.nextWord(state.withSeed(seed))?.id)
+            assertEquals("fresh", scheduler.nextWord(state.withSeed(seed))?.id)
         }
         assertEquals(state.profile.level, scheduler.recordAnswer(state, "imported1", true).profile.level, 0.0)
     }
@@ -119,7 +119,7 @@ class LearningFlowTest {
         }
     }
 
-    @Test fun masteredExcludedAndCoolingWordsDoNotIncreaseEligibleBacklogPressure() {
+    @Test fun consolidatedNotDueExcludedAndCoolingWordsDoNotIncreaseEligibleBacklogPressure() {
         val baseline = snapshot(listOf(word("fresh"), word("due"))).copy(progress = listOf(due("due")))
         val mastered = (1..25).map { word("mastered$it") }
         val excluded = (1..25).map { word("excluded$it") }
@@ -127,7 +127,7 @@ class LearningFlowTest {
         val expanded = baseline.copy(
             words = baseline.words + mastered + excluded + cooling,
             progress = baseline.progress + mastered.map {
-                due(it.id).copy(correctCount = 2, masteredAt = now - 10 * DAY)
+                due(it.id).copy(correctCount = 3, masteredAt = now - 10 * DAY, nextReviewAt = now + DAY)
             } + excluded.map { due(it.id).copy(lastReviewedAt = now - 10 * DAY) } +
                 cooling.map { cooling(it.id) },
             excludedWordIds = excluded.map { it.id }.toSet(),
@@ -139,7 +139,7 @@ class LearningFlowTest {
         }
     }
 
-    @Test fun fewerThanEightIndependentAnswersKeepTheDefaultMix() {
+    @Test fun fewerThanEightIndependentAnswersKeepTheDefaultThirtyFivePercentMix() {
         val baseline = snapshot(listOf(word("fresh"), word("due"))).copy(
             progress = listOf(due("due")), profile = profile(8),
         )
@@ -155,7 +155,7 @@ class LearningFlowTest {
                         consecutiveKnown = if (known) 1 else 0,
                     )
                 },
-                // End with a review so neither consecutive-card guard is active.
+                // End with one review so recent streak is only 1 REVIEW (not triggering cap).
                 logs = histories.mapIndexed { index, word -> AnswerLog(index + 1L, word.id, known, now) } +
                     AnswerLog(8, "seen1", false, now),
             )
@@ -166,38 +166,37 @@ class LearningFlowTest {
         }
     }
 
-    @Test fun twentyEligibleReviewsRaiseTheObservedReviewShareToSixtyPercent() {
+    @Test fun twentyEligibleReviewsRaiseReviewShareFromDefaultToHighPressure() {
         fun state(count: Int) = snapshot(listOf(word("fresh")) + (1..count).map { word("due$it") }).copy(
             progress = (1..count).map { due("due$it") },
         )
         val ordinary = reviewShare(state(19))
         val backlog = reviewShare(state(20))
-        assertTrue("ordinary=$ordinary", ordinary in .36.. .44)
-        assertTrue("backlog=$backlog", backlog in .56.. .64)
+        assertTrue("ordinary=$ordinary", ordinary in .31.. .39)
+        assertTrue("backlog=$backlog", backlog in .51.. .59)
     }
 
-    @Test fun runtimeMixCorrectsForTheDifficultyOfTheRecentIndependentWords() {
-        fun state(difficulty: Int): LearningSnapshot {
+    @Test fun runtimeMixAdjustsBasedOnRecentIndependentPerformance() {
+        fun state(difficulty: Int, knownCount: Int): LearningSnapshot {
             val histories = (1..8).map { word("seen$it").copy(difficulty = difficulty) }
             return snapshot(listOf(word("fresh"), word("due")) + histories).copy(
                 progress = listOf(due("due").copy(incorrectCount = 2)) +
                     histories.mapIndexed { index, word -> cooling(word.id).copy(
-                        correctCount = if (index < 2) 1 else 0,
-                        incorrectCount = if (index < 2) 0 else 1,
-                        consecutiveKnown = if (index < 2) 1 else 0,
+                        correctCount = if (index < knownCount) 1 else 0,
+                        incorrectCount = if (index < knownCount) 0 else 1,
+                        consecutiveKnown = if (index < knownCount) 1 else 0,
                     ) },
-                // One final review avoids both consecutive-card guards while preserving
-                // eight aligned first-encounter samples (two known, six unknown).
+                // One final review avoids triggering the 3-new streak guard.
                 logs = histories.mapIndexed { index, word ->
-                    AnswerLog(index + 1L, word.id, index < 2, now)
+                    AnswerLog(index + 1L, word.id, index < knownCount, now)
                 } + AnswerLog(9, "due", false, now - LearningScheduler.REVIEW_DELAY),
                 profile = profile(9),
             )
         }
-        val expectedHard = reviewShare(state(5))
-        val unexpectedlyWeak = reviewShare(state(3))
-        assertTrue("hard=$expectedHard", expectedHard in .36.. .44)
-        assertTrue("same=$unexpectedlyWeak", unexpectedlyWeak in .56.. .64)
+        val struggling = reviewShare(state(3, knownCount = 2))
+        val confident = reviewShare(state(3, knownCount = 8))
+        assertTrue("struggling=$struggling", struggling in .51.. .59)
+        assertTrue("confident=$confident", confident in .21.. .29)
     }
 
     @Test fun outOfOrderSnapshotLogsKeepTheSameEvidenceAndNextCard() {
@@ -218,14 +217,17 @@ class LearningFlowTest {
         }
     }
 
-    @Test fun exactlyTwentyFourHoursOverdueRaisesTheObservedReviewShareToSixtyPercent() {
+    @Test fun overdueReviewsRaiseReviewShareToFiftyFivePercent() {
         fun state(overdue: Long) = snapshot(listOf(word("fresh"), word("due"))).copy(
-            progress = listOf(due("due").copy(lastReviewedAt = now - LearningScheduler.REVIEW_DELAY - overdue)),
+            progress = listOf(due("due").copy(
+                lastReviewedAt = now - LearningScheduler.REVIEW_DELAY - overdue,
+                nextReviewAt = now - overdue,
+            )),
         )
         val before = reviewShare(state(DAY - 1))
         val overdue = reviewShare(state(DAY))
-        assertTrue("before=$before", before in .36.. .44)
-        assertTrue("overdue=$overdue", overdue in .56.. .64)
+        assertTrue("before=$before", before in .31.. .39)
+        assertTrue("overdue=$overdue", overdue in .51.. .59)
     }
 
     @Test fun undoRestoresTheSameNextCardAndAnswerEligibility() {

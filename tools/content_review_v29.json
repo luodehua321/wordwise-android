@@ -1,0 +1,162 @@
+{
+  "removeForms": {
+    "her": [
+      "hering"
+    ],
+    "them": [
+      "thems"
+    ],
+    "me": [
+      "mes"
+    ],
+    "him": [
+      "hims"
+    ],
+    "thy": [
+      "thier",
+      "thys"
+    ],
+    "thee": [
+      "thees"
+    ],
+    "yer": [
+      "yers"
+    ],
+    "thine": [
+      "thines"
+    ],
+    "can": [
+      "can"
+    ]
+  },
+  "translations": {
+    "My ex-husband no longer lives in this city.": "我的前夫已经不住在这座城市了。"
+  },
+  "homophoneCorrections": [
+    {
+      "words": [
+        "discuss",
+        "discus"
+      ],
+      "note": "易错辨析：discuss 表示“讨论”，discus 表示“铁饼”；两词重音和元音不同。"
+    },
+    {
+      "words": [
+        "below",
+        "billow"
+      ],
+      "note": "易错辨析：below 表示“在下方”，billow 表示“巨浪”或“翻腾”；注意两词重音不同。"
+    },
+    {
+      "words": [
+        "differ",
+        "defer"
+      ],
+      "note": "易错辨析：differ 表示“不同”，defer 表示“推迟”或“听从”；两词重音和元音不同。"
+    },
+    {
+      "words": [
+        "foreigner",
+        "forerunner"
+      ],
+      "note": "易错辨析：foreigner 是“外国人”，forerunner 是“先驱”或“前兆”；两词发音和词义不同。"
+    },
+    {
+      "words": [
+        "liquor",
+        "liqueur"
+      ],
+      "note": "易错辨析：liquor 指酒类，liqueur 指利口酒；注意两词元音和重音不同。"
+    },
+    {
+      "words": [
+        "trustee",
+        "trusty"
+      ],
+      "note": "易错辨析：trustee 是“受托人”，trusty 意为“可靠的”；注意两词重音不同。"
+    },
+    {
+      "words": [
+        "insight",
+        "incite"
+      ],
+      "note": "易错辨析：insight 是“洞察力”，incite 意为“煽动”或“激起”；注意两词重音不同。"
+    },
+    {
+      "words": [
+        "readout",
+        "redoubt"
+      ],
+      "note": "易错辨析：readout 指读数或显示结果，redoubt 指防御工事；注意两词重音和元音不同。"
+    },
+    {
+      "words": [
+        "readable",
+        "redouble"
+      ],
+      "note": "易错辨析：readable 表示“易读的”，redouble 表示“加倍”；两词重音和元音不同。"
+    },
+    {
+      "words": [
+        "demur",
+        "dimmer"
+      ],
+      "note": "易错辨析：demur 表示“提出异议”，dimmer 表示“调光器”或“更暗的”；两词重音不同。"
+    },
+    {
+      "words": [
+        "draftee",
+        "drafty"
+      ],
+      "note": "易错辨析：draftee 指被征召入伍者，drafty 指通风或漏风的；注意两词重音不同。"
+    }
+  ],
+  "americanIpa": {
+    "what": {
+      "ipa": "/wɑːt/, /wʌt/, /hwʌt/",
+      "reference": "https://dictionary.cambridge.org/pronunciation/english/what"
+    },
+    "when": {
+      "ipa": "/wen/, /hwen/, /wɪn/, /hwɪn/",
+      "reference": "https://dictionary.cambridge.org/pronunciation/english/when"
+    },
+    "which": {
+      "ipa": "/wɪtʃ/, /hwɪtʃ/",
+      "reference": "https://dictionary.cambridge.org/pronunciation/english/which"
+    }
+  },
+  "addForms": {
+    "be": [
+      {
+        "word": "am",
+        "meaningZh": "第一人称单数现在时"
+      },
+      {
+        "word": "are",
+        "meaningZh": "第二人称及复数现在时"
+      },
+      {
+        "word": "were",
+        "meaningZh": "过去时（复数及第二人称）"
+      }
+    ],
+    "get": [
+      {
+        "word": "gotten",
+        "meaningZh": "过去分词（美式常用）"
+      }
+    ],
+    "lie": [
+      {
+        "word": "lied",
+        "meaningZh": "过去式 / 过去分词（说谎）"
+      }
+    ]
+  },
+  "formLabelCorrections": {
+    "lie": {
+      "lay": "过去式（躺；位于）",
+      "lain": "过去分词（躺；位于）"
+    }
+  }
+}

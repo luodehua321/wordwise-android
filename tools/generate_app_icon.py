@@ -49,13 +49,8 @@ def main():
  write('drawable/ic_launcher_foreground.xml',vector())
  write('drawable/ic_launcher_monochrome.xml',vector(mono=True))
  write('drawable/ic_wordwise_mark.xml',vector(scale=1,mark=True))
- for folder in ['mipmap-anydpi-v26','mipmap-anydpi-v33']:
-  mono='\n    <monochrome android:drawable="@drawable/ic_launcher_monochrome"/>' if folder.endswith('v33') else ''
-  for name in ['ic_launcher','ic_launcher_round']:
-   write(f'{folder}/{name}.xml','<?xml version="1.0" encoding="utf-8"?>\n<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">\n    <background android:drawable="@drawable/ic_launcher_background"/>\n    <foreground android:drawable="@drawable/ic_launcher_foreground"/>'+mono+'\n</adaptive-icon>\n')
- for density,size in [('mdpi',48),('hdpi',72),('xhdpi',96),('xxhdpi',144),('xxxhdpi',192)]:
-  p=RES/f'mipmap-{density}';p.mkdir(parents=True,exist_ok=True)
-  render(size).save(p/'ic_launcher.png');render(size,circular=True).save(p/'ic_launcher_round.png')
+ for name in ['ic_launcher','ic_launcher_round']:
+  write(f'mipmap-anydpi/{name}.xml','<?xml version="1.0" encoding="utf-8"?>\n<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">\n    <background android:drawable="@drawable/ic_launcher_background"/>\n    <foreground android:drawable="@drawable/ic_launcher_foreground"/>\n    <monochrome android:drawable="@drawable/ic_launcher_monochrome"/>\n</adaptive-icon>\n')
  (DESIGN/'wordwise-icon.svg').write_text(svg(),encoding='utf-8')
  (DESIGN/'wordwise-mark.svg').write_text(svg(mark=True),encoding='utf-8')
  render(512).save(DESIGN/'wordwise-icon.png')

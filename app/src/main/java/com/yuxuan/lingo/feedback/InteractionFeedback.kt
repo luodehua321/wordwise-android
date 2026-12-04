@@ -5,6 +5,7 @@ import android.media.AudioAttributes
 import android.media.SoundPool
 import android.os.Build
 import android.os.SystemClock
+import android.os.VibrationAttributes
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.os.VibratorManager
@@ -78,9 +79,16 @@ class InteractionFeedback(context: Context, private val view: View) : Closeable 
                 if (!view.performHapticFeedback(effect) && vibrator?.hasVibrator() == true) {
                     // Explicit in-app opt-in also works when OEM view haptics are unavailable.
                     // DEFAULT_AMPLITUDE supports motors without amplitude control (API 26+).
-                    vibrator.vibrate(VibrationEffect.createOneShot(
-                        if (action is AppAction.Answer) 24L else 12L, VibrationEffect.DEFAULT_AMPLITUDE),
-                        AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_ASSISTANCE_SONIFICATION).build())
+                    val effect = VibrationEffect.createOneShot(
+                        if (action is AppAction.Answer) 24L else 12L, VibrationEffect.DEFAULT_AMPLITUDE)
+                    if (Build.VERSION.SDK_INT >= 33) {
+                        vibrator.vibrate(effect, VibrationAttributes.Builder()
+                            .setUsage(VibrationAttributes.USAGE_TOUCH).build())
+                    } else {
+                        @Suppress("DEPRECATION")
+                        vibrator.vibrate(effect, AudioAttributes.Builder()
+                            .setUsage(AudioAttributes.USAGE_ASSISTANCE_SONIFICATION).build())
+                    }
                 }
             } catch (_: SecurityException) {
                 // Device policy can deny vibration even with the normal manifest permission.

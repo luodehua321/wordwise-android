@@ -1,0 +1,1922 @@
+{
+  "wordCount": 28167,
+  "changedWordIds": [
+    "appropriate",
+    "author",
+    "baby",
+    "bank",
+    "beach",
+    "belt",
+    "better",
+    "bike",
+    "billing",
+    "bonk",
+    "contrarian",
+    "crew",
+    "dish",
+    "distance",
+    "down",
+    "even",
+    "evidence",
+    "factor",
+    "filing",
+    "fruit",
+    "gas",
+    "home",
+    "improv",
+    "irregardless",
+    "issuing",
+    "lingering",
+    "lunch",
+    "maglev",
+    "marking",
+    "muscle",
+    "network",
+    "out",
+    "pepper",
+    "retrieved",
+    "round",
+    "screenwriting",
+    "soonest",
+    "source",
+    "steal",
+    "still",
+    "suss",
+    "thirtysomething",
+    "up",
+    "vacation",
+    "vinyl",
+    "vroom",
+    "weekend",
+    "well",
+    "wrong",
+    "yellow"
+  ],
+  "synchronizedReferences": 253,
+  "candidateCounts": {
+    "missingOrCorrupt": 0,
+    "meaningPosMismatch": 0,
+    "possibleUnlistedVerbLevel1to4": 97
+  },
+  "missingOrCorrupt": [],
+  "meaningPosMismatch": [],
+  "possibleUnlistedVerbLevel1to4": [
+    {
+      "word": "off",
+      "difficulty": 1,
+      "partOfSpeech": "adv. / prep. / adj.",
+      "meaningZh": "adv. 离开；脱下；关掉\nprep. 从……离开；在……之外\nadj. 关着的；不新鲜的",
+      "forms": [
+        {
+          "word": "offing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "offed",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "offs",
+          "meaningZh": "第三人称单数"
+        }
+      ]
+    },
+    {
+      "word": "black",
+      "difficulty": 1,
+      "partOfSpeech": "n. / adj.",
+      "meaningZh": "n. 黑色, 黑颜料\na. 黑色的",
+      "forms": [
+        {
+          "word": "blacks",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "blacked",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "blacking",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "white",
+      "difficulty": 1,
+      "partOfSpeech": "n. / adj.",
+      "meaningZh": "n. 白色, 洁白, 眼白, 白种人, 蛋白\na. 白色的, 纯洁的, 白种的, 苍白的, 空白的, 幸运的",
+      "forms": [
+        {
+          "word": "whites",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "whiting",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "whited",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "true",
+      "difficulty": 1,
+      "partOfSpeech": "adj. / n. / adv.",
+      "meaningZh": "a. 真实的, 正确的, 忠诚的, 可靠的, 纯粹的, 正式的\nn. 真实, 准确\nadv. 真实地, 准确地",
+      "forms": [
+        {
+          "word": "truing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "trued",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "trues",
+          "meaningZh": "第三人称单数"
+        }
+      ]
+    },
+    {
+      "word": "article",
+      "difficulty": 1,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 文章, 冠词, 物品, 物件, 条款, 契约",
+      "forms": [
+        {
+          "word": "articles",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "articled",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "articling",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "career",
+      "difficulty": 1,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 事业, 生涯, 成功",
+      "forms": [
+        {
+          "word": "careers",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "careered",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "careering",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "resource",
+      "difficulty": 1,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 资源, 财力, 办法, 策略, 急智, 消遣",
+      "forms": [
+        {
+          "word": "resourced",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "resourcing",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "character",
+      "difficulty": 1,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 个性, 字符, 人物, 性质, 品格, 资格",
+      "forms": [
+        {
+          "word": "characters",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "charactering",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "charactered",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "gun",
+      "difficulty": 1,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 枪",
+      "forms": [
+        {
+          "word": "guns",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "gunned",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "gunning",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "middle",
+      "difficulty": 1,
+      "partOfSpeech": "n. / adj.",
+      "meaningZh": "n. 中央, 中间, 腰部\na. 中央的, 中庸的, 中间的",
+      "forms": [
+        {
+          "word": "middles",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "middling",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "middled",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "district",
+      "difficulty": 2,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 区域, 地方",
+      "forms": [
+        {
+          "word": "districts",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "districting",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "districted",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "chairman",
+      "difficulty": 2,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 主席, 会长",
+      "forms": [
+        {
+          "word": "chairmanning",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "chairmanned",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "chairmans",
+          "meaningZh": "第三人称单数"
+        }
+      ]
+    },
+    {
+      "word": "bus",
+      "difficulty": 1,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 公共汽车",
+      "forms": [
+        {
+          "word": "bussing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "bussed",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "busses",
+          "meaningZh": "第三人称单数"
+        }
+      ]
+    },
+    {
+      "word": "negative",
+      "difficulty": 2,
+      "partOfSpeech": "n. / adj.",
+      "meaningZh": "n. 否定, 否定语, 负数, 底片\na. 否定的, 消极的, 负的, 阴性的\nn. 负数, 负值",
+      "forms": [
+        {
+          "word": "negatives",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "negatived",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "negativing",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "birth",
+      "difficulty": 2,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 出生, 起源",
+      "forms": [
+        {
+          "word": "births",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "birthing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "birthed",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "chicken",
+      "difficulty": 1,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 小鸡, 鸡肉",
+      "forms": [
+        {
+          "word": "chickened",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "chickening",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "fat",
+      "difficulty": 2,
+      "partOfSpeech": "n. / adj.",
+      "meaningZh": "n. 脂肪, 脂油, 肥肉\na. 肥的, 胖的, 油腻的\nn. 文件分配表",
+      "forms": [
+        {
+          "word": "fats",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "fatting",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "fatted",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "core",
+      "difficulty": 2,
+      "partOfSpeech": "n. / adj.",
+      "meaningZh": "核心；果核；核心的",
+      "forms": [
+        {
+          "word": "cores",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "cored",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "coring",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "cream",
+      "difficulty": 2,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 乳酪, 奶油, 面霜",
+      "forms": [
+        {
+          "word": "creams",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "creaming",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "creamed",
+          "meaningZh": "过去分词 / 过去式"
+        }
+      ]
+    },
+    {
+      "word": "grass",
+      "difficulty": 2,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 草, 草原, 牧场",
+      "forms": [
+        {
+          "word": "grasses",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "grassed",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "grassing",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "cheese",
+      "difficulty": 2,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 乳酪",
+      "forms": [
+        {
+          "word": "cheesed",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "cheesing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "cheeses",
+          "meaningZh": "复数 / 第三人称单数"
+        }
+      ]
+    },
+    {
+      "word": "transition",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 转变, 转换, 变迁, 过渡时期, 临时转调",
+      "forms": [
+        {
+          "word": "transitions",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "transitioned",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "transitioning",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "breakfast",
+      "difficulty": 1,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 早餐",
+      "forms": [
+        {
+          "word": "breakfasts",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "breakfasted",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "breakfasting",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "rough",
+      "difficulty": 3,
+      "partOfSpeech": "adj. / n.",
+      "meaningZh": "adj. 粗糙的；粗略的；艰难的\nn. 草图；梗概",
+      "forms": [
+        {
+          "word": "roughed",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "roughs",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "roughing",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "bell",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 铃, 钟",
+      "forms": [
+        {
+          "word": "bells",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "belled",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "belling",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "bunch",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 串, 束",
+      "forms": [
+        {
+          "word": "bunches",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "bunched",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "bunching",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "cheek",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 颊, 厚颜, 脸蛋",
+      "forms": [
+        {
+          "word": "cheeks",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "cheeked",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "cheeking",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "tissue",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 薄的织物, 薄纱, 棉纸, 组织, 一套",
+      "forms": [
+        {
+          "word": "tissues",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "tissuing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "tissued",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "bench",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 长椅子",
+      "forms": [
+        {
+          "word": "benches",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "benched",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "benching",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "counter",
+      "difficulty": 3,
+      "partOfSpeech": "n. / adj. / adv.",
+      "meaningZh": "n. 计算器, 计算者, 柜台, 筹码\na. 反方向的, 相反的\nadv. 反方向地, 相反地",
+      "forms": [
+        {
+          "word": "countered",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "counters",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "countering",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "fantasy",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 幻想, 想象的产物",
+      "forms": [
+        {
+          "word": "fantasies",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "fantasying",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "fantasied",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "uniform",
+      "difficulty": 3,
+      "partOfSpeech": "n. / adj.",
+      "meaningZh": "n. 制服\na. 统一的, 一律的, 始终如一的",
+      "forms": [
+        {
+          "word": "uniforms",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "uniforming",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "uniformed",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "nut",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 坚果, 核心, 螺帽",
+      "forms": [
+        {
+          "word": "nuts",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "nutting",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "nutted",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "gentle",
+      "difficulty": 3,
+      "partOfSpeech": "adj.",
+      "meaningZh": "a. 温和的, 文雅的",
+      "forms": [
+        {
+          "word": "gentled",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "gentling",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "gentles",
+          "meaningZh": "第三人称单数"
+        }
+      ]
+    },
+    {
+      "word": "flour",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 面粉, 粉沫, 碎粉",
+      "forms": [
+        {
+          "word": "flours",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "floured",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "flouring",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "plain",
+      "difficulty": 3,
+      "partOfSpeech": "n. / adj. / adv.",
+      "meaningZh": "n. 平原, 草原, 朴实无华的东西, 无格式\na. 简单的, 明白的, 平常的, 不好看的, 朴素的, 清晰的, 普通的, 平坦的, 十足的\nadv. 清楚地, 显然地",
+      "forms": [
+        {
+          "word": "plains",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "plaining",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "plained",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "canvas",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 帆布, 画布, 油画",
+      "forms": [
+        {
+          "word": "canvases",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "canvassing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "canvassed",
+          "meaningZh": "过去分词 / 过去式"
+        }
+      ]
+    },
+    {
+      "word": "wow",
+      "difficulty": 3,
+      "partOfSpeech": "interj. / n.",
+      "meaningZh": "interj. (非正式)哇\nn. 巨大的成功, 轰动一时的成功, 十分有趣的事物",
+      "forms": [
+        {
+          "word": "wowing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "wowed",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "wows",
+          "meaningZh": "第三人称单数"
+        }
+      ]
+    },
+    {
+      "word": "doll",
+      "difficulty": 1,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 洋娃娃, 无头脑的美丽女人",
+      "forms": [
+        {
+          "word": "dolled",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "dolling",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "bath",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 沐浴, 浴室",
+      "forms": [
+        {
+          "word": "baths",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "bathed",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "laser",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 激光",
+      "forms": [
+        {
+          "word": "lasered",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "lasering",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "chin",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 下巴, 颏",
+      "forms": [
+        {
+          "word": "chins",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "chinned",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "chinning",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "alien",
+      "difficulty": 4,
+      "partOfSpeech": "n. / adj.",
+      "meaningZh": "n. 外国人, 外侨\na. 外国的, 相异的",
+      "forms": [
+        {
+          "word": "aliens",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "aliening",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "aliened",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "kit",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 装备, 工具箱, 成套工具",
+      "forms": [
+        {
+          "word": "kits",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "kitted",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "kitting",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "circuit",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 电路, 环(行)道, 巡回",
+      "forms": [
+        {
+          "word": "circuits",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "circuited",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "circuiting",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "divine",
+      "difficulty": 4,
+      "partOfSpeech": "adj. / n.",
+      "meaningZh": "a. 神的, 神圣的, 非凡的\nn. 神学家",
+      "forms": [
+        {
+          "word": "divined",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "divines",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "divining",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "trailer",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 追踪者, 拖车",
+      "forms": [
+        {
+          "word": "trailering",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "trailered",
+          "meaningZh": "过去分词 / 过去式"
+        }
+      ]
+    },
+    {
+      "word": "broker",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 掮客, 经纪人",
+      "forms": [
+        {
+          "word": "brokers",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "brokered",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "brokering",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "output",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 输出, 产品, 产量",
+      "forms": [
+        {
+          "word": "outputs",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "output",
+          "meaningZh": "过去分词"
+        },
+        {
+          "word": "outputting",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "bloody",
+      "difficulty": 4,
+      "partOfSpeech": "adj.",
+      "meaningZh": "a. 血腥的, 嗜杀的, 有血的",
+      "forms": [
+        {
+          "word": "bloodied",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "bloodying",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "bloodies",
+          "meaningZh": "第三人称单数"
+        }
+      ]
+    },
+    {
+      "word": "costume",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 装束, 服装",
+      "forms": [
+        {
+          "word": "costumes",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "costumed",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "costuming",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "bull",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 公牛",
+      "forms": [
+        {
+          "word": "bulls",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "bulling",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "bulled",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "cord",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 绳索, 束缚",
+      "forms": [
+        {
+          "word": "cords",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "corded",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "cording",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "rival",
+      "difficulty": 4,
+      "partOfSpeech": "n. / adj.",
+      "meaningZh": "n. 对手, 竞争者\na. 竞争的",
+      "forms": [
+        {
+          "word": "rivals",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "rivalled",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "rivalling",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "bicycle",
+      "difficulty": 1,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 自行车",
+      "forms": [
+        {
+          "word": "bicycles",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "bicycled",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "bicycling",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "chunk",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 大块, 矮胖的人(或物)",
+      "forms": [
+        {
+          "word": "chunking",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "chunked",
+          "meaningZh": "过去分词 / 过去式"
+        }
+      ]
+    },
+    {
+      "word": "mentor",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 指导者, 良师益友",
+      "forms": [
+        {
+          "word": "mentors",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "mentoring",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "mentored",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "butt",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 粗大的一头, 烟头, 靶, 笑柄",
+      "forms": [
+        {
+          "word": "butts",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "butting",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "butted",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "dumb",
+      "difficulty": 4,
+      "partOfSpeech": "adj.",
+      "meaningZh": "a. 哑的, 不说话的, 无声音的",
+      "forms": [
+        {
+          "word": "dumbing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "dumbed",
+          "meaningZh": "过去式"
+        }
+      ]
+    },
+    {
+      "word": "straw",
+      "difficulty": 4,
+      "partOfSpeech": "n. / adj.",
+      "meaningZh": "n. 稻草, 麦管, 吸管, 一文不值的东西, 草帽\na. 稻草的, 稻草色的, 琐碎的, 无价值的",
+      "forms": [
+        {
+          "word": "straws",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "strawing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "strawed",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "bucket",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 桶",
+      "forms": [
+        {
+          "word": "buckets",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "bucketing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "bucketed",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "marble",
+      "difficulty": 4,
+      "partOfSpeech": "n. / adj.",
+      "meaningZh": "n. 大理石, 石弹, 雕刻品\na. 大理石的, 冷酷无情的, 有大理石花纹的",
+      "forms": [
+        {
+          "word": "marbles",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "marbling",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "marbled",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "arrow",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 箭, 箭状物, 箭头记号",
+      "forms": [
+        {
+          "word": "arrowed",
+          "meaningZh": "过去式"
+        },
+        {
+          "word": "arrowing",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "ridge",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 脊, 山脊, 山脉",
+      "forms": [
+        {
+          "word": "ridges",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "ridging",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "ridged",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "butterfly",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 蝴蝶",
+      "forms": [
+        {
+          "word": "butterflies",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "butterflying",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "butterflied",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "bronze",
+      "difficulty": 4,
+      "partOfSpeech": "n. / adj.",
+      "meaningZh": "n. 青铜, 铜像\na. 青铜色的",
+      "forms": [
+        {
+          "word": "bronzes",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "bronzing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "bronzed",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "critique",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 评论文章, 评论",
+      "forms": [
+        {
+          "word": "critiques",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "critiqued",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "critiquing",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "copper",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 铜, 警察",
+      "forms": [
+        {
+          "word": "coppers",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "coppering",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "coppered",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "junk",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 垃圾, 乌七八糟的东西, 舢板",
+      "forms": [
+        {
+          "word": "junks",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "junking",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "junked",
+          "meaningZh": "过去分词 / 过去式"
+        }
+      ]
+    },
+    {
+      "word": "pipeline",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 管道, 传递途径",
+      "forms": [
+        {
+          "word": "pipelined",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "pipelining",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "fountain",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 水源, 源, 喷泉, 泉水, 本源",
+      "forms": [
+        {
+          "word": "fountained",
+          "meaningZh": "过去式"
+        },
+        {
+          "word": "fountaining",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "frog",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 青蛙",
+      "forms": [
+        {
+          "word": "frogs",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "frogged",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "frogging",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "flaw",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 缺点, 裂纹, 瑕疵, 一阵狂风",
+      "forms": [
+        {
+          "word": "flaws",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "flawing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "flawed",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "keyboard",
+      "difficulty": 2,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 键盘",
+      "forms": [
+        {
+          "word": "keyboarding",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "keyboarded",
+          "meaningZh": "过去分词"
+        }
+      ]
+    },
+    {
+      "word": "cube",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 立方体, 立方",
+      "forms": [
+        {
+          "word": "cubes",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "cubed",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "cubing",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "ant",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 蚂蚁",
+      "forms": [
+        {
+          "word": "anted",
+          "meaningZh": "过去式"
+        },
+        {
+          "word": "anting",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "motorcycle",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 摩托车",
+      "forms": [
+        {
+          "word": "motorcycles",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "motorcycling",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "motorcycled",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "waitress",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 女侍者, 女服务员",
+      "forms": [
+        {
+          "word": "waitresses",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "waitressing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "waitressed",
+          "meaningZh": "过去分词 / 过去式"
+        }
+      ]
+    },
+    {
+      "word": "ferry",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 渡船, 渡口",
+      "forms": [
+        {
+          "word": "ferries",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "ferried",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "ferrying",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "necklace",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 项链",
+      "forms": [
+        {
+          "word": "necklaced",
+          "meaningZh": "过去式"
+        },
+        {
+          "word": "necklacing",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "cabbage",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 卷心菜",
+      "forms": [
+        {
+          "word": "cabbages",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "cabbaging",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "cabbaged",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "noodle",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 面条, 笨蛋",
+      "forms": [
+        {
+          "word": "noodles",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "noodling",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "noodled",
+          "meaningZh": "过去式"
+        }
+      ]
+    },
+    {
+      "word": "timetable",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 时间表",
+      "forms": [
+        {
+          "word": "timetabling",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "timetabled",
+          "meaningZh": "过去分词 / 过去式"
+        }
+      ]
+    },
+    {
+      "word": "bandage",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 绷带",
+      "forms": [
+        {
+          "word": "bandages",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "bandaged",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "bandaging",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "cashier",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 出纳员",
+      "forms": [
+        {
+          "word": "cashiers",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "cashiered",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "cashiering",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "tortoise",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 龟, 行动迟缓的人",
+      "forms": [
+        {
+          "word": "tortoising",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "tortoised",
+          "meaningZh": "过去式"
+        }
+      ]
+    },
+    {
+      "word": "rubbish",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 废物, 垃圾, 胡说",
+      "forms": [
+        {
+          "word": "rubbished",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "rubbishing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "rubbishes",
+          "meaningZh": "第三人称单数"
+        }
+      ]
+    },
+    {
+      "word": "skateboard",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 溜冰板",
+      "forms": [
+        {
+          "word": "skateboards",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "skateboarding",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "overcast",
+      "difficulty": 4,
+      "partOfSpeech": "adj.",
+      "meaningZh": "a. 阴天的, 阴暗的, 愁闷的",
+      "forms": [
+        {
+          "word": "overcasting",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "overcast",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "overcasts",
+          "meaningZh": "第三人称单数 / 复数"
+        }
+      ]
+    },
+    {
+      "word": "handset",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 电话听筒",
+      "forms": [
+        {
+          "word": "handsets",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "handsetting",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "shoelace",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 鞋带",
+      "forms": [
+        {
+          "word": "shoelaces",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "shoelaced",
+          "meaningZh": "过去式"
+        }
+      ]
+    },
+    {
+      "word": "playlist",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 播放列表；演出剧目表",
+      "forms": [
+        {
+          "word": "playlisted",
+          "meaningZh": "过去分词"
+        },
+        {
+          "word": "playlisting",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "graph",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 曲线图, 图表, 图形",
+      "forms": [
+        {
+          "word": "graphs",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "graphing",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "graphed",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    },
+    {
+      "word": "bush",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 矮树丛",
+      "forms": [
+        {
+          "word": "bushes",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "bushed",
+          "meaningZh": "过去分词 / 过去式"
+        },
+        {
+          "word": "bushing",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "kerb",
+      "difficulty": 4,
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 街头的边石",
+      "forms": [
+        {
+          "word": "kerbed",
+          "meaningZh": "过去分词"
+        },
+        {
+          "word": "kerbing",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "eagle",
+      "difficulty": 3,
+      "partOfSpeech": "n.",
+      "meaningZh": "鹰；高尔夫球中低于标准杆两杆的成绩",
+      "forms": [
+        {
+          "word": "eagles",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "eagled",
+          "meaningZh": "过去式 / 过去分词"
+        },
+        {
+          "word": "eagling",
+          "meaningZh": "现在分词"
+        }
+      ]
+    },
+    {
+      "word": "neighbour",
+      "difficulty": 2,
+      "partOfSpeech": "n.",
+      "meaningZh": "邻居（美式拼写 neighbor）",
+      "forms": [
+        {
+          "word": "neighbours",
+          "meaningZh": "复数 / 第三人称单数"
+        },
+        {
+          "word": "neighbouring",
+          "meaningZh": "现在分词"
+        },
+        {
+          "word": "neighboured",
+          "meaningZh": "过去式 / 过去分词"
+        }
+      ]
+    }
+  ],
+  "disclaimer": "自动候选含罕见义项、词形同形异义和标注差异，不能直接判为错误。"
+}

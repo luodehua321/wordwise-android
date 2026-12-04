@@ -1,0 +1,1015 @@
+[
+  {
+    "wordId": "can",
+    "field": "wordForms",
+    "original": {
+      "word": "can",
+      "meaningZh": "第三人称单数"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "her",
+    "field": "wordForms",
+    "original": {
+      "word": "hering",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "them",
+    "field": "wordForms",
+    "original": {
+      "word": "thems",
+      "meaningZh": "复数"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "me",
+    "field": "wordForms",
+    "original": {
+      "word": "mes",
+      "meaningZh": "复数"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "him",
+    "field": "wordForms",
+    "original": {
+      "word": "hims",
+      "meaningZh": "复数"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "husband",
+    "field": "examples",
+    "original": {
+      "en": "My ex-husband no longer lives in this city.",
+      "zh": "我前男友不再住在這個城市了。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #251802 (CK) & #778484 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/251802",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/778484",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "修正中文翻译"
+  },
+  {
+    "wordId": "feeling",
+    "field": "wordForms",
+    "original": {
+      "word": "feeling",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "gas",
+    "field": "wordForms",
+    "original": {
+      "word": "gas",
+      "meaningZh": "名词词形（OEWN 明示）"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "clothing",
+    "field": "wordForms",
+    "original": {
+      "word": "clothing",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "elder",
+    "field": "wordForms",
+    "original": {
+      "word": "elder",
+      "meaningZh": "比较级"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "programming",
+    "field": "wordForms",
+    "original": {
+      "word": "programming",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "aging",
+    "field": "wordForms",
+    "original": {
+      "word": "aging",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "parenting",
+    "field": "wordForms",
+    "original": {
+      "word": "parenting",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "foremost",
+    "field": "wordForms",
+    "original": {
+      "word": "foremost",
+      "meaningZh": "最高级"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "apparatus",
+    "field": "wordForms",
+    "original": {
+      "word": "apparatus",
+      "meaningZh": "名词词形（OEWN 明示）"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "outgoing",
+    "field": "wordForms",
+    "original": {
+      "word": "outgoing",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "eldest",
+    "field": "wordForms",
+    "original": {
+      "word": "eldest",
+      "meaningZh": "最高级"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "thy",
+    "field": "wordForms",
+    "original": {
+      "word": "thier",
+      "meaningZh": "比较级"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "thy",
+    "field": "wordForms",
+    "original": {
+      "word": "thys",
+      "meaningZh": "复数"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "thee",
+    "field": "wordForms",
+    "original": {
+      "word": "thees",
+      "meaningZh": "复数"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "feeding",
+    "field": "wordForms",
+    "original": {
+      "word": "feeding",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "genus",
+    "field": "wordForms",
+    "original": {
+      "word": "genus",
+      "meaningZh": "名词词形（OEWN 明示）"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "whopping",
+    "field": "wordForms",
+    "original": {
+      "word": "whopping",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "grinding",
+    "field": "wordForms",
+    "original": {
+      "word": "grinding",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "outpouring",
+    "field": "wordForms",
+    "original": {
+      "word": "outpouring",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "groundbreaking",
+    "field": "wordForms",
+    "original": {
+      "word": "groundbreaking",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "lovemaking",
+    "field": "wordForms",
+    "original": {
+      "word": "lovemaking",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "overarching",
+    "field": "wordForms",
+    "original": {
+      "word": "overarching",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "grounding",
+    "field": "wordForms",
+    "original": {
+      "word": "grounding",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "unforgiving",
+    "field": "wordForms",
+    "original": {
+      "word": "unforgiving",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "sightseeing",
+    "field": "wordForms",
+    "original": {
+      "word": "sightseeing",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "canning",
+    "field": "wordForms",
+    "original": {
+      "word": "canning",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "halting",
+    "field": "wordForms",
+    "original": {
+      "word": "halting",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "yer",
+    "field": "wordForms",
+    "original": {
+      "word": "yers",
+      "meaningZh": "复数"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "vending",
+    "field": "wordForms",
+    "original": {
+      "word": "vending",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "fulfilling",
+    "field": "wordForms",
+    "original": {
+      "word": "fulfilling",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "shipbuilding",
+    "field": "wordForms",
+    "original": {
+      "word": "shipbuilding",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "wellspring",
+    "field": "wordForms",
+    "original": {
+      "word": "wellspring",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "printmaking",
+    "field": "wordForms",
+    "original": {
+      "word": "printmaking",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "anus",
+    "field": "wordForms",
+    "original": {
+      "word": "anus",
+      "meaningZh": "名词词形（OEWN 明示）"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "rollicking",
+    "field": "wordForms",
+    "original": {
+      "word": "rollicking",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "filmmaking",
+    "field": "wordForms",
+    "original": {
+      "word": "filmmaking",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "forceps",
+    "field": "wordForms",
+    "original": {
+      "word": "forceps",
+      "meaningZh": "名词词形（OEWN 明示）"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "marauding",
+    "field": "wordForms",
+    "original": {
+      "word": "marauding",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "downswing",
+    "field": "wordForms",
+    "original": {
+      "word": "downswing",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "ex",
+    "field": "examples",
+    "original": {
+      "en": "My ex-husband no longer lives in this city.",
+      "zh": "我前男友不再住在這個城市了。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #251802 (CK) & #778484 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/251802",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/778484",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "修正中文翻译"
+  },
+  {
+    "wordId": "bloodletting",
+    "field": "wordForms",
+    "original": {
+      "word": "bloodletting",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "putting",
+    "field": "wordForms",
+    "original": {
+      "word": "putting",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "telemarketing",
+    "field": "wordForms",
+    "original": {
+      "word": "telemarketing",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "ravishing",
+    "field": "wordForms",
+    "original": {
+      "word": "ravishing",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "pulsating",
+    "field": "wordForms",
+    "original": {
+      "word": "pulsating",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "thine",
+    "field": "wordForms",
+    "original": {
+      "word": "thines",
+      "meaningZh": "复数"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "toning",
+    "field": "wordForms",
+    "original": {
+      "word": "toning",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "frigging",
+    "field": "wordForms",
+    "original": {
+      "word": "frigging",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "greening",
+    "field": "wordForms",
+    "original": {
+      "word": "greening",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "overfishing",
+    "field": "wordForms",
+    "original": {
+      "word": "overfishing",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "bungling",
+    "field": "wordForms",
+    "original": {
+      "word": "bungling",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "peacemaking",
+    "field": "wordForms",
+    "original": {
+      "word": "peacemaking",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "swashbuckling",
+    "field": "wordForms",
+    "original": {
+      "word": "swashbuckling",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "whirring",
+    "field": "wordForms",
+    "original": {
+      "word": "whirring",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "matchmaking",
+    "field": "wordForms",
+    "original": {
+      "word": "matchmaking",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "housecleaning",
+    "field": "wordForms",
+    "original": {
+      "word": "housecleaning",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "thieving",
+    "field": "wordForms",
+    "original": {
+      "word": "thieving",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "unappealing",
+    "field": "wordForms",
+    "original": {
+      "word": "unappealing",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "teething",
+    "field": "wordForms",
+    "original": {
+      "word": "teething",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "thirtysomething",
+    "field": "wordForms",
+    "original": {
+      "word": "thirtysomething",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "dishwashing",
+    "field": "wordForms",
+    "original": {
+      "word": "dishwashing",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "underfunding",
+    "field": "wordForms",
+    "original": {
+      "word": "underfunding",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "lawmaking",
+    "field": "wordForms",
+    "original": {
+      "word": "lawmaking",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "unsatisfying",
+    "field": "wordForms",
+    "original": {
+      "word": "unsatisfying",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "unflagging",
+    "field": "wordForms",
+    "original": {
+      "word": "unflagging",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "typesetting",
+    "field": "wordForms",
+    "original": {
+      "word": "typesetting",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "kayaking",
+    "field": "wordForms",
+    "original": {
+      "word": "kayaking",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "undeserving",
+    "field": "wordForms",
+    "original": {
+      "word": "undeserving",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "extenuating",
+    "field": "wordForms",
+    "original": {
+      "word": "extenuating",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "multitasking",
+    "field": "wordForms",
+    "original": {
+      "word": "multitasking",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "freestanding",
+    "field": "wordForms",
+    "original": {
+      "word": "freestanding",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "gloaming",
+    "field": "wordForms",
+    "original": {
+      "word": "gloaming",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "summoning",
+    "field": "wordForms",
+    "original": {
+      "word": "summoning",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "dressmaking",
+    "field": "wordForms",
+    "original": {
+      "word": "dressmaking",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "housewarming",
+    "field": "wordForms",
+    "original": {
+      "word": "housewarming",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "overbuilding",
+    "field": "wordForms",
+    "original": {
+      "word": "overbuilding",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "unsurprising",
+    "field": "wordForms",
+    "original": {
+      "word": "unsurprising",
+      "meaningZh": "现在分词"
+    },
+    "reason": "代词错误变形或无原形说明的重复自指词形"
+  },
+  {
+    "wordId": "discuss",
+    "field": "confusables",
+    "original": {
+      "word": "discus",
+      "meaningZh": "n. 铁饼, 掷铁饼比赛",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "discus",
+    "field": "confusables",
+    "original": {
+      "word": "discuss",
+      "meaningZh": "vt. 讨论, 论述",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "below",
+    "field": "confusables",
+    "original": {
+      "word": "billow",
+      "meaningZh": "n. 巨浪\nvi. 象巨浪般汹涌, 象巨浪般波动\nvt. 使翻腾",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "billow",
+    "field": "confusables",
+    "original": {
+      "word": "below",
+      "meaningZh": "prep. 在下面\nadv. 在下面",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "differ",
+    "field": "confusables",
+    "original": {
+      "word": "defer",
+      "meaningZh": "vi. 推迟, 延期, 听从\nvt. 使推迟, 使延期",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "defer",
+    "field": "confusables",
+    "original": {
+      "word": "differ",
+      "meaningZh": "vi. 不一致, 不同",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "foreigner",
+    "field": "confusables",
+    "original": {
+      "word": "forerunner",
+      "meaningZh": "n. 先驱, 前兆",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "forerunner",
+    "field": "confusables",
+    "original": {
+      "word": "foreigner",
+      "meaningZh": "n. 外国人, 外地人",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "liquor",
+    "field": "confusables",
+    "original": {
+      "word": "liqueur",
+      "meaningZh": "n. 利口酒",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "liqueur",
+    "field": "confusables",
+    "original": {
+      "word": "liquor",
+      "meaningZh": "n. 酒, 液体, 汁, 溶液\nvt. 浸水\nvi. 喝酒",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "trustee",
+    "field": "confusables",
+    "original": {
+      "word": "trusty",
+      "meaningZh": "a. 可信任的, 可信赖的, 可靠的\nn. 可信任的人, 模范犯人",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "trusty",
+    "field": "confusables",
+    "original": {
+      "word": "trustee",
+      "meaningZh": "n. 受托人, 理事",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "insight",
+    "field": "confusables",
+    "original": {
+      "word": "incite",
+      "meaningZh": "vt. 刺激, 激励, 引诱",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "incite",
+    "field": "confusables",
+    "original": {
+      "word": "insight",
+      "meaningZh": "n. 察看, 洞察力, 见识",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "what",
+    "field": "pronunciationUs",
+    "original": "/hwʌt/, /wʌt/",
+    "reason": "常用美式读音排序及补充"
+  },
+  {
+    "wordId": "when",
+    "field": "pronunciationUs",
+    "original": "/hwen/, /wen/, /wɪn/, /hwɪn/",
+    "reason": "常用美式读音排序及补充"
+  },
+  {
+    "wordId": "which",
+    "field": "pronunciationUs",
+    "original": "/hwɪtʃ/, /wɪtʃ/",
+    "reason": "常用美式读音排序及补充"
+  },
+  {
+    "wordId": "lie",
+    "field": "wordForms",
+    "original": {
+      "word": "lay",
+      "meaningZh": "过去式"
+    },
+    "reason": "明确同形异义词对应的变形"
+  },
+  {
+    "wordId": "lie",
+    "field": "wordForms",
+    "original": {
+      "word": "lain",
+      "meaningZh": "过去分词"
+    },
+    "reason": "明确同形异义词对应的变形"
+  },
+  {
+    "wordId": "readout",
+    "field": "confusables",
+    "original": {
+      "word": "redoubt",
+      "meaningZh": "n. 多面堡, 防御阵地",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "redoubt",
+    "field": "confusables",
+    "original": {
+      "word": "readout",
+      "meaningZh": "n. 宣读, 读出",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "readable",
+    "field": "confusables",
+    "original": {
+      "word": "redouble",
+      "meaningZh": "vi.vt. (使)加倍, (使)增强, 倍增, 加强, (使)大量增加\nvt. 重复, 再做, 再说\nvi. 重折, 重迭",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "redouble",
+    "field": "confusables",
+    "original": {
+      "word": "readable",
+      "meaningZh": "a. 值得一读的, 易读的, 读起来津津有味的",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "demur",
+    "field": "confusables",
+    "original": {
+      "word": "dimmer",
+      "meaningZh": "n. 调光器",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "dimmer",
+    "field": "confusables",
+    "original": {
+      "word": "demur",
+      "meaningZh": "vi. 提出异议, 反对, 抗辩\nn. 异议, 反对",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "draftee",
+    "field": "confusables",
+    "original": {
+      "word": "drafty",
+      "meaningZh": "adj. 有穿堂风的；漏风而寒冷的",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  },
+  {
+    "wordId": "drafty",
+    "field": "confusables",
+    "original": {
+      "word": "draftee",
+      "meaningZh": "n. 被征召入伍者",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "发音不同，不应标为同音"
+  }
+]

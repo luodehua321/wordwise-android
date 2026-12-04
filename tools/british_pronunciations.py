@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Add attested British IPA without changing vocabulary selection or US data.
 
-Run with --check to verify every packaged UK field against the pinned source, or
-without arguments to enrich existing vocabulary, refresh metadata and source
-notices. Then run prepare_vocabulary.py to rebuild the derived startup caches.
-The full builder imports these same functions, so both paths are reproducible.
+Run with --check to verify the pinned source, archived readings and learner IPA.
+This is a historical raw-data importer; its write mode refuses to overwrite v26
+learner IPA. For current conversions use convert_british_learner_ipa.py, then
+prepare_vocabulary.py. The full builder still imports the raw-source functions.
 """
 import argparse
 import hashlib
+import gzip
 import json
 import re
 from pathlib import Path
@@ -132,7 +133,15 @@ def main():
     metadata = json.loads(metadata_path.read_text(encoding='utf-8'))
     if args.check:
         source = {**completed_british(), **source}
-        assert all(word['pronunciationUk'] == source.get(word['word'], source.get(word['word'].lower(), '')) for word in words)
+        if metadata.get('britishLearnerIpaV26'):
+            from convert_british_learner_ipa import transform, load_source as load_conversion_source, ORIGINAL, OVERRIDES
+            original = json.loads(gzip.decompress(ORIGINAL.read_bytes()))['vocabulary']
+            overrides = json.loads(OVERRIDES.read_text())
+            conversion_source = load_conversion_source()
+            assert all(original[word['id']] == source.get(word['word'], source.get(word['word'].lower(), '')) for word in words)
+            assert all(word['pronunciationUk'] == transform(word['id'], original[word['id']], conversion_source, overrides)[1] for word in words)
+        else:
+            assert all(word['pronunciationUk'] == source.get(word['word'], source.get(word['word'].lower(), '')) for word in words)
         assert metadata['sources']['ipaUk'] == SOURCE
         assert metadata['britishSupplementSha256'] == hashlib.sha256(SUPPLEMENT_PATH.read_bytes()).hexdigest()
         assert (ASSETS / 'british_ipa/supplement.json').read_bytes() == SUPPLEMENT_PATH.read_bytes()
@@ -142,6 +151,8 @@ def main():
         assert (ASSETS / 'british_ipa/en_UK.txt').read_bytes() == args.source.read_bytes()
         assert (ASSETS / 'british_ipa/extract_british_ipa.py').read_bytes() == (HERE / 'extract_british_ipa.py').read_bytes()
     else:
+        if metadata.get('britishLearnerIpaV26'):
+            raise SystemExit('This historical tool would overwrite learner IPA; use tools/convert_british_learner_ipa.py instead.')
         enrich(words, args.source)
         extra = completed_british()
         for word in words:

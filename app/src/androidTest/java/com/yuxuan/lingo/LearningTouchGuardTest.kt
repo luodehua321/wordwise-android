@@ -2,6 +2,9 @@ package com.yuxuan.lingo
 
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.ui.test.assertIsEnabled
+import androidx.compose.ui.test.captureToImage
+import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.click
 import androidx.compose.ui.test.doubleClick
@@ -28,6 +31,49 @@ class LearningTouchGuardTest {
         wordId = "apple", word = "apple", difficulty = "难度 1 / 10",
         americanIpa = "/ˈæpəl/", meaning = "苹果",
     )
+
+    @Test fun guardedPrimaryButtonsKeepTheirBackgroundWhileInputIsDisabled() {
+        val state = mutableStateOf(AppUiState(isLoading = false, currentWord = apple))
+        compose.mainClock.autoAdvance = false
+        compose.setContent { LingoApp(state.value) { } }
+        fun background(tag: String): Int {
+            val image = compose.onNodeWithTag(tag).captureToImage().asAndroidBitmap()
+            return image.getPixel(image.width / 2, image.height / 8)
+        }
+        compose.onNodeWithTag("known-button").assertIsNotEnabled()
+        val knownGuarded = background("known-button")
+        compose.mainClock.advanceTimeBy(320)
+        compose.onNodeWithTag("known-button").assertIsEnabled()
+        assertEquals(knownGuarded, background("known-button"))
+        compose.runOnIdle { state.value = state.value.copy(answerIsKnown = true) }
+        compose.mainClock.advanceTimeByFrame()
+        compose.onNodeWithTag("next-button").assertIsNotEnabled()
+        val nextGuarded = background("next-button")
+        compose.mainClock.advanceTimeBy(320)
+        compose.onNodeWithTag("next-button").assertIsEnabled()
+        assertEquals(nextGuarded, background("next-button"))
+    }
+
+    @Test fun primaryButtonStaysOpaqueDuringLongRunningWorkAndRecompositions() {
+        val state = mutableStateOf(AppUiState(isLoading = false, currentWord = apple, isWorking = true))
+        compose.mainClock.autoAdvance = false
+        compose.setContent { LingoApp(state.value) { } }
+        fun background(tag: String): Int {
+            val image = compose.onNodeWithTag(tag).captureToImage().asAndroidBitmap()
+            return image.getPixel(image.width / 2, image.height / 8)
+        }
+        for ((tag, answer) in listOf("known-button" to null, "next-button" to true)) {
+            compose.runOnIdle { state.value = state.value.copy(answerIsKnown = answer) }
+            compose.mainClock.advanceTimeByFrame()
+            val initial = background(tag)
+            repeat(4) { step ->
+                compose.runOnIdle { state.value = state.value.copy(dueCount = step + 1) }
+                compose.mainClock.advanceTimeBy(1_000)
+                compose.onNodeWithTag(tag).assertIsNotEnabled()
+                assertEquals("button=$tag elapsed=${step + 1}s", initial, background(tag))
+            }
+        }
+    }
 
     @Test fun knownIgnoresPhysicalTapsDuringTheWindowWithoutSubmittingThemLater() {
         var answers = 0
@@ -158,6 +204,38 @@ class LearningTouchGuardTest {
         compose.onNodeWithText("认识").assertIsEnabled()
         compose.runOnIdle { assertEquals(0, answers) }
         compose.onNodeWithText("认识").performClick()
+        compose.runOnIdle { assertEquals(1, answers) }
+    }
+
+    @Test fun advancingFromNextWordGuardsBothUnknownAndKnownAgainstDoubleTapBleedThrough() {
+        val state = mutableStateOf(AppUiState(isLoading = false, currentWord = apple,
+            answerIsKnown = true, canUndo = false))
+        var answers = 0
+        var nexts = 0
+        compose.mainClock.autoAdvance = false
+        compose.setContent {
+            LingoApp(state.value) { action ->
+                when (action) {
+                    AppAction.NextWord -> {
+                        nexts++
+                        state.value = state.value.copy(
+                            currentWord = apple.copy(wordId = "pear", word = "pear"),
+                            answerIsKnown = null, canUndo = false,
+                        )
+                    }
+                    is AppAction.Answer -> answers++
+                    else -> Unit
+                }
+            }
+        }
+        compose.mainClock.advanceTimeBy(320)
+        compose.onNodeWithText("下一个单词").assertIsEnabled().performClick()
+        compose.mainClock.advanceTimeByFrame()
+        compose.onNodeWithText("不认识").assertIsNotEnabled().performTouchInput { click() }
+        compose.onNodeWithText("认识").assertIsNotEnabled().performTouchInput { click() }
+        compose.runOnIdle { assertEquals(1, nexts); assertEquals(0, answers) }
+        compose.mainClock.advanceTimeBy(320)
+        compose.onNodeWithText("不认识").assertIsEnabled().performClick()
         compose.runOnIdle { assertEquals(1, answers) }
     }
 }

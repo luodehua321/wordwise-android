@@ -1,0 +1,1397 @@
+{
+  "scope": "检查全部15002个原8—10级词条，显式修正高估的常用词及透明派生词；未修改不等于逐词人工认证。",
+  "corrections": {
+    "queen": {
+      "previousDifficulty": 10,
+      "difficulty": 2,
+      "meaningReviewed": "女王；王后；国际象棋中的后；使兵升变为后",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "snowman": {
+      "previousDifficulty": 8,
+      "difficulty": 2,
+      "meaningReviewed": "n. 雪人",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "granny": {
+      "previousDifficulty": 8,
+      "difficulty": 2,
+      "meaningReviewed": "n. 奶奶, 老奶奶, 老婆婆, 外婆, 婆婆妈妈的人, 唠叨挑剔的人, 接生婆",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "grandad": {
+      "previousDifficulty": 10,
+      "difficulty": 2,
+      "meaningReviewed": "n. 爷爷, 老太爷, 外公",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "schoolboy": {
+      "previousDifficulty": 8,
+      "difficulty": 2,
+      "meaningReviewed": "n. 男学生",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "schoolgirl": {
+      "previousDifficulty": 8,
+      "difficulty": 2,
+      "meaningReviewed": "n. 女学生",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "eagle": {
+      "previousDifficulty": 10,
+      "difficulty": 3,
+      "meaningReviewed": "鹰；高尔夫球中低于标准杆两杆的成绩",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "bush": {
+      "previousDifficulty": 10,
+      "difficulty": 3,
+      "meaningReviewed": "n. 矮树丛",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "homesick": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "a. 思家的, 思乡病的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "bookshop": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 书店",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "teacup": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 茶杯, 满茶杯",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "taxicab": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 出租车",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "homepage": {
+      "previousDifficulty": 10,
+      "difficulty": 3,
+      "meaningReviewed": "n. 主页",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "webpage": {
+      "previousDifficulty": 10,
+      "difficulty": 3,
+      "meaningReviewed": "n. 网页",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "duckling": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 小鸭子",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "starfish": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 海星",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "seashell": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 海贝壳",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "seashore": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 海岸, 海滨",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "hamster": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 仓鼠",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "hippo": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 河马",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "unicorn": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 似马的独角兽",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "mermaid": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 美人鱼, 善泳的女子",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "honeybee": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 蜜蜂",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "necktie": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 领带",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "headband": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 头巾, 头饰带",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "footpath": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 步道, 人行道, 小路",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "tricycle": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 三轮车",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "daybreak": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 黎明",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "mealtime": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 进餐时间",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "schoolwork": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 学校作业, 家庭作业",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "spaceship": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 宇宙飞船",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "boyhood": {
+      "previousDifficulty": 8,
+      "difficulty": 3,
+      "meaningReviewed": "n. 少年时代",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "girlhood": {
+      "previousDifficulty": 10,
+      "difficulty": 3,
+      "meaningReviewed": "n. 少女时代, 少女们",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "motherly": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 母亲的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "fatherly": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 父亲的, 如父亲的, 慈爱的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "birdcage": {
+      "previousDifficulty": 10,
+      "difficulty": 3,
+      "meaningReviewed": "n. 鸟笼",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "fishbowl": {
+      "previousDifficulty": 9,
+      "difficulty": 3,
+      "meaningReviewed": "n. 玻璃鱼缸",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "ladybug": {
+      "previousDifficulty": 9,
+      "difficulty": 3,
+      "meaningReviewed": "n. 瓢虫",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "yummy": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 美味的, 可口的, 赏心悦目的, 愉快的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "fluently": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "adv. 流利地；通畅地",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "hungrily": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "adv. 饥饿地; 渴望地, 贪婪地",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "lollipop": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 棒棒糖",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "bookmark": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 书签",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "notepad": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 记事本",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "keypad": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 键区",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "cursor": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 游标, 光标",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "rewind": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "v. 倒回；重新卷绕\nn. 倒带；回放",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "unplug": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "vt. 拔开...的塞子, 拔去...的插头, 除掉...的障碍物",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "overheat": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "vt. 使过热\nvi. 变得过热",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "defrost": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "vt. 除霜\nvi. 解冻",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "cookware": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. <美>[总称]烹饪用具,炊具",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "toolbox": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 工具箱",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "sandbox": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 沙箱, 沙盒",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "playroom": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 游戏室, 娱乐室",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "playmate": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 玩伴, 游伴",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "violinist": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 小提琴演奏者, 小提琴家",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "cheetah": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 猎豹",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "hedgehog": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 豪猪, 刺猬, 难交朋友的人, 防卫森严的阵地",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "cobra": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 眼镜蛇",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "scorpion": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 蝎子, 心黑的人, 蝎尾鞭",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "ostrich": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 鸵鸟",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "ladybird": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 瓢虫",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "mailman": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 邮递员",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "paperboy": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 报童, 送报人",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "landlady": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 女房东, 女地主",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "thermos": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 热水瓶",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "armrest": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 扶手, 靠手",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "midweek": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 周中, 星期三\na. 周中的, 星期三的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "earpiece": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 耳机, 护耳片, 眼镜脚, 头戴式耳机",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "handset": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 电话听筒",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "playlist": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 播放列表；演出剧目表",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "podcast": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 播客",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "swimwear": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 游泳衣",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "sleeveless": {
+      "previousDifficulty": 9,
+      "difficulty": 4,
+      "meaningReviewed": "a. 无袖的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "boneless": {
+      "previousDifficulty": 9,
+      "difficulty": 4,
+      "meaningReviewed": "a. 无骨的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "cordless": {
+      "previousDifficulty": 9,
+      "difficulty": 4,
+      "meaningReviewed": "adj. 无绳的；无线连接的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "spotless": {
+      "previousDifficulty": 9,
+      "difficulty": 4,
+      "meaningReviewed": "a. 无脏污的, 无缺点的, 无可挑剔的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "washable": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "a. 可洗的, 耐洗的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "tasteless": {
+      "previousDifficulty": 9,
+      "difficulty": 4,
+      "meaningReviewed": "a. 没味道的, 无鉴赏力的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "fearless": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 大胆的, 勇敢的, 无畏的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "painless": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 无痛的, 不痛的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "thoughtless": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "a. 欠考虑的, 无深虑的, 轻率的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "forgetful": {
+      "previousDifficulty": 9,
+      "difficulty": 4,
+      "meaningReviewed": "a. 健忘的, 易忘的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "lifeless": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 无生命的, 无趣味的, 死气沉沉的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "jobless": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "adj. 失业的；没有工作的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "lovable": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 可爱的, 惹人爱的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "likeable": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "a. 可爱的, 值得喜欢的, 迷人的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "likable": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 可爱的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "drowsy": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 昏昏欲睡的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "shyness": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 羞怯, 胆怯",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "neatness": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 整洁, 干净",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "cuteness": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 可爱; 娇小可爱",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "softness": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 柔和, 温柔",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "calmness": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 平静, 镇静, 冷静",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "politeness": {
+      "previousDifficulty": 9,
+      "difficulty": 4,
+      "meaningReviewed": "n. 有礼, 优雅",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "unwise": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 愚蠢的, 欠考虑的, 不明智的, 轻率的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "untidy": {
+      "previousDifficulty": 9,
+      "difficulty": 4,
+      "meaningReviewed": "a. 不整齐的, 懒散的, 混乱的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "unwrap": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "vt. 打开",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "unbutton": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "vt. 解开...的钮扣\nvi. 解开钮扣",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "undersea": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 海面下的\nadv. 在海面下",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "ironing": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 熨烫",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "typist": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 打字员",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "moonlit": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 月光照耀的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "overcast": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 阴天的, 阴暗的, 愁闷的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "skateboard": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 溜冰板",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "karate": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 空手道",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "judo": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 柔道",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "compulsory": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 被强制的, 强迫的, 义务的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "backache": {
+      "previousDifficulty": 9,
+      "difficulty": 4,
+      "meaningReviewed": "n. 背痛",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "seaport": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 海港, 港口城市",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "airship": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 飞艇, 飞船",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "firecracker": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 爆竹, 鞭炮",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "teenaged": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 青少年的, 十几岁的少年的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "babyhood": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 婴儿时代, 幼稚",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "girlish": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 少女的, 少女似的, 适于女子的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "fiance": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 未婚夫",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "hazelnut": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 榛实",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "porridge": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 粥, 糊",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "oat": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 燕麦, 燕麦田",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "popsicle": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 冰棍",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "cutlery": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 刀剑制造业, 刃具制造业, 刀剑, 刃具, 刀叉餐具",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "roomful": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 满房间, 满场的人",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "unharmed": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 没有受伤的, 没有受害的, 无恙的, 平安的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "unopened": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 没有开的, 未展开的, 未启封的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "unwashed": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 未洗的, 不洁的, 平民百姓的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "unclean": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 不洁净的, 不纯洁的, 行为不检的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "unwell": {
+      "previousDifficulty": 9,
+      "difficulty": 4,
+      "meaningReviewed": "a. 不舒服的, 生病的, 身体不好的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "prepaid": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 先付的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "prepay": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "vt. 先付, 预付, 预缴",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "overuse": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "vt. 使用过度\nn. 过度使用, 任意驱使",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "misprint": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 印错, 印刷错误\nvt. 印错",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "misjudge": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "v. 判断错",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "spender": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 挥霍者, 挥金如土的人",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "doer": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 行为者, 实干家",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "acrobat": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 表演特技者, 杂技演员",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "animator": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 赋与生气者, 鼓舞者, 漫画制作者",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "takeaway": {
+      "previousDifficulty": 9,
+      "difficulty": 4,
+      "meaningReviewed": "a. 外吃的, 外卖的\nn. 外卖食品的餐馆, 外卖食品的商店",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "mutton": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 羊肉",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "prawn": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 明虾, 对虾\nvi. 捕虾",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "sundae": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 圣代冰淇淋",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "birdseed": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 鸟食",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "workroom": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 工作室",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "workweek": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 一星期工作时间",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "lakeside": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 湖边",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "riverbed": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 河床",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "cuddly": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 可爱的, 适于搂抱的, 喜欢拥抱的, 可拥抱的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "chatty": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 饶舌的, 爱讲闲话的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "bossy": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 专横的, 浮雕装饰的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "nosy": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 大鼻子的, 好管闲事的, 爱打听的\nn. 大鼻者",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "joyfully": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "adv. 高兴地, 喜悦地",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "merrily": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "adv. 愉快地, 高兴地",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "clumsily": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "adv. 笨拙, 粗陋, 不漂亮",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "rudely": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "adv. 无礼地, 粗鲁地, 粗陋地",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "cruelly": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "adv. 残忍地, 残酷地, 极",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "stupidly": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "adv. 愚蠢地",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "foolishly": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "adv. 愚笨地, 无聊地",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "unevenly": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "adv. 不平坦地；不均衡地；不平行地",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "breathless": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 喘不过气来的, 屏气的, 气喘吁吁的, 无风的, 死的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "speechless": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 不会说话的, 哑的, 说不出话的, 无言的, 非言语所能表达的, (非正式)烂醉的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "thirdly": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "adv. 第三",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "fourthly": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "adv. 第四(列举条目等时用)",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "fiftieth": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "num. 第五十, 五十分之一",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "sixtieth": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "num. 第六十, 六十分之一",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "misspell": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "vt. 拼错",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "believable": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 可信的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "unneeded": {
+      "previousDifficulty": 9,
+      "difficulty": 4,
+      "meaningReviewed": "a. 不需要的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "luckless": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "a. 不幸的, 坏运气的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "unreliable": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 不可靠的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "dependable": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "a. 可信任的, 可靠的, 可信赖的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "inconvenience": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 不便, 困难\nvt. 使感不便, 使感困难",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "cancellation": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 取消, 作废, 注销戳",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "notification": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 通知, 通告, 告示",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "deletion": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 删除, 删除部分",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "downloading": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 下装, 下载；下传",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "copier": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 复印机；复制设备；抄写者；模仿者",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "scanned": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "a. 已扫描的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "photocopy": {
+      "previousDifficulty": 8,
+      "difficulty": 4,
+      "meaningReviewed": "n. 影印, 复印件\nv. 影印",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "photocopier": {
+      "previousDifficulty": 10,
+      "difficulty": 4,
+      "meaningReviewed": "n. 影印机, 摄影复制机",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "underpay": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "vt. 少付...工资, 付给...不足额的工资",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "overpay": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "vt. 多付, 多给报酬\nvi. 付得过多",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "cartoonist": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 漫画家",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "knitwear": {
+      "previousDifficulty": 10,
+      "difficulty": 5,
+      "meaningReviewed": "n. 针织品",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "tireless": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "a. 不疲倦的, 不厌倦的, 不屈不挠的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "helplessness": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 无可奈何状态, 无能为力; 无助的状态",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "joblessness": {
+      "previousDifficulty": 10,
+      "difficulty": 5,
+      "meaningReviewed": "n. 失业；无活可干（jobless的名词形式）",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "quilted": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "a. 缝拢了的, 绗缝过的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "bedspread": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 床单, 床罩",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "brotherhood": {
+      "previousDifficulty": 9,
+      "difficulty": 5,
+      "meaningReviewed": "n. 手足情谊, 兄弟关系",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "sisterhood": {
+      "previousDifficulty": 10,
+      "difficulty": 5,
+      "meaningReviewed": "n. 姊妹关系, 姊妹之谊, 妇女团体",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "gooseberry": {
+      "previousDifficulty": 10,
+      "difficulty": 5,
+      "meaningReviewed": "n. 醋栗, 醋栗酒",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "cashew": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 腰果树, 腰果",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "mayonnaise": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 蛋黄酱",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "vegan": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 严格的素食主义者",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "cutlet": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 肉片, 炸肉片, 炸肉排",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "meatloaf": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 烘肉卷",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "salami": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 萨拉米腊肠(意大利产)",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "baguette": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 法国棍子面包",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "flamingo": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 红鹤, 火烈鸟",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "grasshopper": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 蚱蜢, 蝗虫",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "homely": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "a. 家常的, 平凡的, 朴实无华的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "outlive": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "vt. 比...经久, 比...活得长, 度过(风暴)而健在",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "lifelike": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "a. 栩栩如生的, 逼真的, 酷象实物的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "measurable": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "a. 可测量的, 不久的, 重要的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "impossibility": {
+      "previousDifficulty": 9,
+      "difficulty": 5,
+      "meaningReviewed": "n. 不可能之事, 不可能",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "economical": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "a. 节俭的, 经济的, 合算的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "activation": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 活化, 激活",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "debug": {
+      "previousDifficulty": 10,
+      "difficulty": 5,
+      "meaningReviewed": "vt. 除错, 改正有毛病部分, 除去窃听器, 调试\n也可用于编写小的命令文件",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "coder": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 程序员；编码人员；编码器",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "gamer": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 玩家, 博弈者",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "computerize": {
+      "previousDifficulty": 10,
+      "difficulty": 5,
+      "meaningReviewed": "vt. 用电脑处理, 使电脑化",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "telegraph": {
+      "previousDifficulty": 9,
+      "difficulty": 5,
+      "meaningReviewed": "n. 电报, 电报机\nvi. 打电报\nvt. 打电报给, 电汇, 流露, 显示出要...的样子",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "botanist": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 植物学家",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "botany": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 植物学",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "hospitalization": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 医院收容, 住院治疗",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "hospitalize": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "vt. 送...进医院治疗",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "vaccination": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "n. 接种疫苗, 种痘",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "nutritious": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "a. 滋养的, 营养的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "nutritionist": {
+      "previousDifficulty": 9,
+      "difficulty": 5,
+      "meaningReviewed": "n. 营养学家",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "glossary": {
+      "previousDifficulty": 9,
+      "difficulty": 5,
+      "meaningReviewed": "n. 专业词典, 术语集, 词表",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "extracurricular": {
+      "previousDifficulty": 8,
+      "difficulty": 5,
+      "meaningReviewed": "a. 课外的, 业余的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "overestimate": {
+      "previousDifficulty": 9,
+      "difficulty": 5,
+      "meaningReviewed": "vt. 评价过高, 过高估价\nn. 估计过高, 评价过高",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "platypus": {
+      "previousDifficulty": 10,
+      "difficulty": 6,
+      "meaningReviewed": "n. 鸭嘴兽",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "wombat": {
+      "previousDifficulty": 10,
+      "difficulty": 6,
+      "meaningReviewed": "n. 毛鼻袋熊",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "iguana": {
+      "previousDifficulty": 8,
+      "difficulty": 6,
+      "meaningReviewed": "n. 鬣蜥",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "zoology": {
+      "previousDifficulty": 10,
+      "difficulty": 6,
+      "meaningReviewed": "n. 动物学, 动物区系",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "semiconductor": {
+      "previousDifficulty": 8,
+      "difficulty": 6,
+      "meaningReviewed": "n. 半导体",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "microscopic": {
+      "previousDifficulty": 8,
+      "difficulty": 6,
+      "meaningReviewed": "a. 显微镜的, 用显微镜可见的, 微观的, (非正式)极微小的, 细微的",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "magnification": {
+      "previousDifficulty": 9,
+      "difficulty": 6,
+      "meaningReviewed": "n. 扩大, 放大率, 放大的复制品",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "biotechnology": {
+      "previousDifficulty": 8,
+      "difficulty": 6,
+      "meaningReviewed": "n. 生物工艺学；生物技术",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "experimentation": {
+      "previousDifficulty": 8,
+      "difficulty": 6,
+      "meaningReviewed": "n. 实验, 试验, 实验法",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "exceptionally": {
+      "previousDifficulty": 8,
+      "difficulty": 6,
+      "meaningReviewed": "adv. 特殊地；异常地；例外地",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    },
+    "generalization": {
+      "previousDifficulty": 8,
+      "difficulty": 6,
+      "meaningReviewed": "n. 一般化, 普遍化, 概括",
+      "reason": "复核日常、校园、数字生活或基础自然词义，以及透明派生词；词频缺失和词长不应单独将其归入8—10级。项目内部学习顺序，不对应CEFR。"
+    }
+  }
+}

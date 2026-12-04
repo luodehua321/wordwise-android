@@ -29,6 +29,13 @@ class BritishPronunciationDataTest {
                     assertNotEquals(word.pronunciationUs, word.pronunciationUk)
                 }
                 assertEquals("/riːd/, /red/", requireNotNull(words["read"]).pronunciationUk)
+                assertEquals("/ˈmɪrəkəl/", requireNotNull(words["miracle"]).pronunciationUk)
+                assertEquals("/kɑː/", requireNotNull(words["car"]).pronunciationUk)
+                assertEquals("/ˈtiːtʃə/", requireNotNull(words["teacher"]).pronunciationUk)
+                assertEquals("/ɡəʊ/", requireNotNull(words["go"]).pronunciationUk)
+                assertEquals("/wʌn/", requireNotNull(words["one"]).pronunciationUk)
+                assertEquals("/nɪə/", requireNotNull(words["near"]).pronunciationUk)
+                assertEquals("", requireNotNull(words["smartwatch"]).pronunciationUk)
                 val readForm = requireNotNull(words["read"]).wordForms.first { it.form == "read" }
                 assertTrue(readForm.label.contains("过去式") && readForm.label.contains("过去分词"))
                 assertEquals("sheep", requireNotNull(words["sheep"]).wordForms.single().form)

@@ -1,0 +1,3447 @@
+[
+  {
+    "wordId": "steal",
+    "fields": {
+      "partOfSpeech": "vt.",
+      "meaningZh": "vt. 剽窃；偷偷地做；偷窃；vi. 窃取；偷偷地行动；[棒球]偷垒；n. [口]偷窃；便宜货；偷垒；[篮球]断球"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/steal",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "filing",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 文件归档；提交（文件）；锉屑\nv. 归档；提交（file 的现在分词）"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "lingering",
+    "fields": {
+      "partOfSpeech": "adj.",
+      "meaningZh": "adj. 持续的；徘徊不去的\nv. 逗留；磨蹭（linger 的现在分词）"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "billing",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 开具账单；计费；账单；演出广告中演员的排名\nv. 开账单（bill 的现在分词）"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "marking",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 标记；记号；评分\nv. 标记；批改（mark 的现在分词）"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "vinyl",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 乙烯基；乙烯基塑料；黑胶唱片\nadj. 乙烯基塑料制的"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "contrarian",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. & adj. 采取相反态度（或立场）者（的）, 背道而驰者（的）, （股票买卖中）多数人抛售时反而吃进（或多数人吃进时反而抛售）者（的）"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "irregardless",
+    "fields": {
+      "partOfSpeech": "adj.",
+      "meaningZh": "a. & adv.<口><非规范>=regardless"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/irregardless",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "suss",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. &vt. （常与out连用）推测; 推断; 调查; 调查发现"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/suss",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "thirtysomething",
+    "fields": {
+      "partOfSpeech": "adj.",
+      "meaningZh": "a. & n. 三十多岁的（人）"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/thirtysomething",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "soonest",
+    "fields": {
+      "partOfSpeech": "adj.",
+      "meaningZh": "a. 不久( soon的最高级 ); 即刻; 早; 快"
+    },
+    "reference": "https://dictionary.cambridge.org/grammar/british-grammar/comparison",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "issuing",
+    "fields": {
+      "partOfSpeech": "v.",
+      "meaningZh": "v. 出版( issue的现在分词 ); 发表; 宣布; 分配; 发行者( issuer的现在分词 )"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/issue",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "retrieved",
+    "fields": {
+      "partOfSpeech": "v.",
+      "meaningZh": "v. 重新取回；恢复；补偿；挽救（retrieved的过去分词）"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/retrieved",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "up",
+    "fields": {
+      "partOfSpeech": "adv. / prep.",
+      "meaningZh": "向上；起来；在……上方"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "out",
+    "fields": {
+      "partOfSpeech": "adv. / prep.",
+      "meaningZh": "在外；向外；熄灭"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "well",
+    "fields": {
+      "partOfSpeech": "adv. / adj. / n.",
+      "meaningZh": "adv. 好；充分地\nadj. 健康的\nn. 井"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "even",
+    "fields": {
+      "partOfSpeech": "adv. / adj.",
+      "meaningZh": "adv. 甚至；即使\nadj. 平坦的；偶数的"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "down",
+    "fields": {
+      "partOfSpeech": "adj. / adv. / prep. / n.",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "still",
+    "fields": {
+      "partOfSpeech": "adv. / adj.",
+      "meaningZh": "adv. 仍然\nadj. 静止的"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "home",
+    "fields": {
+      "partOfSpeech": "n. / adj. / adv.",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "source",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 来源, 水源, 根源, 原始资料, 源"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/source",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "author",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 作家, 作家的著作, 创始人"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "network",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 网络, 广播网, 网状物"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/network",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "distance",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 距离, 远方, 遥远"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/distance",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "bank",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 银行, 堤, 岸"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "bike",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 自行车, 脚踏车"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "weekend",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 周末, 周末休假"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "lunch",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 午餐"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "vacation",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 假期, 休假"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "better",
+    "fields": {
+      "partOfSpeech": "adj. / adv.",
+      "meaningZh": "a. 较好的\nadv. 比较好"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "wrong",
+    "fields": {
+      "partOfSpeech": "adj. / adv.",
+      "meaningZh": "a. 错误的, 不正当的, 失常的\nadv. 错误地"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "round",
+    "fields": {
+      "partOfSpeech": "adj. / n. / prep.",
+      "meaningZh": "adj. 圆的\nn. 一轮；回合\nprep. 围绕；在……周围"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "yellow",
+    "fields": {
+      "partOfSpeech": "n. / adj.",
+      "meaningZh": "n. 黄色\na. 黄色的"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "fruit",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 水果, 果类, 结果"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "belt",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 带子, 地带"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "beach",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 海滩"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "pepper",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 胡椒粉, 胡椒, 辣椒"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "dish",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 盘子, 碟, 菜肴"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "muscle",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 肌肉, 臂力"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "gas",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 气体, 汽油, 瓦斯"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "crew",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 全体人员, 一群人, 全体队员\ncrow的过去式"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "baby",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 婴孩"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "factor",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 因素, 因数, 系数, 基因, 代理人"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "evidence",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. 根据, 证据, 迹象"
+    },
+    "reference": "",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "appropriate",
+    "fields": {
+      "partOfSpeech": "adj.",
+      "meaningZh": "a. 适当的"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/appropriate",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "bonk",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. &v. 发出巨响, （与with连用）性交"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/bonk",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "improv",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. & adj. <口>即兴表演（的）"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/improv",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "maglev",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. & adj.磁力悬浮火车(的)"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/maglev",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "screenwriting",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. & adj.电影剧本创作(的)"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/screenwriting",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "vroom",
+    "fields": {
+      "partOfSpeech": "n.",
+      "meaningZh": "n. , v.= varoom [拟声]"
+    },
+    "reference": "https://dictionary.cambridge.org/dictionary/english/vroom",
+    "reason": "修正或补充词性及其对应释义"
+  },
+  {
+    "wordId": "tell",
+    "field": "synonyms",
+    "original": {
+      "word": "evidence",
+      "meaningZh": "n. 根据, 证据, 迹象",
+      "senseEn": "give evidence",
+      "source": "Princeton WordNet 3.0 synset 00954422-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "back",
+    "field": "confusables",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "child",
+    "field": "synonyms",
+    "original": {
+      "word": "baby",
+      "meaningZh": "n. 婴孩",
+      "senseEn": "an immature childish person",
+      "source": "Princeton WordNet 3.0 synset 09918554-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "family",
+    "field": "synonyms",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "senseEn": "a social unit living together",
+      "source": "Princeton WordNet 3.0 synset 08078020-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "show",
+    "field": "synonyms",
+    "original": {
+      "word": "evidence",
+      "meaningZh": "n. 根据, 证据, 迹象",
+      "senseEn": "provide evidence for",
+      "source": "Princeton WordNet 3.0 synset 01015244-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "place",
+    "field": "synonyms",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "senseEn": "where you live at a particular time",
+      "source": "Princeton WordNet 3.0 synset 08559508-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "each",
+    "field": "confusables",
+    "original": {
+      "word": "beach",
+      "meaningZh": "n. 海滩",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "room",
+    "field": "confusables",
+    "original": {
+      "word": "vroom",
+      "meaningZh": "n. , v.= varoom [拟声]",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "national",
+    "field": "synonyms",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "senseEn": "inside the country",
+      "source": "Princeton WordNet 3.0 synset 01038332-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "issue",
+    "field": "derivatives",
+    "original": {
+      "word": "issuing",
+      "meaningZh": "v. 出版( issue的现在分词 ); 发表; 宣布; 分配; 发行者( issuer的现在分词 )",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "house",
+    "field": "confusables",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "note": "易错辨析：house 强调住宅建筑；home 强调家、居住地及归属感。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "house",
+    "field": "synonyms",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "senseEn": "a social unit living together",
+      "source": "Princeton WordNet 3.0 synset 08078020-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "away",
+    "field": "synonyms",
+    "original": {
+      "word": "out",
+      "meaningZh": "在外；向外；熄灭",
+      "senseEn": "from one's possession",
+      "source": "Princeton WordNet 3.0 synset 00233295-adv",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "best",
+    "field": "synonyms",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "senseEn": "(comparative and superlative of `well') wiser or more advantageous and hence advisable",
+      "source": "Princeton WordNet 3.0 synset 00067379-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "allow",
+    "field": "synonyms",
+    "original": {
+      "word": "appropriate",
+      "meaningZh": "a. 适当的",
+      "senseEn": "give or assign a resource to a particular person or cause",
+      "source": "Princeton WordNet 3.0 synset 00724150-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "kill",
+    "field": "synonyms",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "senseEn": "drink down entirely",
+      "source": "Princeton WordNet 3.0 synset 01202374-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "hope",
+    "field": "confusables",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "town",
+    "field": "confusables",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "space",
+    "field": "synonyms",
+    "original": {
+      "word": "distance",
+      "meaningZh": "n. 距离, 远方, 遥远",
+      "senseEn": "the interval between two times",
+      "source": "Princeton WordNet 3.0 synset 15172212-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "base",
+    "field": "synonyms",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "senseEn": "the place where you are stationed and from which missions start and end",
+      "source": "Princeton WordNet 3.0 synset 08490402-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "land",
+    "field": "synonyms",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "senseEn": "shoot at and force to come down",
+      "source": "Princeton WordNet 3.0 synset 01981279-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "source",
+    "field": "synonyms",
+    "original": {
+      "word": "author",
+      "meaningZh": "n. 作家, 作家的著作, 创始人",
+      "senseEn": "someone who originates or causes or initiates something",
+      "source": "Princeton WordNet 3.0 synset 10126177-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "letter",
+    "field": "confusables",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "author",
+    "field": "synonyms",
+    "original": {
+      "word": "source",
+      "meaningZh": "n. 来源, 水源, 根源, 原始资料, 源",
+      "senseEn": "someone who originates or causes or initiates something",
+      "source": "Princeton WordNet 3.0 synset 10126177-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "sister",
+    "field": "synonyms",
+    "original": {
+      "word": "baby",
+      "meaningZh": "n. 婴孩",
+      "senseEn": "(slang) sometimes used as a term of address for attractive young women",
+      "source": "Princeton WordNet 3.0 synset 09827363-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "gun",
+    "field": "synonyms",
+    "original": {
+      "word": "gas",
+      "meaningZh": "n. 气体, 汽油, 瓦斯",
+      "senseEn": "a pedal that controls the throttle valve",
+      "source": "Princeton WordNet 3.0 synset 02670683-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "prove",
+    "field": "synonyms",
+    "original": {
+      "word": "evidence",
+      "meaningZh": "n. 根据, 证据, 迹象",
+      "senseEn": "provide evidence for",
+      "source": "Princeton WordNet 3.0 synset 01015244-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "fish",
+    "field": "confusables",
+    "original": {
+      "word": "dish",
+      "meaningZh": "n. 盘子, 碟, 菜肴",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "writer",
+    "field": "synonyms",
+    "original": {
+      "word": "author",
+      "meaningZh": "n. 作家, 作家的著作, 创始人",
+      "senseEn": "writes (books or stories or articles or the like) professionally (for pay)",
+      "source": "Princeton WordNet 3.0 synset 10794014-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "improve",
+    "field": "confusables",
+    "original": {
+      "word": "improv",
+      "meaningZh": "n. & adj. <口>即兴表演（的）",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "improve",
+    "field": "synonyms",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "senseEn": "get better",
+      "source": "Princeton WordNet 3.0 synset 00205046-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bag",
+    "field": "synonyms",
+    "original": {
+      "word": "dish",
+      "meaningZh": "n. 盘子, 碟, 菜肴",
+      "senseEn": "an activity that you like or at which you are superior",
+      "source": "Princeton WordNet 3.0 synset 00432881-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "whom",
+    "field": "confusables",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "agent",
+    "field": "synonyms",
+    "original": {
+      "word": "factor",
+      "meaningZh": "n. 因素, 因数, 系数, 基因, 代理人",
+      "senseEn": "a businessman who buys or sells for another in exchange for a commission",
+      "source": "Princeton WordNet 3.0 synset 09777012-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "beginning",
+    "field": "synonyms",
+    "original": {
+      "word": "source",
+      "meaningZh": "n. 来源, 水源, 根源, 原始资料, 源",
+      "senseEn": "the place where something begins, where it springs into being",
+      "source": "Princeton WordNet 3.0 synset 08507558-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "hole",
+    "field": "confusables",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "element",
+    "field": "synonyms",
+    "original": {
+      "word": "factor",
+      "meaningZh": "n. 因素, 因数, 系数, 基因, 代理人",
+      "senseEn": "an abstract part of something",
+      "source": "Princeton WordNet 3.0 synset 05868954-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "crowd",
+    "field": "synonyms",
+    "original": {
+      "word": "crew",
+      "meaningZh": "n. 全体人员, 一群人, 全体队员\ncrow的过去式",
+      "senseEn": "an informal body of friends",
+      "source": "Princeton WordNet 3.0 synset 08273843-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "demonstrate",
+    "field": "synonyms",
+    "original": {
+      "word": "evidence",
+      "meaningZh": "n. 根据, 证据, 迹象",
+      "senseEn": "provide evidence for; stand as proof of; show by one's behavior, attitude, or external attributes",
+      "source": "Princeton WordNet 3.0 synset 00820976-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "blow",
+    "field": "synonyms",
+    "original": {
+      "word": "gas",
+      "meaningZh": "n. 气体, 汽油, 瓦斯",
+      "senseEn": "show off",
+      "source": "Princeton WordNet 3.0 synset 00883226-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "actor",
+    "field": "confusables",
+    "original": {
+      "word": "factor",
+      "meaningZh": "n. 因素, 因数, 系数, 基因, 代理人",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "damage",
+    "field": "synonyms",
+    "original": {
+      "word": "wrong",
+      "meaningZh": "a. 错误的, 不正当的, 失常的\nadv. 错误地",
+      "senseEn": "any harm or injury resulting from a violation of a legal right",
+      "source": "Princeton WordNet 3.0 synset 00744131-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "plate",
+    "field": "synonyms",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "senseEn": "(baseball) base consisting of a rubber slab where the batter stands; it must be touched by a base runner in order to score",
+      "source": "Princeton WordNet 3.0 synset 03528901-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "chicken",
+    "field": "synonyms",
+    "original": {
+      "word": "yellow",
+      "meaningZh": "n. 黄色\na. 黄色的",
+      "senseEn": "easily frightened",
+      "source": "Princeton WordNet 3.0 synset 00265314-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "capture",
+    "field": "synonyms",
+    "original": {
+      "word": "appropriate",
+      "meaningZh": "a. 适当的",
+      "senseEn": "take possession of by force, as after an invasion",
+      "source": "Princeton WordNet 3.0 synset 02272549-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "internal",
+    "field": "synonyms",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "senseEn": "inside the country",
+      "source": "Princeton WordNet 3.0 synset 01038332-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "root",
+    "field": "synonyms",
+    "original": {
+      "word": "source",
+      "meaningZh": "n. 来源, 水源, 根源, 原始资料, 源",
+      "senseEn": "the place where something begins, where it springs into being",
+      "source": "Princeton WordNet 3.0 synset 08507558-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "launch",
+    "field": "confusables",
+    "original": {
+      "word": "lunch",
+      "meaningZh": "n. 午餐",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "component",
+    "field": "synonyms",
+    "original": {
+      "word": "factor",
+      "meaningZh": "n. 因素, 因数, 系数, 基因, 代理人",
+      "senseEn": "an abstract part of something",
+      "source": "Princeton WordNet 3.0 synset 05868954-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "trust",
+    "field": "synonyms",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "senseEn": "have confidence or faith in",
+      "source": "Princeton WordNet 3.0 synset 00688377-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "length",
+    "field": "synonyms",
+    "original": {
+      "word": "distance",
+      "meaningZh": "n. 距离, 远方, 遥远",
+      "senseEn": "size of the gap between two places",
+      "source": "Princeton WordNet 3.0 synset 05129565-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "rely",
+    "field": "synonyms",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "senseEn": "have confidence or faith in",
+      "source": "Princeton WordNet 3.0 synset 00688377-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "reference",
+    "field": "synonyms",
+    "original": {
+      "word": "source",
+      "meaningZh": "n. 来源, 水源, 根源, 原始资料, 源",
+      "senseEn": "a publication (or a passage from a publication) that is referred to",
+      "source": "Princeton WordNet 3.0 synset 07258664-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "seed",
+    "field": "synonyms",
+    "original": {
+      "word": "source",
+      "meaningZh": "n. 来源, 水源, 根源, 原始资料, 源",
+      "senseEn": "anything that provides inspiration for later work",
+      "source": "Princeton WordNet 3.0 synset 05834758-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "holiday",
+    "field": "synonyms",
+    "original": {
+      "word": "vacation",
+      "meaningZh": "n. 假期, 休假",
+      "senseEn": "leisure time away from work devoted to rest or pleasure",
+      "source": "Princeton WordNet 3.0 synset 15137890-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "household",
+    "field": "synonyms",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "senseEn": "a social unit living together",
+      "source": "Princeton WordNet 3.0 synset 08078020-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "wheel",
+    "field": "synonyms",
+    "original": {
+      "word": "bike",
+      "meaningZh": "n. 自行车, 脚踏车",
+      "senseEn": "a wheeled vehicle that has two wheels and is moved by foot pedals",
+      "source": "Princeton WordNet 3.0 synset 02834778-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "knock",
+    "field": "synonyms",
+    "original": {
+      "word": "belt",
+      "meaningZh": "n. 带子, 地带",
+      "senseEn": "the act of hitting vigorously",
+      "source": "Princeton WordNet 3.0 synset 00133338-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "factory",
+    "field": "confusables",
+    "original": {
+      "word": "factor",
+      "meaningZh": "n. 因素, 因数, 系数, 基因, 代理人",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "cycle",
+    "field": "synonyms",
+    "original": {
+      "word": "bike",
+      "meaningZh": "n. 自行车, 脚踏车",
+      "senseEn": "a wheeled vehicle that has two wheels and is moved by foot pedals",
+      "source": "Princeton WordNet 3.0 synset 02834778-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "gene",
+    "field": "synonyms",
+    "original": {
+      "word": "factor",
+      "meaningZh": "n. 因素, 因数, 系数, 基因, 代理人",
+      "senseEn": "(genetics) a segment of DNA that is involved in producing a polypeptide chain; it can include regions preceding and following the coding DNA as well as introns between the exons; it is considered a unit of heredity",
+      "source": "Princeton WordNet 3.0 synset 05436752-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "sauce",
+    "field": "confusables",
+    "original": {
+      "word": "source",
+      "meaningZh": "n. 来源, 水源, 根源, 原始资料, 源",
+      "note": "易错辨析：source 指来源；sauce 指调味酱，在部分口音中读音相同。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bean",
+    "field": "confusables",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "butter",
+    "field": "confusables",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "fellow",
+    "field": "confusables",
+    "original": {
+      "word": "yellow",
+      "meaningZh": "n. 黄色\na. 黄色的",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "pop",
+    "field": "synonyms",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "senseEn": "drink down entirely",
+      "source": "Princeton WordNet 3.0 synset 01202374-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "origin",
+    "field": "synonyms",
+    "original": {
+      "word": "source",
+      "meaningZh": "n. 来源, 水源, 根源, 原始资料, 源",
+      "senseEn": "the place where something begins, where it springs into being",
+      "source": "Princeton WordNet 3.0 synset 08507558-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "ingredient",
+    "field": "synonyms",
+    "original": {
+      "word": "factor",
+      "meaningZh": "n. 因素, 因数, 系数, 基因, 代理人",
+      "senseEn": "an abstract part of something",
+      "source": "Princeton WordNet 3.0 synset 05868954-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "gang",
+    "field": "synonyms",
+    "original": {
+      "word": "crew",
+      "meaningZh": "n. 全体人员, 一群人, 全体队员\ncrow的过去式",
+      "senseEn": "an organized group of workmen",
+      "source": "Princeton WordNet 3.0 synset 08242799-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "distant",
+    "field": "derivatives",
+    "original": {
+      "word": "distance",
+      "meaningZh": "n. 距离, 远方, 遥远",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bunch",
+    "field": "confusables",
+    "original": {
+      "word": "lunch",
+      "meaningZh": "n. 午餐",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bunch",
+    "field": "synonyms",
+    "original": {
+      "word": "crew",
+      "meaningZh": "n. 全体人员, 一群人, 全体队员\ncrow的过去式",
+      "senseEn": "an informal body of friends",
+      "source": "Princeton WordNet 3.0 synset 08273843-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bet",
+    "field": "derivatives",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bench",
+    "field": "confusables",
+    "original": {
+      "word": "beach",
+      "meaningZh": "n. 海滩",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "testify",
+    "field": "synonyms",
+    "original": {
+      "word": "evidence",
+      "meaningZh": "n. 根据, 证据, 迹象",
+      "senseEn": "provide evidence for",
+      "source": "Princeton WordNet 3.0 synset 01015244-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "net",
+    "field": "synonyms",
+    "original": {
+      "word": "network",
+      "meaningZh": "n. 网络, 广播网, 网状物",
+      "senseEn": "an open fabric of string or rope or wire woven together at regular intervals",
+      "source": "Princeton WordNet 3.0 synset 03819595-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "instance",
+    "field": "confusables",
+    "original": {
+      "word": "distance",
+      "meaningZh": "n. 距离, 远方, 遥远",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "pile",
+    "field": "synonyms",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "senseEn": "fine soft dense hair (as the fine short hair of cattle or deer or the wool of sheep or the undercoat of certain dogs)",
+      "source": "Princeton WordNet 3.0 synset 05255692-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "consume",
+    "field": "synonyms",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "senseEn": "eat immoderately",
+      "source": "Princeton WordNet 3.0 synset 01197014-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "infant",
+    "field": "synonyms",
+    "original": {
+      "word": "baby",
+      "meaningZh": "n. 婴孩",
+      "senseEn": "a very young child (birth to 1 year) who has not yet begun to walk or talk",
+      "source": "Princeton WordNet 3.0 synset 09827683-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "seize",
+    "field": "synonyms",
+    "original": {
+      "word": "appropriate",
+      "meaningZh": "a. 适当的",
+      "senseEn": "take possession of by force, as after an invasion",
+      "source": "Princeton WordNet 3.0 synset 02272549-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "swear",
+    "field": "synonyms",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "senseEn": "have confidence or faith in",
+      "source": "Princeton WordNet 3.0 synset 00688377-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "homeless",
+    "field": "derivatives",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "source": "项目人工词族整理 · ECDICT 中文",
+      "relation": "curated_word_family"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "evident",
+    "field": "derivatives",
+    "original": {
+      "word": "evidence",
+      "meaningZh": "n. 根据, 证据, 迹象",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "interior",
+    "field": "synonyms",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "senseEn": "inside the country",
+      "source": "Princeton WordNet 3.0 synset 01038332-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "missing",
+    "field": "confusables",
+    "original": {
+      "word": "issuing",
+      "meaningZh": "v. 出版( issue的现在分词 ); 发表; 宣布; 分配; 发行者( issuer的现在分词 )",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bitter",
+    "field": "confusables",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "web",
+    "field": "synonyms",
+    "original": {
+      "word": "network",
+      "meaningZh": "n. 网络, 广播网, 网状物",
+      "senseEn": "an interconnected system of things or people",
+      "source": "Princeton WordNet 3.0 synset 08434259-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "reserve",
+    "field": "synonyms",
+    "original": {
+      "word": "appropriate",
+      "meaningZh": "a. 适当的",
+      "senseEn": "give or assign a resource to a particular person or cause",
+      "source": "Princeton WordNet 3.0 synset 00724150-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "banking",
+    "field": "derivatives",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "dawn",
+    "field": "confusables",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "broker",
+    "field": "synonyms",
+    "original": {
+      "word": "factor",
+      "meaningZh": "n. 因素, 因数, 系数, 基因, 代理人",
+      "senseEn": "a businessman who buys or sells for another in exchange for a commission",
+      "source": "Princeton WordNet 3.0 synset 09777012-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "gasoline",
+    "field": "synonyms",
+    "original": {
+      "word": "gas",
+      "meaningZh": "n. 气体, 汽油, 瓦斯",
+      "senseEn": "a volatile flammable mixture of hydrocarbons (hexane and heptane and octane etc.) derived from petroleum; used mainly as a fuel in internal-combustion engines",
+      "source": "Princeton WordNet 3.0 synset 14686913-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "barn",
+    "field": "confusables",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "sock",
+    "field": "synonyms",
+    "original": {
+      "word": "bonk",
+      "meaningZh": "n. &v. 发出巨响, （与with连用）性交",
+      "senseEn": "hit hard",
+      "source": "Princeton WordNet 3.0 synset 01397088-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "punch",
+    "field": "confusables",
+    "original": {
+      "word": "lunch",
+      "meaningZh": "n. 午餐",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bicycle",
+    "field": "synonyms",
+    "original": {
+      "word": "bike",
+      "meaningZh": "n. 自行车, 脚踏车",
+      "senseEn": "a wheeled vehicle that has two wheels and is moved by foot pedals",
+      "source": "Princeton WordNet 3.0 synset 02834778-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "banker",
+    "field": "derivatives",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "boast",
+    "field": "synonyms",
+    "original": {
+      "word": "gas",
+      "meaningZh": "n. 气体, 汽油, 瓦斯",
+      "senseEn": "show off",
+      "source": "Princeton WordNet 3.0 synset 00883226-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "blank",
+    "field": "confusables",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "chew",
+    "field": "confusables",
+    "original": {
+      "word": "crew",
+      "meaningZh": "n. 全体人员, 一群人, 全体队员\ncrow的过去式",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "deposit",
+    "field": "synonyms",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "senseEn": "put into a bank account",
+      "source": "Princeton WordNet 3.0 synset 02310855-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "screw",
+    "field": "confusables",
+    "original": {
+      "word": "crew",
+      "meaningZh": "n. 全体人员, 一群人, 全体队员\ncrow的过去式",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "disc",
+    "field": "confusables",
+    "original": {
+      "word": "dish",
+      "meaningZh": "n. 盘子, 碟, 菜肴",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "drown",
+    "field": "confusables",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "dome",
+    "field": "confusables",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bang",
+    "field": "confusables",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "smash",
+    "field": "synonyms",
+    "original": {
+      "word": "belt",
+      "meaningZh": "n. 带子, 地带",
+      "senseEn": "a vigorous blow",
+      "source": "Princeton WordNet 3.0 synset 07410207-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "homeowner",
+    "field": "derivatives",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "source": "项目人工词族整理 · ECDICT 中文",
+      "relation": "curated_word_family"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "gown",
+    "field": "confusables",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "rap",
+    "field": "synonyms",
+    "original": {
+      "word": "belt",
+      "meaningZh": "n. 带子, 地带",
+      "senseEn": "the act of hitting vigorously",
+      "source": "Princeton WordNet 3.0 synset 00133338-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "constituent",
+    "field": "synonyms",
+    "original": {
+      "word": "factor",
+      "meaningZh": "n. 因素, 因数, 系数, 基因, 代理人",
+      "senseEn": "an abstract part of something",
+      "source": "Princeton WordNet 3.0 synset 05868954-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bark",
+    "field": "confusables",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "generator",
+    "field": "synonyms",
+    "original": {
+      "word": "source",
+      "meaningZh": "n. 来源, 水源, 根源, 原始资料, 源",
+      "senseEn": "someone who originates or causes or initiates something",
+      "source": "Princeton WordNet 3.0 synset 10126177-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "generator",
+    "field": "synonyms",
+    "original": {
+      "word": "author",
+      "meaningZh": "n. 作家, 作家的著作, 创始人",
+      "senseEn": "someone who originates or causes or initiates something",
+      "source": "Princeton WordNet 3.0 synset 10126177-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "reservoir",
+    "field": "synonyms",
+    "original": {
+      "word": "source",
+      "meaningZh": "n. 来源, 水源, 根源, 原始资料, 源",
+      "senseEn": "anything (a person or animal or plant or substance) in which an infectious agent normally lives and multiplies",
+      "source": "Princeton WordNet 3.0 synset 09407867-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "manifest",
+    "field": "synonyms",
+    "original": {
+      "word": "evidence",
+      "meaningZh": "n. 根据, 证据, 迹象",
+      "senseEn": "provide evidence for; stand as proof of; show by one's behavior, attitude, or external attributes",
+      "source": "Princeton WordNet 3.0 synset 00820976-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "motorcycle",
+    "field": "synonyms",
+    "original": {
+      "word": "bike",
+      "meaningZh": "n. 自行车, 脚踏车",
+      "senseEn": "a motor vehicle with two wheels and a strong frame",
+      "source": "Princeton WordNet 3.0 synset 03790512-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "upward",
+    "field": "synonyms",
+    "original": {
+      "word": "up",
+      "meaningZh": "向上；起来；在……上方",
+      "senseEn": "extending or moving toward a higher place",
+      "source": "Princeton WordNet 3.0 synset 02485488-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "yank",
+    "field": "confusables",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "dash",
+    "field": "confusables",
+    "original": {
+      "word": "dish",
+      "meaningZh": "n. 盘子, 碟, 菜肴",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "refine",
+    "field": "synonyms",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "senseEn": "improve or perfect by pruning or polishing",
+      "source": "Princeton WordNet 3.0 synset 00474017-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "conquer",
+    "field": "synonyms",
+    "original": {
+      "word": "appropriate",
+      "meaningZh": "a. 适当的",
+      "senseEn": "take possession of by force, as after an invasion",
+      "source": "Princeton WordNet 3.0 synset 02272549-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "muscular",
+    "field": "derivatives",
+    "original": {
+      "word": "muscle",
+      "meaningZh": "n. 肌肉, 臂力",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "tout",
+    "field": "synonyms",
+    "original": {
+      "word": "gas",
+      "meaningZh": "n. 气体, 汽油, 瓦斯",
+      "senseEn": "show off",
+      "source": "Princeton WordNet 3.0 synset 00883226-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "certify",
+    "field": "synonyms",
+    "original": {
+      "word": "evidence",
+      "meaningZh": "n. 根据, 证据, 迹象",
+      "senseEn": "provide evidence for; stand as proof of; show by one's behavior, attitude, or external attributes",
+      "source": "Princeton WordNet 3.0 synset 00820976-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "informant",
+    "field": "synonyms",
+    "original": {
+      "word": "source",
+      "meaningZh": "n. 来源, 水源, 根源, 原始资料, 源",
+      "senseEn": "a person who supplies information",
+      "source": "Princeton WordNet 3.0 synset 10205985-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "batter",
+    "field": "confusables",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "incorrect",
+    "field": "synonyms",
+    "original": {
+      "word": "wrong",
+      "meaningZh": "a. 错误的, 不正当的, 失常的\nadv. 错误地",
+      "senseEn": "characterized by errors; not agreeing with a model or not following established rules",
+      "source": "Princeton WordNet 3.0 synset 00023854-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "amend",
+    "field": "synonyms",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "senseEn": "to make better",
+      "source": "Princeton WordNet 3.0 synset 00205885-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "mesh",
+    "field": "synonyms",
+    "original": {
+      "word": "network",
+      "meaningZh": "n. 网络, 广播网, 网状物",
+      "senseEn": "an open fabric of string or rope or wire woven together at regular intervals",
+      "source": "Princeton WordNet 3.0 synset 03819595-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "pedal",
+    "field": "synonyms",
+    "original": {
+      "word": "bike",
+      "meaningZh": "n. 自行车, 脚踏车",
+      "senseEn": "ride a bicycle",
+      "source": "Princeton WordNet 3.0 synset 01935476-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "breach",
+    "field": "confusables",
+    "original": {
+      "word": "beach",
+      "meaningZh": "n. 海滩",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "brag",
+    "field": "synonyms",
+    "original": {
+      "word": "gas",
+      "meaningZh": "n. 气体, 汽油, 瓦斯",
+      "senseEn": "show off",
+      "source": "Princeton WordNet 3.0 synset 00883226-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "dwelling",
+    "field": "synonyms",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "senseEn": "housing that someone is living in",
+      "source": "Princeton WordNet 3.0 synset 03259505-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "improper",
+    "field": "synonyms",
+    "original": {
+      "word": "wrong",
+      "meaningZh": "a. 错误的, 不正当的, 失常的\nadv. 错误地",
+      "senseEn": "not appropriate for a purpose or occasion",
+      "source": "Princeton WordNet 3.0 synset 00136185-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "downward",
+    "field": "synonyms",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "senseEn": "extending or moving from a higher to a lower place",
+      "source": "Princeton WordNet 3.0 synset 02486248-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "devour",
+    "field": "synonyms",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "senseEn": "eat immoderately",
+      "source": "Princeton WordNet 3.0 synset 01197014-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "attest",
+    "field": "synonyms",
+    "original": {
+      "word": "evidence",
+      "meaningZh": "n. 根据, 证据, 迹象",
+      "senseEn": "provide evidence for; stand as proof of; show by one's behavior, attitude, or external attributes",
+      "source": "Princeton WordNet 3.0 synset 00820976-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "inaccurate",
+    "field": "synonyms",
+    "original": {
+      "word": "wrong",
+      "meaningZh": "a. 错误的, 不正当的, 失常的\nadv. 错误地",
+      "senseEn": "公开词典同义关联；具体使用须结合语境"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "stunned",
+    "field": "synonyms",
+    "original": {
+      "word": "out",
+      "meaningZh": "在外；向外；熄灭",
+      "senseEn": "knocked unconscious by a heavy blow",
+      "source": "Princeton WordNet 3.0 synset 00572714-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bunk",
+    "field": "confusables",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "hone",
+    "field": "confusables",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "babe",
+    "field": "confusables",
+    "original": {
+      "word": "baby",
+      "meaningZh": "n. 婴孩",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "babe",
+    "field": "synonyms",
+    "original": {
+      "word": "baby",
+      "meaningZh": "n. 婴孩",
+      "senseEn": "(slang) sometimes used as a term of address for attractive young women",
+      "source": "Princeton WordNet 3.0 synset 09827363-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "lurch",
+    "field": "confusables",
+    "original": {
+      "word": "lunch",
+      "meaningZh": "n. 午餐",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "germ",
+    "field": "synonyms",
+    "original": {
+      "word": "source",
+      "meaningZh": "n. 来源, 水源, 根源, 原始资料, 源",
+      "senseEn": "anything that provides inspiration for later work",
+      "source": "Princeton WordNet 3.0 synset 05834758-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "hunch",
+    "field": "confusables",
+    "original": {
+      "word": "lunch",
+      "meaningZh": "n. 午餐",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "extinct",
+    "field": "synonyms",
+    "original": {
+      "word": "out",
+      "meaningZh": "在外；向外；熄灭",
+      "senseEn": "being out or having grown cold",
+      "source": "Princeton WordNet 3.0 synset 00100213-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bash",
+    "field": "synonyms",
+    "original": {
+      "word": "belt",
+      "meaningZh": "n. 带子, 地带",
+      "senseEn": "a vigorous blow",
+      "source": "Princeton WordNet 3.0 synset 07410207-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "luncheon",
+    "field": "synonyms",
+    "original": {
+      "word": "lunch",
+      "meaningZh": "n. 午餐",
+      "senseEn": "a midday meal",
+      "source": "Princeton WordNet 3.0 synset 07575076-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "faulty",
+    "field": "synonyms",
+    "original": {
+      "word": "wrong",
+      "meaningZh": "a. 错误的, 不正当的, 失常的\nadv. 错误地",
+      "senseEn": "characterized by errors; not agreeing with a model or not following established rules",
+      "source": "Princeton WordNet 3.0 synset 00023854-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "stationary",
+    "field": "synonyms",
+    "original": {
+      "word": "still",
+      "meaningZh": "adv. 仍然\nadj. 静止的",
+      "senseEn": "公开词典同义关联；具体使用须结合语境"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "biker",
+    "field": "confusables",
+    "original": {
+      "word": "bike",
+      "meaningZh": "n. 自行车, 脚踏车",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "brew",
+    "field": "confusables",
+    "original": {
+      "word": "crew",
+      "meaningZh": "n. 全体人员, 一群人, 全体队员\ncrow的过去式",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "swath",
+    "field": "synonyms",
+    "original": {
+      "word": "belt",
+      "meaningZh": "n. 带子, 地带",
+      "senseEn": "a path or strip (as cut by one course of mowing)",
+      "source": "Princeton WordNet 3.0 synset 09452653-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "saucer",
+    "field": "synonyms",
+    "original": {
+      "word": "dish",
+      "meaningZh": "n. 盘子, 碟, 菜肴",
+      "senseEn": "directional antenna consisting of a parabolic reflector for microwave or radio frequency radiation",
+      "source": "Princeton WordNet 3.0 synset 03207305-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "upwards",
+    "field": "synonyms",
+    "original": {
+      "word": "up",
+      "meaningZh": "向上；起来；在……上方",
+      "senseEn": "spatially or metaphorically from a lower to a higher position",
+      "source": "Princeton WordNet 3.0 synset 00096333-adv",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "incorrectly",
+    "field": "synonyms",
+    "original": {
+      "word": "wrong",
+      "meaningZh": "a. 错误的, 不正当的, 失常的\nadv. 错误地",
+      "senseEn": "in an inaccurate manner",
+      "source": "Princeton WordNet 3.0 synset 00204125-adv",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "throttle",
+    "field": "synonyms",
+    "original": {
+      "word": "gas",
+      "meaningZh": "n. 气体, 汽油, 瓦斯",
+      "senseEn": "a pedal that controls the throttle valve",
+      "source": "Princeton WordNet 3.0 synset 02670683-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "taboo",
+    "field": "synonyms",
+    "original": {
+      "word": "out",
+      "meaningZh": "在外；向外；熄灭",
+      "senseEn": "excluded from use or mention",
+      "source": "Princeton WordNet 3.0 synset 01761375-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "wrongly",
+    "field": "synonyms",
+    "original": {
+      "word": "wrong",
+      "meaningZh": "a. 错误的, 不正当的, 失常的\nadv. 错误地",
+      "senseEn": "in an inaccurate manner",
+      "source": "Princeton WordNet 3.0 synset 00204125-adv",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "whack",
+    "field": "synonyms",
+    "original": {
+      "word": "belt",
+      "meaningZh": "n. 带子, 地带",
+      "senseEn": "the act of hitting vigorously",
+      "source": "Princeton WordNet 3.0 synset 00133338-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "accelerator",
+    "field": "synonyms",
+    "original": {
+      "word": "gas",
+      "meaningZh": "n. 气体, 汽油, 瓦斯",
+      "senseEn": "a pedal that controls the throttle valve",
+      "source": "Princeton WordNet 3.0 synset 02670683-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bask",
+    "field": "confusables",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "forbidden",
+    "field": "synonyms",
+    "original": {
+      "word": "out",
+      "meaningZh": "在外；向外；熄灭",
+      "senseEn": "excluded from use or mention",
+      "source": "Princeton WordNet 3.0 synset 01761375-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "munch",
+    "field": "confusables",
+    "original": {
+      "word": "lunch",
+      "meaningZh": "n. 午餐",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "earmark",
+    "field": "synonyms",
+    "original": {
+      "word": "appropriate",
+      "meaningZh": "a. 适当的",
+      "senseEn": "give or assign a resource to a particular person or cause",
+      "source": "Princeton WordNet 3.0 synset 00724150-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bellow",
+    "field": "confusables",
+    "original": {
+      "word": "yellow",
+      "meaningZh": "n. 黄色\na. 黄色的",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "erroneous",
+    "field": "synonyms",
+    "original": {
+      "word": "wrong",
+      "meaningZh": "a. 错误的, 不正当的, 失常的\nadv. 错误地",
+      "senseEn": "公开词典同义关联；具体使用须结合语境"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "vacate",
+    "field": "derivatives",
+    "original": {
+      "word": "vacation",
+      "meaningZh": "n. 假期, 休假",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "roomy",
+    "field": "confusables",
+    "original": {
+      "word": "vroom",
+      "meaningZh": "n. , v.= varoom [拟声]",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "kissing",
+    "field": "confusables",
+    "original": {
+      "word": "issuing",
+      "meaningZh": "v. 出版( issue的现在分词 ); 发表; 宣布; 分配; 发行者( issuer的现在分词 )",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "mellow",
+    "field": "confusables",
+    "original": {
+      "word": "yellow",
+      "meaningZh": "n. 黄色\na. 黄色的",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "appropriateness",
+    "field": "derivatives",
+    "original": {
+      "word": "appropriate",
+      "meaningZh": "a. 适当的",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "felt",
+    "field": "confusables",
+    "original": {
+      "word": "belt",
+      "meaningZh": "n. 带子, 地带",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "awry",
+    "field": "synonyms",
+    "original": {
+      "word": "wrong",
+      "meaningZh": "a. 错误的, 不正当的, 失常的\nadv. 错误地",
+      "senseEn": "not functioning properly",
+      "source": "Princeton WordNet 3.0 synset 01092371-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bleach",
+    "field": "confusables",
+    "original": {
+      "word": "beach",
+      "meaningZh": "n. 海滩",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "pelt",
+    "field": "confusables",
+    "original": {
+      "word": "belt",
+      "meaningZh": "n. 带子, 地带",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "pelt",
+    "field": "synonyms",
+    "original": {
+      "word": "pepper",
+      "meaningZh": "n. 胡椒粉, 胡椒, 辣椒",
+      "senseEn": "attack and bombard with or as if with missiles",
+      "source": "Princeton WordNet 3.0 synset 01121320-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "retriever",
+    "field": "confusables",
+    "original": {
+      "word": "retrieved",
+      "meaningZh": "v. 重新取回；恢复；补偿；挽救（retrieved的过去分词）",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "homey",
+    "field": "derivatives",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "dank",
+    "field": "confusables",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "authorship",
+    "field": "derivatives",
+    "original": {
+      "word": "author",
+      "meaningZh": "n. 作家, 作家的著作, 创始人",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "outstrip",
+    "field": "synonyms",
+    "original": {
+      "word": "distance",
+      "meaningZh": "n. 距离, 远方, 遥远",
+      "senseEn": "go far ahead of",
+      "source": "Princeton WordNet 3.0 synset 02081795-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "barb",
+    "field": "confusables",
+    "original": {
+      "word": "baby",
+      "meaningZh": "n. 婴孩",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "fruition",
+    "field": "derivatives",
+    "original": {
+      "word": "fruit",
+      "meaningZh": "n. 水果, 果类, 结果",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "prohibited",
+    "field": "synonyms",
+    "original": {
+      "word": "out",
+      "meaningZh": "在外；向外；熄灭",
+      "senseEn": "excluded from use or mention",
+      "source": "Princeton WordNet 3.0 synset 01761375-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "beech",
+    "field": "confusables",
+    "original": {
+      "word": "beach",
+      "meaningZh": "n. 海滩",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "fruity",
+    "field": "derivatives",
+    "original": {
+      "word": "fruit",
+      "meaningZh": "n. 水果, 果类, 结果",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "setter",
+    "field": "confusables",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "homely",
+    "field": "derivatives",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "belch",
+    "field": "confusables",
+    "original": {
+      "word": "beach",
+      "meaningZh": "n. 海滩",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "ameliorate",
+    "field": "synonyms",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "senseEn": "get better",
+      "source": "Princeton WordNet 3.0 synset 00205046-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "amiss",
+    "field": "synonyms",
+    "original": {
+      "word": "wrong",
+      "meaningZh": "a. 错误的, 不正当的, 失常的\nadv. 错误地",
+      "senseEn": "not functioning properly",
+      "source": "Princeton WordNet 3.0 synset 01092371-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "lynch",
+    "field": "confusables",
+    "original": {
+      "word": "lunch",
+      "meaningZh": "n. 午餐",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "habitation",
+    "field": "synonyms",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "senseEn": "housing that someone is living in",
+      "source": "Princeton WordNet 3.0 synset 03259505-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "vacationer",
+    "field": "derivatives",
+    "original": {
+      "word": "vacation",
+      "meaningZh": "n. 假期, 休假",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "beater",
+    "field": "confusables",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "untimely",
+    "field": "synonyms",
+    "original": {
+      "word": "wrong",
+      "meaningZh": "a. 错误的, 不正当的, 失常的\nadv. 错误地",
+      "senseEn": "badly timed",
+      "source": "Princeton WordNet 3.0 synset 01662119-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "gaseous",
+    "field": "derivatives",
+    "original": {
+      "word": "gas",
+      "meaningZh": "n. 气体, 汽油, 瓦斯",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "yellowish",
+    "field": "synonyms",
+    "original": {
+      "word": "yellow",
+      "meaningZh": "n. 黄色\na. 黄色的",
+      "senseEn": "of the color intermediate between green and orange in the color spectrum; of something resembling the color of an egg yolk",
+      "source": "Princeton WordNet 3.0 synset 00385756-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "welt",
+    "field": "confusables",
+    "original": {
+      "word": "belt",
+      "meaningZh": "n. 带子, 地带",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "punter",
+    "field": "synonyms",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "senseEn": "someone who bets",
+      "source": "Princeton WordNet 3.0 synset 09851876-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "dais",
+    "field": "confusables",
+    "original": {
+      "word": "dish",
+      "meaningZh": "n. 盘子, 碟, 菜肴",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "prong",
+    "field": "confusables",
+    "original": {
+      "word": "wrong",
+      "meaningZh": "a. 错误的, 不正当的, 失常的\nadv. 错误地",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "abode",
+    "field": "synonyms",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "senseEn": "housing that someone is living in",
+      "source": "Princeton WordNet 3.0 synset 03259505-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "issuance",
+    "field": "synonyms",
+    "original": {
+      "word": "issuing",
+      "meaningZh": "v. 出版( issue的现在分词 ); 发表; 宣布; 分配; 发行者( issuer的现在分词 )",
+      "senseEn": "the act of providing an item for general use or for official purposes (usually in quantity)",
+      "source": "Princeton WordNet 3.0 synset 01060234-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "homer",
+    "field": "confusables",
+    "original": {
+      "word": "home",
+      "meaningZh": "n. 家, 避难所, 故乡\na. 家庭的, 国内的, 打中目标的\nadv. 在家, 在本国, 打中目标地",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "betterment",
+    "field": "derivatives",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bane",
+    "field": "confusables",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bluster",
+    "field": "synonyms",
+    "original": {
+      "word": "gas",
+      "meaningZh": "n. 气体, 汽油, 瓦斯",
+      "senseEn": "show off",
+      "source": "Princeton WordNet 3.0 synset 00883226-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "ably",
+    "field": "confusables",
+    "original": {
+      "word": "baby",
+      "meaningZh": "n. 婴孩",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "upwardly",
+    "field": "synonyms",
+    "original": {
+      "word": "up",
+      "meaningZh": "向上；起来；在……上方",
+      "senseEn": "spatially or metaphorically from a lower to a higher position",
+      "source": "Princeton WordNet 3.0 synset 00096333-adv",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "petrol",
+    "field": "synonyms",
+    "original": {
+      "word": "gas",
+      "meaningZh": "n. 气体, 汽油, 瓦斯",
+      "senseEn": "a volatile flammable mixture of hydrocarbons (hexane and heptane and octane etc.) derived from petroleum; used mainly as a fuel in internal-combustion engines",
+      "source": "Princeton WordNet 3.0 synset 14686913-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "opportune",
+    "field": "synonyms",
+    "original": {
+      "word": "appropriate",
+      "meaningZh": "a. 适当的",
+      "senseEn": "公开词典同义关联；具体使用须结合语境"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "evidentiary",
+    "field": "derivatives",
+    "original": {
+      "word": "evidence",
+      "meaningZh": "n. 根据, 证据, 迹象",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bray",
+    "field": "confusables",
+    "original": {
+      "word": "baby",
+      "meaningZh": "n. 婴孩",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bop",
+    "field": "synonyms",
+    "original": {
+      "word": "bonk",
+      "meaningZh": "n. &v. 发出巨响, （与with连用）性交",
+      "senseEn": "hit hard",
+      "source": "Princeton WordNet 3.0 synset 01397088-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "downy",
+    "field": "derivatives",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "popper",
+    "field": "confusables",
+    "original": {
+      "word": "pepper",
+      "meaningZh": "n. 胡椒粉, 胡椒, 辣椒",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "jaundiced",
+    "field": "synonyms",
+    "original": {
+      "word": "yellow",
+      "meaningZh": "n. 黄色\na. 黄色的",
+      "senseEn": "affected by jaundice which causes yellowing of skin etc",
+      "source": "Princeton WordNet 3.0 synset 01177556-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "downer",
+    "field": "derivatives",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "brawn",
+    "field": "synonyms",
+    "original": {
+      "word": "muscle",
+      "meaningZh": "n. 肌肉, 臂力",
+      "senseEn": "possessing muscular strength",
+      "source": "Princeton WordNet 3.0 synset 05030418-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bilk",
+    "field": "confusables",
+    "original": {
+      "word": "bike",
+      "meaningZh": "n. 自行车, 脚踏车",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "downwards",
+    "field": "synonyms",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "senseEn": "spatially or metaphorically from a higher to a lower level or position",
+      "source": "Princeton WordNet 3.0 synset 00095320-adv",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "muscled",
+    "field": "confusables",
+    "original": {
+      "word": "muscle",
+      "meaningZh": "n. 肌肉, 臂力",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "aloofness",
+    "field": "synonyms",
+    "original": {
+      "word": "distance",
+      "meaningZh": "n. 距离, 远方, 遥远",
+      "senseEn": "indifference by personal withdrawal",
+      "source": "Princeton WordNet 3.0 synset 07505871-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "baba",
+    "field": "confusables",
+    "original": {
+      "word": "baby",
+      "meaningZh": "n. 婴孩",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bettor",
+    "field": "confusables",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bettor",
+    "field": "synonyms",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "senseEn": "someone who bets",
+      "source": "Princeton WordNet 3.0 synset 09851876-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "blab",
+    "field": "confusables",
+    "original": {
+      "word": "baby",
+      "meaningZh": "n. 婴孩",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "cant",
+    "field": "synonyms",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "senseEn": "a slope in the turn of a road or track; the outside is higher than the inside in order to reduce the effects of centrifugal force",
+      "source": "Princeton WordNet 3.0 synset 09213828-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bonk",
+    "field": "confusables",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "craw",
+    "field": "confusables",
+    "original": {
+      "word": "crew",
+      "meaningZh": "n. 全体人员, 一群人, 全体队员\ncrow的过去式",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "getter",
+    "field": "confusables",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "dong",
+    "field": "confusables",
+    "original": {
+      "word": "down",
+      "meaningZh": "a. 向下的\nadv. 下, 下去, 降下\nprep. 往下, 沿着\nn. 丘陵, 软毛, 开阔的高地",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "appropriator",
+    "field": "derivatives",
+    "original": {
+      "word": "appropriate",
+      "meaningZh": "a. 适当的",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "proscribed",
+    "field": "synonyms",
+    "original": {
+      "word": "out",
+      "meaningZh": "在外；向外；熄灭",
+      "senseEn": "excluded from use or mention",
+      "source": "Princeton WordNet 3.0 synset 01761375-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "outdistance",
+    "field": "synonyms",
+    "original": {
+      "word": "distance",
+      "meaningZh": "n. 距离, 远方, 遥远",
+      "senseEn": "go far ahead of",
+      "source": "Princeton WordNet 3.0 synset 02081795-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "vacationing",
+    "field": "derivatives",
+    "original": {
+      "word": "vacation",
+      "meaningZh": "n. 假期, 休假",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "babyhood",
+    "field": "derivatives",
+    "original": {
+      "word": "baby",
+      "meaningZh": "n. 婴孩",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "bankable",
+    "field": "derivatives",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "sensationalistic",
+    "field": "synonyms",
+    "original": {
+      "word": "yellow",
+      "meaningZh": "n. 黄色\na. 黄色的",
+      "senseEn": "typical of tabloids",
+      "source": "Princeton WordNet 3.0 synset 02101942-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "soured",
+    "field": "confusables",
+    "original": {
+      "word": "source",
+      "meaningZh": "n. 来源, 水源, 根源, 原始资料, 源",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "fetter",
+    "field": "confusables",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "camber",
+    "field": "synonyms",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "senseEn": "a slope in the turn of a road or track; the outside is higher than the inside in order to reduce the effects of centrifugal force",
+      "source": "Princeton WordNet 3.0 synset 09213828-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "weekender",
+    "field": "derivatives",
+    "original": {
+      "word": "weekend",
+      "meaningZh": "n. 周末, 周末休假",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "distanced",
+    "field": "confusables",
+    "original": {
+      "word": "distance",
+      "meaningZh": "n. 距离, 远方, 遥远",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "gassing",
+    "field": "derivatives",
+    "original": {
+      "word": "gas",
+      "meaningZh": "n. 气体, 汽油, 瓦斯",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "belter",
+    "field": "confusables",
+    "original": {
+      "word": "better",
+      "meaningZh": "a. 较好的\nadv. 比较好",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "beachy",
+    "field": "confusables",
+    "original": {
+      "word": "beach",
+      "meaningZh": "n. 海滩",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "ankh",
+    "field": "confusables",
+    "original": {
+      "word": "bank",
+      "meaningZh": "n. 银行, 堤, 岸",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步与旧完整词义完全相同的引用"
+  },
+  {
+    "wordId": "appropriate",
+    "field": "pronunciationUs",
+    "original": "/əˈproʊpriˌeɪt/, /əˈproʊpriət/",
+    "reason": "形容词首选音标与首列词义和例句对应"
+  },
+  {
+    "wordId": "suss",
+    "field": "examples",
+    "original": {
+      "en": "The platform sussed the account after several abusive posts.",
+      "zh": "平台在发现多条辱骂性帖子后暂停了这个账号。",
+      "source": "Open Dictionary v2.0 双语语料中的实际用词（机器扩写）",
+      "attribution": "ahpxex/open-dictionary contributors and Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "translationSourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceEntryId": "d58c8bbd-68e2-5cd4-b204-a13987efd0a6",
+      "sourceSenseId": "s1",
+      "sourceHeadword": "Sus",
+      "sourceHeadwordUrl": "https://en.wiktionary.org/wiki/Sus",
+      "sourceSnapshotSHA256": "95026a4b78aa83f1f32481e8ff30ea3f7d942b648b3d6e66ef64ca3a194cb66e",
+      "selectionEvidence": {
+        "literalTarget": "suss",
+        "matchingChinesePhrases": [
+          "发现"
+        ]
+      },
+      "generationDisclosure": "Wiktionary-grounded model-expanded public dataset; incidental target token and translated sense selected by project."
+    },
+    "reason": "原句和中文把 suss 混同为 suspend，替换为准确用例"
+  }
+]

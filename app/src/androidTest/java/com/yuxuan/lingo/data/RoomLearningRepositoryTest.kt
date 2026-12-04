@@ -110,20 +110,40 @@ class RoomLearningRepositoryTest {
         }
     }
 
-    @Test fun recognitionCooldownAndRetirementPersistAndUndoRestoresPriorState() = runBlocking {
+    @Test fun spacedConsolidationPersistsAndUndoRestoresThePreviousInterval() = runBlocking {
+        repeat(20) { repository.answerCalibration(requireNotNull(repository.nextWord()).id, known = true) }
         val first = requireNotNull(repository.nextWord())
-        repository.answer(first.id, true)
-        assertEquals(now + 3_600_000L, repository.snapshot().progress.single().nextReviewAt)
+        val once = repository.answer(first.id, true)
+        assertEquals(now + 3_600_000L, once.progress.nextReviewAt)
         repository.close()
         repository = RoomLearningRepository(context, clock = { now }, databaseName = databaseName)
         assertFalse(repository.snapshot().progress.single().isMastered)
-        now += 3_600_000L
-        val second = repository.answer(first.id,true)
-        assertTrue(repository.snapshot().progress.single().isMastered)
-        assertTrue(repository.nextWord()?.id != first.id)
+        now = once.progress.nextReviewAt
+        val second = repository.answer(first.id, true)
+        assertFalse(second.progress.isMastered)
+        assertEquals(now + 86_400_000L, second.progress.nextReviewAt)
         repository.undoAnswer(second)
-        assertFalse(repository.snapshot().progress.single().isMastered)
-        assertEquals(1,repository.snapshot().progress.single().correctCount)
+        assertEquals(once.progress, repository.snapshot().progress.single())
+        val repeated = repository.answer(first.id, true)
+        assertEquals(second.progress, repeated.progress)
+        now = repeated.progress.nextReviewAt
+        val third = repository.answer(first.id, true)
+        assertTrue(third.progress.isMastered)
+        assertEquals(now + 3 * 86_400_000L, third.progress.nextReviewAt)
+        val dueBefore = com.yuxuan.lingo.domain.LearningScheduler({ now })
+            .dueReviewCount(repository.snapshot())
+        repository.close()
+        now = third.progress.nextReviewAt
+        repository = RoomLearningRepository(context, clock = { now }, databaseName = databaseName)
+        assertTrue(repository.snapshot().progress.single().isMastered)
+        assertEquals(dueBefore + 1, com.yuxuan.lingo.domain.LearningScheduler({ now })
+            .dueReviewCount(repository.snapshot()))
+        // The consolidation marker survives, but the word still returns to review.
+        val forgotten = repository.answer(first.id, false)
+        assertFalse(forgotten.progress.isMastered)
+        assertTrue(forgotten.progress.isMistake)
+        assertEquals(0, forgotten.progress.consecutiveKnown)
+        assertEquals(now + 300_000L, forgotten.progress.nextReviewAt)
     }
 
     @Test fun fiveMinuteReviewAppliesToPersistedLegacySchedulesAfterReopen() = runBlocking {
@@ -137,6 +157,7 @@ class RoomLearningRepositoryTest {
         try {
             database.learningDao().saveProgress(ReviewProgressEntity.fromModel(
                 saved.progress.single().copy(nextReviewAt = start + 86_400_000L, retryAfterSequence = 9999)))
+            database.learningDao().saveMetadata(AppMetadataEntity("learningPolicyVersion", "1"))
         } finally { database.close() }
         repository = RoomLearningRepository(context, clock = { now }, databaseName = databaseName)
         now = start + 299_999L
@@ -147,13 +168,74 @@ class RoomLearningRepositoryTest {
         assertEquals(saved.profile, reopened.profile)
         assertEquals(saved.logs, reopened.logs)
         assertEquals(saved.calibration, reopened.calibration)
-        assertEquals(start + 86_400_000L, reopened.progress.single().nextReviewAt)
+        assertEquals(start + 300_000L, reopened.progress.single().nextReviewAt)
         repository.answer(first.id, known = true)
         assertEquals(now + 3_600_000L, repository.snapshot().progress.single().nextReviewAt)
     }
 
-    @Test fun sameLevelReviewsKeepPositiveWeightAndEarnSmallMasteryRewardAfterReopen() = runBlocking {
-        val first = requireNotNull(repository.nextWord()) // First diagnostic word and profile are both level 3.
+    @Test fun legacyRetiredWordsResumeStaggeredReviewsWithoutReschedulingOnEveryOpen() = runBlocking {
+        val initial = repository.snapshot()
+        val cards = initial.words.take(3)
+        cards.forEach { repository.answer(it.id, known = false) }
+        repository.markLearned(cards[1].id)
+        repository.recordStudyTime(now - 5_000L, 3_000L)
+        val before = repository.snapshot()
+        val legacy = before.progress.associate { progress ->
+            val mature = progress.wordId == cards[2].id
+            progress.wordId to progress.copy(
+                correctCount = if (mature) 3 else 2,
+                consecutiveKnown = if (mature) 3 else 2,
+                lastReviewedAt = now - 2 * 86_400_000L,
+                lastUnknownAt = now - 4 * 86_400_000L,
+                knownStreakStartedAt = now - 4 * 86_400_000L,
+                masteredAt = now - 2 * 86_400_000L,
+                nextReviewAt = now - 2 * 86_400_000L + 3_600_000L,
+            )
+        }
+        repository.close()
+        val database = Room.databaseBuilder(context, LearningDatabase::class.java, databaseName).build()
+        try {
+            legacy.values.forEach { database.learningDao().saveProgress(ReviewProgressEntity.fromModel(it)) }
+            database.learningDao().saveMetadata(AppMetadataEntity("learningPolicyVersion", "1"))
+        } finally { database.close() }
+        val upgradedAt = now
+        repository = RoomLearningRepository(context, clock = { now }, databaseName = databaseName)
+        val migrated = repository.snapshot()
+        assertEquals(before.profile, migrated.profile)
+        assertEquals(before.logs, migrated.logs)
+        assertEquals(before.studyTimes, migrated.studyTimes)
+        assertEquals(before.calibration, migrated.calibration)
+        assertEquals(before.excludedWordIds, migrated.excludedWordIds)
+        migrated.progress.forEach { updated ->
+            val old = legacy.getValue(updated.wordId)
+            val expectedMarker = if (updated.wordId == cards[2].id) old.masteredAt else null
+            assertEquals(old.copy(masteredAt = expectedMarker, nextReviewAt = updated.nextReviewAt), updated)
+            val delayDays = 1 + Math.floorMod(updated.wordId.hashCode(), 7)
+            assertEquals(upgradedAt + delayDays * 86_400_000L, updated.nextReviewAt)
+        }
+        assertFalse(migrated.progress.first { it.wordId == cards[0].id }.isMastered)
+        assertTrue(migrated.progress.first { it.wordId == cards[2].id }.isMastered)
+        assertNull(repository.nextWord(reviewOnly = true))
+        repository.close()
+        now += 43_200_000L
+        repository = RoomLearningRepository(context, clock = { now }, databaseName = databaseName)
+        assertEquals(migrated, repository.snapshot())
+        val resumed = migrated.progress.first { it.wordId == cards[0].id }
+        now = resumed.nextReviewAt - 1
+        assertNull(repository.nextWord(reviewOnly = true))
+        now++
+        assertEquals(cards[0].id, repository.nextWord(reviewOnly = true)?.id)
+        assertTrue(cards[1].id in repository.snapshot().excludedWordIds)
+        repository.close()
+        val saved = Room.databaseBuilder(context, LearningDatabase::class.java, databaseName).build()
+        try { assertEquals("2", saved.learningDao().metadata("learningPolicyVersion")) }
+        finally { saved.close() }
+        repository = RoomLearningRepository(context, clock = { now }, databaseName = databaseName)
+        assertEquals(migrated.progress, repository.snapshot().progress)
+    }
+
+    @Test fun sameLevelReviewsStayEligibleWithoutRepeatedAbilityRewardsAfterReopen() = runBlocking {
+        val first = requireNotNull(repository.nextWord()) // The diagnostic word and profile are level 3.
         repository.answer(first.id, known = false)
         now += 300_000L
         assertEquals(3.0, repository.snapshot().profile.level, 0.0)
@@ -165,13 +247,18 @@ class RoomLearningRepositoryTest {
         assertEquals(first.id, repository.nextWord(reviewOnly = true)?.id)
         val once = repository.answer(first.id, known = true)
         assertEquals(3.0, once.profile.level, 0.0)
-        now += 3_600_000L
-        val learned = repository.answer(first.id, known = true)
-        assertTrue(learned.progress.isMastered)
-        assertEquals(3.002, learned.profile.level, 1e-12)
+        now = once.progress.nextReviewAt
+        val twice = repository.answer(first.id, known = true)
+        assertFalse(twice.progress.isMastered)
+        assertEquals(3.0, twice.profile.level, 0.0)
+        now = twice.progress.nextReviewAt
+        val consolidated = repository.answer(first.id, known = true)
+        assertTrue(consolidated.progress.isMastered)
+        assertEquals(3.0, consolidated.profile.level, 0.0)
         repository.close()
         repository = RoomLearningRepository(context, clock = { now }, databaseName = databaseName)
-        assertEquals(learned.profile, repository.snapshot().profile)
+        assertEquals(consolidated.profile, repository.snapshot().profile)
+        assertEquals(consolidated.progress, repository.snapshot().progress.single())
     }
 
     @Test fun preparedVocabularyContainsEveryCompleteSourceRecord() = runBlocking {
@@ -180,6 +267,7 @@ class RoomLearningRepositoryTest {
         Log.i("LingoStartup", "Fresh prepared repository: ${SystemClock.elapsedRealtime() - started} ms; ${snapshot.words.size} words")
         val source = context.assets.open("dictionary_sources.json").bufferedReader().use { JSONObject(it.readText()) }
         assertEquals(source.getInt("wordCount"), snapshot.words.size)
+        val inflections = context.assets.open("inflection_headwords.json").bufferedReader().use { JSONObject(it.readText()) }
         val database = Room.databaseBuilder(context, LearningDatabase::class.java, databaseName).build()
         try {
             database.openHelper.readableDatabase.query("SELECT payload FROM words ORDER BY difficulty, frequencyRank, id").use { cursor ->
@@ -187,7 +275,9 @@ class RoomLearningRepositoryTest {
                 while (cursor.moveToNext()) {
                     // Every field, including Chinese, sentences and attribution, survives
                     // precompilation. Compare one decoded payload at a time to bound RAM.
-                    assertEquals(WordJsonCodec.decode(cursor.getString(0)), snapshot.words[index++])
+                    val stored = WordJsonCodec.decode(cursor.getString(0))
+                    val expected = if (inflections.has(stored.id)) stored.copy(studyHeadword = false) else stored
+                    assertEquals(expected, snapshot.words[index++])
                 }
                 assertEquals(snapshot.words.size, index)
             }
@@ -345,7 +435,7 @@ class RoomLearningRepositoryTest {
         val masteredDatabase = Room.databaseBuilder(context, LearningDatabase::class.java, databaseName).build()
         try {
             masteredDatabase.learningDao().saveProgress(ReviewProgressEntity.fromModel(
-                com.yuxuan.lingo.domain.ReviewProgress(queued.id, correctCount = 2),
+                com.yuxuan.lingo.domain.ReviewProgress(queued.id, correctCount = 3, masteredAt = now),
             ))
         } finally { masteredDatabase.close() }
         repository = RoomLearningRepository(context, clock = { now }, databaseName = databaseName)
@@ -367,7 +457,7 @@ class RoomLearningRepositoryTest {
                 initial.words.drop(3).map { it.id },
             ).toString()))
             dao.saveProgress(ReviewProgressEntity.fromModel(
-                com.yuxuan.lingo.domain.ReviewProgress(available.last().id, correctCount = 2),
+                com.yuxuan.lingo.domain.ReviewProgress(available.last().id, correctCount = 3, masteredAt = now),
             ))
         } finally { database.close() }
         repository = RoomLearningRepository(context, clock = { now }, databaseName = databaseName)
@@ -464,46 +554,53 @@ class RoomLearningRepositoryTest {
         assertEquals(before, repository.snapshot())
     }
 
-    @Test fun newKnownAndFirstReviewMasteryPersistDistanceRewardsAcrossReopenAndUndo() = runBlocking {
+    @Test fun firstEncounterModelAndReviewNeutralityPersistAcrossReopenAndUndo() = runBlocking {
         repeat(20) { repository.answerCalibration(requireNotNull(repository.nextWord()).id, known = true) }
         val before = repository.snapshot()
         val card = requireNotNull(repository.nextWord())
-        fun rewarded(level: Double) = (level + maxOf(.002, .02 * kotlin.math.abs(card.difficulty - level))).coerceAtMost(10.0)
+        val pKnown = 1.0 / (1.0 + kotlin.math.exp(-1.25 * (before.profile.level - card.difficulty) - .8472978603872037))
+        val expectedLevel = (before.profile.level + .12 * (1.0 - pKnown)).coerceIn(1.0, 10.0)
         val first = repository.answer(card.id, true)
-        assertEquals(rewarded(before.profile.level), first.profile.level, 1e-12)
+        assertEquals(expectedLevel, first.profile.level, 1e-12)
+        assertTrue(kotlin.math.abs(first.profile.level - before.profile.level) <= .12 + 1e-12)
         assertFalse(first.progress.isMastered)
-        now += 3_600_000L
+        now = first.progress.nextReviewAt
         val second = repository.answer(card.id, true)
-        assertEquals(rewarded(first.profile.level), second.profile.level, 1e-12)
-        assertTrue(second.progress.isMastered)
-        val mastered = repository.snapshot()
+        assertEquals(first.profile.level, second.profile.level, 0.0)
+        assertFalse(second.progress.isMastered)
+        val saved = repository.snapshot()
         repository.close()
         repository = RoomLearningRepository(context, clock = { now }, databaseName = databaseName)
-        assertEquals(mastered, repository.snapshot())
+        assertEquals(saved, repository.snapshot())
         repository.undoAnswer(second)
-        val undone = repository.snapshot()
-        assertEquals(first.profile, undone.profile)
-        assertFalse(undone.progress.single { it.wordId == card.id }.isMastered)
+        assertEquals(first.profile, repository.snapshot().profile)
+        assertEquals(first.progress, repository.snapshot().progress.single { it.wordId == card.id })
         val corrected = repository.answer(card.id, true)
         assertEquals(second.profile, corrected.profile)
         assertEquals(second.progress, corrected.progress)
-        val repeated = repository.answer(card.id, true)
+        val repeated = repository.answer(card.id, true) // Premature recognition is not new spacing evidence.
         assertEquals(corrected.profile.level, repeated.profile.level, 0.0)
+        assertEquals(corrected.progress.consecutiveKnown, repeated.progress.consecutiveKnown)
+        assertEquals(corrected.progress.nextReviewAt, repeated.progress.nextReviewAt)
+        assertFalse(repeated.progress.isMastered)
     }
 
-    @Test fun anUnknownReviewOnlyRewardsItsSecondRecognition() = runBlocking {
+    @Test fun unknownThenSpacedRecognitionNeverRewardsTheSameWordAsNewEvidenceAgain() = runBlocking {
         repeat(20) { repository.answerCalibration(requireNotNull(repository.nextWord()).id, known = true) }
         val card = requireNotNull(repository.nextWord())
         val unknown = repository.answer(card.id, false)
-        now += 300_000L
+        now = unknown.progress.nextReviewAt
         val firstKnown = repository.answer(card.id, true)
         assertEquals(unknown.profile.level, firstKnown.profile.level, 0.0)
         assertFalse(firstKnown.progress.isMastered)
-        now += 3_600_000L
+        now = firstKnown.progress.nextReviewAt
         val secondKnown = repository.answer(card.id, true)
-        val weight = maxOf(.002, .02 * kotlin.math.abs(card.difficulty - firstKnown.profile.level))
-        assertEquals((firstKnown.profile.level + weight).coerceAtMost(10.0), secondKnown.profile.level, 1e-12)
-        assertTrue(secondKnown.progress.isMastered)
+        assertEquals(unknown.profile.level, secondKnown.profile.level, 0.0)
+        assertFalse(secondKnown.progress.isMastered)
+        now = secondKnown.progress.nextReviewAt
+        val thirdKnown = repository.answer(card.id, true)
+        assertEquals(unknown.profile.level, thirdKnown.profile.level, 0.0)
+        assertTrue(thirdKnown.progress.isMastered)
     }
 
     @Test fun reopeningRestoresMissingProgressFromLogsWithoutRepeatingNewWordsOrLosingCooldown() = runBlocking {
@@ -513,11 +610,11 @@ class RoomLearningRepositoryTest {
         val cards = source.words.filterNot { it.id in diagnosticIds }.take(3)
         val unknown = cards[0]
         val knownOnce = cards[1]
-        val mastered = cards[2]
+        val repeated = cards[2]
         repository.answer(unknown.id, known = false)
         repository.answer(knownOnce.id, known = true)
-        repository.answer(mastered.id, known = true)
-        repository.answer(mastered.id, known = true)
+        repository.answer(repeated.id, known = true)
+        repository.answer(repeated.id, known = true)
         repository.updateProfile("恢复记录", 36)
         repository.recordStudyTime(now, 7_000L)
         val before = repository.snapshot()
@@ -526,7 +623,7 @@ class RoomLearningRepositoryTest {
         try {
             val dao = database.learningDao()
             dao.deleteProgress(unknown.id)
-            dao.deleteProgress(mastered.id)
+            dao.deleteProgress(repeated.id)
             // Restrict the learning pool to demonstrate that a lost progress row would
             // otherwise reappear immediately as a new card, before its cooldown.
             dao.saveMetadata(AppMetadataEntity("excludedWordIds", JSONArray(
@@ -650,5 +747,40 @@ class RoomLearningRepositoryTest {
         assertEquals(afterReplacement, repository.snapshot())
         repository.undoAnswer(replacement)
         assertEquals(afterFirst, repository.snapshot())
+    }
+
+    @Test fun backupExportAndImportRestoreAllLearnerStateAndSkipUnknownWords() = runBlocking {
+        repeat(20) { repository.answerCalibration(requireNotNull(repository.nextWord()).id, known = it % 2 == 0) }
+        val first = requireNotNull(repository.nextWord())
+        repository.answer(first.id, known = false)
+        repository.markLearned(first.id)
+        val second = requireNotNull(repository.nextWord())
+        repository.answer(second.id, known = true)
+        repository.updateProfile("备份测试者", 30)
+        repository.recordStudyTime(now - 10_000L, 6_000L)
+        val before = repository.snapshot()
+
+        val exported = repository.exportBackup()
+        val withUnknownWord = exported.replace(
+            "\"excludedWordIds\":[",
+            "\"excludedWordIds\":[\"nonexistent-retired-word\",",
+        )
+
+        val restoredDb = "lingo-backup-restore-${UUID.randomUUID()}.db"
+        try {
+            RoomLearningRepository(context, clock = { now }, databaseName = restoredDb).use { target ->
+                val summary = target.importBackup(withUnknownWord)
+                assertEquals(2, summary.restoredProgressCount)
+                assertEquals(2, summary.restoredLogCount)
+                assertEquals(1, summary.restoredStudyDays)
+                assertEquals(1, summary.skippedUnknownWords)
+                assertEquals(before, target.snapshot())
+            }
+            RoomLearningRepository(context, clock = { now }, databaseName = restoredDb).use { reopened ->
+                assertEquals(before, reopened.snapshot())
+            }
+        } finally {
+            context.deleteDatabase(restoredDb)
+        }
     }
 }

@@ -2,10 +2,12 @@
 """Audit complete source records and report real coverage gaps, without guessing data."""
 import argparse
 import hashlib
+import gzip
 import json
 from pathlib import Path
 from build_vocabulary import validate, SOURCES
-from british_pronunciations import load_source, supplement, completed_british
+from convert_american_learner_ipa import load_cmu, variants
+from convert_british_learner_ipa import load_source, transform
 
 
 def main():
@@ -17,11 +19,12 @@ def main():
     assets = root / 'app/src/main/assets'
     raw = args.ipa.read_bytes()
     assert hashlib.sha256(raw).hexdigest() == SOURCES['ipa']['sha256']
-    us_review = json.loads((root / 'tools/american_ipa_corrections.json').read_text())
-    from apply_complete_review import authored_pronunciations
-    authored_american = authored_pronunciations('pronunciationUs')
-    american = dict(line.split('\t', 1) for line in raw.decode().splitlines() if '\t' in line)
-    british = {**completed_british(), **supplement(), **load_source()}
+    us_review = json.loads((root / 'tools/american_ipa_learner_overrides.json').read_text())
+    uk_review = json.loads((root / 'tools/british_ipa_learner_overrides.json').read_text())
+    original_us = json.loads(gzip.decompress((root / 'tools/data/original-us-pronunciation-v24.json.gz').read_bytes()))['vocabulary']
+    original_uk = json.loads(gzip.decompress((root / 'tools/data/original-uk-pronunciation-v25.json.gz').read_bytes()))['vocabulary']
+    cmu = load_cmu()
+    british = load_source()
     payload = (assets / 'vocabulary.json').read_bytes()
     words = json.loads(payload)
     metadata = json.loads((assets / 'dictionary_sources.json').read_text())
@@ -29,15 +32,17 @@ def main():
     assert len(words) == metadata['wordCount']
     assert hashlib.sha256(payload).hexdigest() == metadata['vocabularySha256']
     for word in words:
-        expected_us = (us_review.get(word['word'], {}).get('ipa') or
-                       authored_american.get(word['word']) or american.get(word['word'].lower()))
-        assert expected_us and word['pronunciationUs'] == expected_us, word['word']
-        assert word['pronunciationUk'] == british.get(word['word'], british.get(word['word'].lower(), '')), word['word']
+        spelling = word['word']
+        expected_us = us_review.get(spelling)
+        if not expected_us and spelling.lower() in cmu:
+            expected_us = variants(cmu[spelling.lower()], original_us.get(spelling, ''))
+        assert expected_us and word['pronunciationUs'] == expected_us, spelling
+        assert word['pronunciationUk'] == transform(spelling, original_uk[word['id']], british, uk_review)[1], spelling
     fields = ['examples', 'collocations', 'derivatives', 'confusables', 'wordForms', 'pronunciationUk']
     report = {'wordCount': len(words), 'sourceHash': metadata['vocabularySha256'],
               'allAmericanReadingsMatchPinnedSourceOrExplicitReview': True,
               'reviewedAmericanCorrections': sorted(us_review),
-              'projectReviewedNewHeadwords': sorted(authored_american),
+              'americanOriginalSourceArchive': 'tools/data/original-us-pronunciation-v24.json.gz',
               'allBritishReadingsMatchSourceOrReviewedSupplement': True,
               'covered': {field: sum(bool(w[field]) for w in words) for field in fields},
               'missing': {field: [w['word'] for w in words if not w[field]] for field in fields}}

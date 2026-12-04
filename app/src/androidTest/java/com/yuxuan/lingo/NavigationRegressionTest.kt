@@ -18,6 +18,7 @@ import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.swipeLeft
 import androidx.compose.ui.test.swipeRight
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.espresso.Espresso.pressBack
 import com.yuxuan.lingo.ui.AppAction
 import com.yuxuan.lingo.ui.AppTab
 import com.yuxuan.lingo.ui.AppUiState
@@ -84,6 +85,29 @@ class NavigationRegressionTest {
         return fixture
     }
 
+    @Test fun systemBackReturnsFromMistakesToTheCurrentLearningCard() {
+        val fixture = show(AppUiState(isLoading = false, selectedTab = AppTab.MISTAKES,
+            currentWord = learnWord, mistakes = listOf(WordProgressUi(mistakeWord, 0, 1, 0))))
+        compose.onNodeWithText("pear").assertIsDisplayed()
+        pressBack()
+        compose.onNodeWithText("linden").assertIsDisplayed()
+        compose.runOnIdle {
+            assertEquals(AppTab.LEARN, fixture.state.value.selectedTab)
+            assertEquals(learnWord, fixture.state.value.currentWord)
+        }
+    }
+
+    @Test fun systemBackClosesWordDetailsBeforeLeavingMistakes() {
+        val fixture = show(AppUiState(isLoading = false, selectedTab = AppTab.MISTAKES,
+            currentWord = learnWord, mistakes = listOf(WordProgressUi(mistakeWord, 0, 1, 0))))
+        compose.onNodeWithText("pear").performClick()
+        pressBack()
+        compose.runOnIdle {
+            assertNull(fixture.state.value.selectedWord)
+            assertEquals(AppTab.MISTAKES, fixture.state.value.selectedTab)
+        }
+    }
+
     @Test fun learnedButtonInDetailsCanBeUndone() {
         val fixture = show(AppUiState(isLoading = false, selectedTab = AppTab.MISTAKES,
             mistakes = listOf(WordProgressUi(mistakeWord, 0, 1, 0))))
@@ -95,7 +119,7 @@ class NavigationRegressionTest {
             assertEquals(0, fixture.state.value.mistakes.size)
             assertEquals("pear", fixture.state.value.selectedWord?.wordId)
         }
-        compose.onNodeWithText("按错了").performClick()
+        compose.onNodeWithText("撤销已学会").performClick()
         compose.runOnIdle { assertEquals(1, fixture.state.value.mistakes.size) }
         compose.onNodeWithText("已学会").assertExists()
     }
@@ -194,5 +218,27 @@ class NavigationRegressionTest {
         compose.onNodeWithContentDescription("关闭单词详情").performClick()
         compose.onNodeWithText("单词详情").assertDoesNotExist()
         compose.runOnIdle { assertNull(fixture.state.value.selectedWord) }
+    }
+
+    @Test fun errorStateHidesOpenWordDialogAndMistakeReviewButtonRequiresDueWords() {
+        val fixture = show(AppUiState(
+            isLoading = false, selectedTab = AppTab.MISTAKES,
+            mistakes = listOf(WordProgressUi(mistakeWord, 0, 1, 0, "待巩固 · 间隔未到")),
+            selectedWord = mistakeWord,
+        ))
+        compose.onNodeWithText("单词详情").assertIsDisplayed()
+        compose.runOnIdle { fixture.state.value = fixture.state.value.copy(errorMessage = "暂时无法完成操作，请重试。") }
+        compose.onNodeWithText("单词详情").assertDoesNotExist()
+        compose.onNodeWithText("重新加载").assertIsDisplayed()
+
+        compose.runOnIdle { fixture.state.value = fixture.state.value.copy(errorMessage = null, selectedWord = null) }
+        compose.onNodeWithText("复习到期").assertDoesNotExist()
+        compose.runOnIdle {
+            fixture.state.value = fixture.state.value.copy(
+                mistakes = listOf(WordProgressUi(mistakeWord, 0, 1, 0, "待巩固 · 优先复习")),
+            )
+        }
+        compose.onNodeWithText("复习到期").assertIsDisplayed().performClick()
+        compose.runOnIdle { assertEquals(1, fixture.modeChanges) }
     }
 }

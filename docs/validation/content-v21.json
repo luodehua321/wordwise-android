@@ -1,0 +1,241 @@
+{
+  "before": {
+    "words": 28167,
+    "twoBilingual": 9187,
+    "noExamples": 4698,
+    "untranslated": 3029
+  },
+  "after": {
+    "words": 28167,
+    "twoBilingual": 17402,
+    "noExamples": 4698,
+    "untranslated": 2982
+  },
+  "changes": {
+    "cleanedSpellingNotes": 24039,
+    "addedExamples": 8207,
+    "replacedUntranslated": 47
+  },
+  "levelChanges": [
+    {
+      "word": "encouragement",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "disappearance",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "unpredictable",
+      "before": 7,
+      "after": 6
+    },
+    {
+      "word": "understandable",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "descriptive",
+      "before": 7,
+      "after": 6
+    },
+    {
+      "word": "forgiveness",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "autobiography",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "periodically",
+      "before": 7,
+      "after": 6
+    },
+    {
+      "word": "accidentally",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "knowledgeable",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "respectable",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "readiness",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "resemblance",
+      "before": 7,
+      "after": 6
+    },
+    {
+      "word": "compliment",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "animation",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "enjoyment",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "fashionable",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "allowance",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "endurance",
+      "before": 7,
+      "after": 6
+    },
+    {
+      "word": "intentionally",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "nationality",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "incapable",
+      "before": 7,
+      "after": 6
+    },
+    {
+      "word": "adulthood",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "comprehension",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "recollection",
+      "before": 7,
+      "after": 6
+    },
+    {
+      "word": "imaginative",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "generosity",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "brightness",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "irresponsible",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "categorize",
+      "before": 7,
+      "after": 6
+    },
+    {
+      "word": "expressive",
+      "before": 7,
+      "after": 6
+    },
+    {
+      "word": "familiarity",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "relaxation",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "hesitation",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "exhaustion",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "scenic",
+      "before": 7,
+      "after": 6
+    },
+    {
+      "word": "courageous",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "navigation",
+      "before": 7,
+      "after": 6
+    },
+    {
+      "word": "pianist",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "recognizable",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "memorize",
+      "before": 7,
+      "after": 4
+    },
+    {
+      "word": "satisfactory",
+      "before": 7,
+      "after": 5
+    },
+    {
+      "word": "subscription",
+      "before": 7,
+      "after": 5
+    }
+  ],
+  "inputs": {
+    "public_bilingual_corpus_v21.json": "16dcd522756629f551e1777287f700077d611615341b564cf4f877881cd04947",
+    "level_review_v21.json": "c381080a8f53d6e37404f87b1f961127c776fe9c5598267848abeeadf0279c93"
+  },
+  "note": "自动筛选双语语料，保留机器扩写来源标识；缺项未用模板填充。"
+}

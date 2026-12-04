@@ -1,0 +1,782 @@
+[
+  {
+    "wordId": "immerse",
+    "field": "examples",
+    "original": {
+      "en": "He immersed himself into his studies",
+      "zh": "他全身心地投入学习。",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-00602438-v · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-00602438-v",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "固定搭配为 immerse oneself in；补全句末标点。"
+  },
+  {
+    "wordId": "scurry",
+    "field": "examples",
+    "original": {
+      "en": "so terrified by the extraordinary ebbing of the sea that they scurried to higher ground",
+      "zh": "因海水异常退去而惊恐万分，匆忙跑向高处。",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-01906398-v · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-01906398-v",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "原句缺少主句谓语，改为完整句子。"
+  },
+  {
+    "wordId": "recruitment",
+    "fields": {
+      "meaningZh": "n. 新兵征召",
+      "partOfSpeech": "n."
+    },
+    "reason": "补充例句所使用的词义或纠正词性"
+  },
+  {
+    "wordId": "rapper",
+    "fields": {
+      "meaningZh": "n. 敲门人, (美)(非正式)控告人, 证人, 检举人",
+      "partOfSpeech": "n."
+    },
+    "reason": "补充例句所使用的词义或纠正词性"
+  },
+  {
+    "wordId": "uniformed",
+    "fields": {
+      "meaningZh": "a. 使成一样, 使一律化, 使一致",
+      "partOfSpeech": "adj."
+    },
+    "reason": "补充例句所使用的词义或纠正词性"
+  },
+  {
+    "wordId": "residency",
+    "fields": {
+      "meaningZh": "n. 住处",
+      "partOfSpeech": "n."
+    },
+    "reason": "补充例句所使用的词义或纠正词性"
+  },
+  {
+    "wordId": "soundtrack",
+    "fields": {
+      "meaningZh": "n. 声迹, 声槽, 声带",
+      "partOfSpeech": "n."
+    },
+    "reason": "补充例句所使用的词义或纠正词性"
+  },
+  {
+    "wordId": "sighting",
+    "fields": {
+      "meaningZh": "n. 照准；瞄准；视线",
+      "partOfSpeech": "n."
+    },
+    "reason": "补充例句所使用的词义或纠正词性"
+  },
+  {
+    "wordId": "fairway",
+    "fields": {
+      "meaningZh": "n. 航路",
+      "partOfSpeech": "n."
+    },
+    "reason": "补充例句所使用的词义或纠正词性"
+  },
+  {
+    "wordId": "flier",
+    "fields": {
+      "meaningZh": "n. 飞行者, 快船, 快车",
+      "partOfSpeech": "n."
+    },
+    "reason": "补充例句所使用的词义或纠正词性"
+  },
+  {
+    "wordId": "coping",
+    "fields": {
+      "meaningZh": "n. 墙压顶, 顶部, 顶盖, 墙的顶部",
+      "partOfSpeech": "n."
+    },
+    "reason": "补充例句所使用的词义或纠正词性"
+  },
+  {
+    "wordId": "favored",
+    "fields": {
+      "meaningZh": "a. 有利的, 受惠的, 幸运的",
+      "partOfSpeech": "adj."
+    },
+    "reason": "补充例句所使用的词义或纠正词性"
+  },
+  {
+    "wordId": "ceramics",
+    "fields": {
+      "meaningZh": "n. 制陶术",
+      "partOfSpeech": "n."
+    },
+    "reason": "补充例句所使用的词义或纠正词性"
+  },
+  {
+    "wordId": "arousal",
+    "fields": {
+      "meaningZh": "n. 奋发, 激励",
+      "partOfSpeech": "n."
+    },
+    "reason": "补充例句所使用的词义或纠正词性"
+  },
+  {
+    "wordId": "fume",
+    "fields": {
+      "meaningZh": "n. 臭气, 烟, 激怒\nvt. 熏\nvi. 冒烟",
+      "partOfSpeech": "n. / vt. / vi."
+    },
+    "reason": "补充例句所使用的词义或纠正词性"
+  },
+  {
+    "wordId": "reminiscent",
+    "fields": {
+      "meaningZh": "a. 回忆的, 怀旧的\nn. 往事叙述者, 回忆录作者",
+      "partOfSpeech": "adj. / n."
+    },
+    "reason": "补充例句所使用的词义或纠正词性"
+  },
+  {
+    "wordId": "appear",
+    "field": "confusables",
+    "original": {
+      "word": "rapper",
+      "meaningZh": "n. 敲门人, (美)(非正式)控告人, 证人, 检举人",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "fly",
+    "field": "derivatives",
+    "original": {
+      "word": "flier",
+      "meaningZh": "n. 飞行者, 快船, 快车",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "resident",
+    "field": "derivatives",
+    "original": {
+      "word": "residency",
+      "meaningZh": "n. 住处",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "favorite",
+    "field": "synonyms",
+    "original": {
+      "word": "favored",
+      "meaningZh": "a. 有利的, 受惠的, 幸运的",
+      "senseEn": "preferred above all others and treated with partiality",
+      "source": "Princeton WordNet 3.0 synset 01462882-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "sight",
+    "field": "derivatives",
+    "original": {
+      "word": "sighting",
+      "meaningZh": "n. 照准；瞄准；视线",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "fiber",
+    "field": "confusables",
+    "original": {
+      "word": "flier",
+      "meaningZh": "n. 飞行者, 快船, 快车",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "cope",
+    "field": "synonyms",
+    "original": {
+      "word": "coping",
+      "meaningZh": "n. 墙压顶, 顶部, 顶盖, 墙的顶部",
+      "senseEn": "brick that is laid sideways at the top of a wall",
+      "source": "Princeton WordNet 3.0 synset 03503097-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "fighting",
+    "field": "confusables",
+    "original": {
+      "word": "sighting",
+      "meaningZh": "n. 照准；瞄准；视线",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "pet",
+    "field": "synonyms",
+    "original": {
+      "word": "favored",
+      "meaningZh": "a. 有利的, 受惠的, 幸运的",
+      "senseEn": "preferred above all others and treated with partiality",
+      "source": "Princeton WordNet 3.0 synset 01462882-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "recruit",
+    "field": "derivatives",
+    "original": {
+      "word": "recruitment",
+      "meaningZh": "n. 新兵征召",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "presidency",
+    "field": "confusables",
+    "original": {
+      "word": "residency",
+      "meaningZh": "n. 住处",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "residence",
+    "field": "confusables",
+    "original": {
+      "word": "residency",
+      "meaningZh": "n. 住处",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "residence",
+    "field": "synonyms",
+    "original": {
+      "word": "residency",
+      "meaningZh": "n. 住处",
+      "senseEn": "the act of dwelling in a place",
+      "source": "Princeton WordNet 3.0 synset 01053920-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "coming",
+    "field": "confusables",
+    "original": {
+      "word": "coping",
+      "meaningZh": "n. 墙压顶, 顶部, 顶盖, 墙的顶部",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "lighting",
+    "field": "confusables",
+    "original": {
+      "word": "sighting",
+      "meaningZh": "n. 照准；瞄准；视线",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "reside",
+    "field": "derivatives",
+    "original": {
+      "word": "residency",
+      "meaningZh": "n. 住处",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "preferred",
+    "field": "synonyms",
+    "original": {
+      "word": "favored",
+      "meaningZh": "a. 有利的, 受惠的, 幸运的",
+      "senseEn": "preferred above all others and treated with partiality",
+      "source": "Princeton WordNet 3.0 synset 01462882-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "circular",
+    "field": "synonyms",
+    "original": {
+      "word": "flier",
+      "meaningZh": "n. 飞行者, 快船, 快车",
+      "senseEn": "an advertisement (usually printed on a page or in a leaflet) intended for wide distribution",
+      "source": "Princeton WordNet 3.0 synset 07250339-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "arouse",
+    "field": "derivatives",
+    "original": {
+      "word": "arousal",
+      "meaningZh": "n. 奋发, 激励",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "ceramic",
+    "field": "derivatives",
+    "original": {
+      "word": "ceramics",
+      "meaningZh": "n. 制陶术",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "stimulation",
+    "field": "synonyms",
+    "original": {
+      "word": "arousal",
+      "meaningZh": "n. 奋发, 激励",
+      "senseEn": "mutual sexual fondling prior to sexual intercourse",
+      "source": "Princeton WordNet 3.0 synset 00853835-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "flirt",
+    "field": "confusables",
+    "original": {
+      "word": "flier",
+      "meaningZh": "n. 飞行者, 快船, 快车",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "wrapper",
+    "field": "confusables",
+    "original": {
+      "word": "rapper",
+      "meaningZh": "n. 敲门人, (美)(非正式)控告人, 证人, 检举人",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "flyer",
+    "field": "confusables",
+    "original": {
+      "word": "flier",
+      "meaningZh": "n. 飞行者, 快船, 快车",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "flyer",
+    "field": "synonyms",
+    "original": {
+      "word": "flier",
+      "meaningZh": "n. 飞行者, 快船, 快车",
+      "senseEn": "an advertisement (usually printed on a page or in a leaflet) intended for wide distribution",
+      "source": "Princeton WordNet 3.0 synset 07250339-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "airway",
+    "field": "confusables",
+    "original": {
+      "word": "fairway",
+      "meaningZh": "n. 航路",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "coding",
+    "field": "confusables",
+    "original": {
+      "word": "coping",
+      "meaningZh": "n. 墙压顶, 顶部, 顶盖, 墙的顶部",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "faraway",
+    "field": "confusables",
+    "original": {
+      "word": "fairway",
+      "meaningZh": "n. 航路",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "evocative",
+    "field": "synonyms",
+    "original": {
+      "word": "reminiscent",
+      "meaningZh": "a. 回忆的, 怀旧的\nn. 往事叙述者, 回忆录作者",
+      "senseEn": "serving to bring to mind",
+      "source": "Princeton WordNet 3.0 synset 01977669-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "reminisce",
+    "field": "derivatives",
+    "original": {
+      "word": "reminiscent",
+      "meaningZh": "a. 回忆的, 怀旧的\nn. 往事叙述者, 回忆录作者",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "resonant",
+    "field": "synonyms",
+    "original": {
+      "word": "reminiscent",
+      "meaningZh": "a. 回忆的, 怀旧的\nn. 往事叙述者, 回忆录作者",
+      "senseEn": "serving to bring to mind",
+      "source": "Princeton WordNet 3.0 synset 01977669-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "reek",
+    "field": "synonyms",
+    "original": {
+      "word": "fume",
+      "meaningZh": "n. 臭气, 烟, 激怒\nvt. 熏\nvi. 冒烟",
+      "senseEn": "be wet with sweat or blood, as of one's face",
+      "source": "Princeton WordNet 3.0 synset 00068627-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "airman",
+    "field": "synonyms",
+    "original": {
+      "word": "flier",
+      "meaningZh": "n. 飞行者, 快船, 快车",
+      "senseEn": "someone who operates an aircraft",
+      "source": "Princeton WordNet 3.0 synset 09826204-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "aviator",
+    "field": "synonyms",
+    "original": {
+      "word": "flier",
+      "meaningZh": "n. 飞行者, 快船, 快车",
+      "senseEn": "someone who operates an aircraft",
+      "source": "Princeton WordNet 3.0 synset 09826204-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "trapper",
+    "field": "confusables",
+    "original": {
+      "word": "rapper",
+      "meaningZh": "n. 敲门人, (美)(非正式)控告人, 证人, 检举人",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "rousing",
+    "field": "synonyms",
+    "original": {
+      "word": "arousal",
+      "meaningZh": "n. 奋发, 激励",
+      "senseEn": "the act of arousing",
+      "source": "Princeton WordNet 3.0 synset 00242808-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "reminiscence",
+    "field": "derivatives",
+    "original": {
+      "word": "reminiscent",
+      "meaningZh": "a. 回忆的, 怀旧的\nn. 往事叙述者, 回忆录作者",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "header",
+    "field": "synonyms",
+    "original": {
+      "word": "coping",
+      "meaningZh": "n. 墙压顶, 顶部, 顶盖, 墙的顶部",
+      "senseEn": "brick that is laid sideways at the top of a wall",
+      "source": "Princeton WordNet 3.0 synset 03503097-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "broadside",
+    "field": "synonyms",
+    "original": {
+      "word": "flier",
+      "meaningZh": "n. 飞行者, 快船, 快车",
+      "senseEn": "an advertisement (usually printed on a page or in a leaflet) intended for wide distribution",
+      "source": "Princeton WordNet 3.0 synset 07250339-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "uninformed",
+    "field": "confusables",
+    "original": {
+      "word": "uniformed",
+      "meaningZh": "a. 使成一样, 使一律化, 使一致",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "dapper",
+    "field": "confusables",
+    "original": {
+      "word": "rapper",
+      "meaningZh": "n. 敲门人, (美)(非正式)控告人, 证人, 检举人",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "flavored",
+    "field": "confusables",
+    "original": {
+      "word": "favored",
+      "meaningZh": "a. 有利的, 受惠的, 幸运的",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "throwaway",
+    "field": "synonyms",
+    "original": {
+      "word": "flier",
+      "meaningZh": "n. 飞行者, 快船, 快车",
+      "senseEn": "an advertisement (usually printed on a page or in a leaflet) intended for wide distribution",
+      "source": "Princeton WordNet 3.0 synset 07250339-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "foreplay",
+    "field": "synonyms",
+    "original": {
+      "word": "arousal",
+      "meaningZh": "n. 奋发, 激励",
+      "senseEn": "mutual sexual fondling prior to sexual intercourse",
+      "source": "Princeton WordNet 3.0 synset 00853835-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "redolent",
+    "field": "synonyms",
+    "original": {
+      "word": "reminiscent",
+      "meaningZh": "a. 回忆的, 怀旧的\nn. 往事叙述者, 回忆录作者",
+      "senseEn": "serving to bring to mind",
+      "source": "Princeton WordNet 3.0 synset 01977669-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "favourite",
+    "field": "synonyms",
+    "original": {
+      "word": "favored",
+      "meaningZh": "a. 有利的, 受惠的, 幸运的",
+      "senseEn": "preferred above all others and treated with partiality",
+      "source": "Princeton WordNet 3.0 synset 01462882-adj",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "copying",
+    "field": "confusables",
+    "original": {
+      "word": "coping",
+      "meaningZh": "n. 墙压顶, 顶部, 顶盖, 墙的顶部",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "siting",
+    "field": "confusables",
+    "original": {
+      "word": "sighting",
+      "meaningZh": "n. 照准；瞄准；视线",
+      "note": "同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "reaper",
+    "field": "confusables",
+    "original": {
+      "word": "rapper",
+      "meaningZh": "n. 敲门人, (美)(非正式)控告人, 证人, 检举人",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "unformed",
+    "field": "confusables",
+    "original": {
+      "word": "uniformed",
+      "meaningZh": "a. 使成一样, 使一律化, 使一致",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "flume",
+    "field": "confusables",
+    "original": {
+      "word": "fume",
+      "meaningZh": "n. 臭气, 烟, 激怒\nvt. 熏\nvi. 冒烟",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "handbill",
+    "field": "synonyms",
+    "original": {
+      "word": "flier",
+      "meaningZh": "n. 飞行者, 快船, 快车",
+      "senseEn": "an advertisement (usually printed on a page or in a leaflet) intended for wide distribution",
+      "source": "Princeton WordNet 3.0 synset 07250339-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "rapier",
+    "field": "confusables",
+    "original": {
+      "word": "rapper",
+      "meaningZh": "n. 敲门人, (美)(非正式)控告人, 证人, 检举人",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "fumigate",
+    "field": "derivatives",
+    "original": {
+      "word": "fume",
+      "meaningZh": "n. 臭气, 烟, 激怒\nvt. 熏\nvi. 冒烟",
+      "source": "WordNet 派生关系 · ECDICT 中文",
+      "sourceUrl": "https://wordnet.princeton.edu/"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "fumigate",
+    "field": "synonyms",
+    "original": {
+      "word": "fume",
+      "meaningZh": "n. 臭气, 烟, 激怒\nvt. 熏\nvi. 冒烟",
+      "senseEn": "treat with fumes, expose to fumes, especially with the aim of disinfecting or eradicating pests",
+      "source": "Princeton WordNet 3.0 synset 02127100-verb",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步旧完整释义"
+  },
+  {
+    "wordId": "sighing",
+    "field": "confusables",
+    "original": {
+      "word": "sighting",
+      "meaningZh": "n. 照准；瞄准；视线",
+      "note": "形近对照：拼写相近，请注意区分词义。"
+    },
+    "reason": "同步旧完整释义"
+  }
+]

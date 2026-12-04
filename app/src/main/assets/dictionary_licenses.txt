@@ -1,3 +1,10 @@
+知词 · Wordwise 开源许可与离线词库声明
+
+应用源代码许可：GNU General Public License v3.0 (GPL-3.0-or-later)
+项目仓库与完整对应源码（含构建脚本及上游数据抽取代码）：
+https://github.com/luodehua321/wordwise-android
+完整 GPL-3.0 协议全文附于本文末尾与源码仓库根目录 LICENSE。
+
 离线词库来源、归属与许可证
 
 词条/词性/中文释义/语料词频：ECDICT
@@ -26,7 +33,9 @@ SHA-256：221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77
 与美国音标的 MIT/BSD 来源分别保留，不能将英国数据误称为 MIT。
 https://github.com/melissaboiko/ipacards
 仅精确匹配现有词库拼写，不机械将美式转换为英式，缺失保持空字符串。
-完整未改写原始快照、固定版本上游说明、GPL原文、可复现抽取代码随包保存在 british_ipa/。
+完整未改写原始快照、固定版本上游说明、GPL原文与可复现抽取代码托管于公开源码仓库
+（https://github.com/luodehua321/wordwise-android 的 app/src/main/assets/british_ipa/ 与 tools/ 目录）；
+精简发行包内附带 GPL-3.0 原文、上游说明与来源声明。
 该英国音标数据及对应抽取代码按 GPL-3.0 提供。
 
 原创内容：core_enrichment.json、advanced_enrichment.json、practical_enrichment_v3.json、practical_enrichment_v4.json、meaning_corrections_v4.json 和 phrase_corrections.json
@@ -45,8 +54,8 @@ https://www.manythings.org/anki/
 https://tatoeba.org/
 许可：CC BY 2.0 France，https://creativecommons.org/licenses/by/2.0/fr/
 例句文本及译文不改写；按词形筛选并建立词条索引由本项目完成。
-逐句作者、ID、原句和译句链接保存在 vocabulary.json 对应例句与 tatoeba_attribution.tsv。
-APP 例句展示归属；保留上游关于社区语料仍可能有错误的说明。
+逐句作者、ID、原句和译句链接保存在随包归档文件 tatoeba_attribution.tsv、vocabulary_credits.dat
+以及公开源码仓库的 vocabulary.json 中；保留上游关于社区语料仍可能有错误的说明。
 
 词典短语/复合词与派生关系：Princeton WordNet 3.0；中文释义由 ECDICT 提供。
 https://wordnet.princeton.edu/

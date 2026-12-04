@@ -1,0 +1,62 @@
+[
+  {
+    "wordId": "hedgehog",
+    "field": "examples",
+    "original": {
+      "en": "The wildlife guide explained that this hedgehog was actually a porcupine.",
+      "zh": "野生动物向导解释说，这只所谓的刺猬其实是豪猪。",
+      "source": "Open Dictionary v2.0（基于维基词典的机器扩写）",
+      "attribution": "ahpxex/open-dictionary contributors and Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "translationSourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceEntryId": "c20a2016-ecec-563a-b5c3-7152f960382d",
+      "sourceSenseId": "s2",
+      "sourcePos": "noun",
+      "sourceSnapshotSHA256": "95026a4b78aa83f1f32481e8ff30ea3f7d942b648b3d6e66ef64ca3a194cb66e",
+      "sourceHeadwordUrl": "https://en.wiktionary.org/wiki/hedgehog",
+      "generationDisclosure": "Public dataset: Wiktionary-grounded model-generated learner content."
+    },
+    "reason": "旧句容易让学习者把刺猬和豪猪混为一谈。"
+  },
+  {
+    "wordId": "joking",
+    "field": "examples",
+    "original": {
+      "en": "You must be joking.",
+      "zh": "你一定是开玩笑！",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2954592 (CK) & #1878342 (sadhen)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/2954592",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/1878342",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "旧句与同一词条的另一例句仅有末尾标点不同。"
+  },
+  {
+    "wordId": "hedgehog",
+    "field": "synonyms",
+    "original": {
+      "word": "porcupine",
+      "meaningZh": "n. 豪猪",
+      "senseEn": "relatively large rodents with sharp erectile bristles mingled with the fur",
+      "source": "Princeton WordNet 3.0 synset 02346627-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "常用义指不同动物，不作为普通同义词展示；保留原始来源及原记录。"
+  },
+  {
+    "wordId": "porcupine",
+    "field": "synonyms",
+    "original": {
+      "word": "hedgehog",
+      "meaningZh": "n. 刺猬；（比喻）难相处的人；防卫森严的阵地",
+      "senseEn": "relatively large rodents with sharp erectile bristles mingled with the fur",
+      "source": "Princeton WordNet 3.0 synset 02346627-noun",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "常用义指不同动物，不作为普通同义词展示；保留原始来源及原记录。"
+  }
+]

@@ -12,6 +12,14 @@ import java.util.UUID
 
 class VocabularyUpgradeRegressionTest {
     @Test fun preparedRefreshPreservesEveryLearnerTableAndRestoresWordPayload() = runBlocking {
+        verifyUpgrade(runtimeOnly = false)
+    }
+
+    @Test fun runtimeFormatUpgradeRunsEvenWhenSourceHashIsUnchanged() = runBlocking {
+        verifyUpgrade(runtimeOnly = true)
+    }
+
+    private suspend fun verifyUpgrade(runtimeOnly: Boolean) {
         val context = InstrumentationRegistry.getInstrumentation().targetContext
         val name = "upgrade-${UUID.randomUUID()}.db"
         val filesBefore = context.cacheDir.listFiles().orEmpty().filter { it.name.startsWith("vocabulary-upgrade-") }.toSet()
@@ -29,7 +37,8 @@ class VocabularyUpgradeRegressionTest {
                 val dao = db.learningDao()
                 val old = requireNotNull(dao.word(id))
                 dao.upsertWords(listOf(old.copy(payload = JSONObject(old.payload).put("meaningZh", "旧释义").toString())))
-                dao.saveMetadata(AppMetadataEntity("vocabularySha256", "outdated-test-vocabulary"))
+                if (runtimeOnly) dao.saveMetadata(AppMetadataEntity("runtimeVocabularyVersion", "4"))
+                else dao.saveMetadata(AppMetadataEntity("vocabularySha256", "outdated-test-vocabulary"))
             } finally { db.close() }
             val started = SystemClock.elapsedRealtime()
             RoomLearningRepository(context, databaseName = name).use { repository ->

@@ -8,13 +8,26 @@ import androidx.lifecycle.viewModelScope
 import com.yuxuan.lingo.data.RoomLearningRepository
 import com.yuxuan.lingo.data.RelatedPronunciationCodec
 import com.yuxuan.lingo.domain.AnswerResult
+import com.yuxuan.lingo.domain.BackupImportSummary
 import com.yuxuan.lingo.domain.LearningSnapshot
 import com.yuxuan.lingo.domain.LearningScheduler
 import com.yuxuan.lingo.domain.LearningRepository
 import com.yuxuan.lingo.domain.Word
 import com.yuxuan.lingo.domain.LearningLevel
+import com.yuxuan.lingo.domain.StudyStreak
 import com.yuxuan.lingo.feedback.FeedbackPreferences
-import com.yuxuan.lingo.ui.*
+import com.yuxuan.lingo.ui.AppAction
+import com.yuxuan.lingo.ui.AppTab
+import com.yuxuan.lingo.ui.AppUiState
+import com.yuxuan.lingo.ui.ExampleUi
+import com.yuxuan.lingo.ui.PlacementUi
+import com.yuxuan.lingo.ui.ProfileUi
+import com.yuxuan.lingo.ui.PronunciationDisplay
+import com.yuxuan.lingo.ui.StatsUi
+import com.yuxuan.lingo.ui.StudyDayUi
+import com.yuxuan.lingo.ui.WordNoteUi
+import com.yuxuan.lingo.ui.WordProgressUi
+import com.yuxuan.lingo.ui.WordUi
 import com.yuxuan.lingo.tracking.StudyClock
 import com.yuxuan.lingo.tracking.StudySlice
 import kotlinx.coroutines.CancellationException
@@ -52,8 +65,8 @@ class MainViewModel internal constructor(
     private val scheduler = LearningScheduler(wallNow)
     private val mutableState = MutableStateFlow(AppUiState(feedback = feedbackPreferences.read()))
     val state = mutableState.asStateFlow()
-    private var vocabularyIndex: Map<String, Word> = emptyMap()
-    private var relationReadings: Map<String, Pair<String, String>> = emptyMap()
+    @Volatile private var vocabularyIndex: Map<String, Word> = emptyMap()
+    @Volatile private var relationReadings: Map<String, Pair<String, String>> = emptyMap()
     private var busy = false
     private var sessionAnswers = 0
     private var lastAnswer: AnswerResult? = null
@@ -80,7 +93,7 @@ class MainViewModel internal constructor(
                 syncStudyMode()
                 updateTimeUi()
                 refreshTimeSensitiveUi()
-                if (++ticks % 15 == 0) timeWriter.launch { flushStudyTime() }
+                if (++ticks % 15 == 0 && pendingTime.isNotEmpty()) timeWriter.launch { flushStudyTime() }
             }
         }
     }
@@ -88,16 +101,21 @@ class MainViewModel internal constructor(
     fun dispatch(action: AppAction): Boolean =
         when (action) {
             is AppAction.SelectTab -> {
-                if (state.value.selectedTab == action.tab) false else {
-                    mutableState.update { it.copy(selectedTab = action.tab) }
+                val target = if (action.tab == AppTab.RECORDS) AppTab.PROFILE else action.tab
+                if (state.value.selectedTab == target) false else {
+                    mutableState.update { it.copy(selectedTab = target) }
                     syncStudyMode()
-                    timeWriter.launch { flushStudyTime() }
+                    if (pendingTime.isNotEmpty()) timeWriter.launch { flushStudyTime() }
                     true
                 }
             }
             is AppAction.OpenWord -> {
-                val complete = vocabularyIndex[action.word.wordId]?.toUi(vocabulary = vocabularyIndex, extraReadings = relationReadings) ?: action.word
-                mutableState.update { it.copy(selectedWord = complete) }; true
+                val complete = vocabularyIndex[action.word.wordId]?.toUi(
+                    vocabulary = vocabularyIndex,
+                    extraReadings = relationReadings,
+                ) ?: action.word
+                mutableState.update { it.copy(selectedWord = complete) }
+                true
             }
             is AppAction.MarkLearned -> perform {
                 repository.markLearned(action.wordId)
@@ -108,8 +126,12 @@ class MainViewModel internal constructor(
             is AppAction.UnmarkLearned -> perform {
                 repository.unmarkLearned(action.wordId)
                 refresh(repository.snapshot())
+                resumeDueSession()
             }
-            AppAction.DismissWord -> { mutableState.update { it.copy(selectedWord = null) }; true }
+            AppAction.DismissWord -> {
+                mutableState.update { it.copy(selectedWord = null) }
+                true
+            }
             is AppAction.Answer -> if (state.value.currentWord != null && state.value.answerIsKnown == null) {
                 perform {
                     val word = state.value.currentWord ?: return@perform
@@ -137,9 +159,8 @@ class MainViewModel internal constructor(
                         repository.undoAnswer(pending)
                         lastAnswer = null
                         sessionAnswers = (sessionAnswers - 1).coerceAtLeast(0)
-                        refresh(repository.snapshot())
-                        mutableState.update {
-                            it.copy(answerIsKnown = null, canUndo = false,
+                        refresh(repository.snapshot()) { current ->
+                            current.copy(answerIsKnown = null, canUndo = false,
                                 sessionPosition = sessionAnswers + 1)
                         }
                     }
@@ -182,7 +203,10 @@ class MainViewModel internal constructor(
         // Foreground refresh must not dismiss a failed word preparation and replace
         // its retry screen with an apparently empty learning session.
         if (state.value.isLoading || state.value.errorMessage != null) return false
-        return perform { refresh(repository.snapshot()) }
+        return perform {
+            refresh(repository.snapshot())
+            resumeDueSession()
+        }
     }
 
     /** Refresh only at a calendar or review boundary; don't reread the database every second
@@ -194,7 +218,16 @@ class MainViewModel internal constructor(
         val today = Instant.ofEpochMilli(wallNow()).atZone(zone).toLocalDate()
         val now = wallNow()
         if (today == statsDate && zone == statsZone && now >= statsAsOf && now < nextReviewUiRefreshAt) return false
-        return perform { refresh(snapshot) }
+        return perform {
+            refresh(snapshot)
+            resumeDueSession()
+        }
+    }
+
+    /** Resume an empty waiting screen, never replace a question or answer being read. */
+    private suspend fun resumeDueSession() {
+        val current = state.value
+        if (current.sessionComplete && current.currentWord == null && current.dueCount > 0) showNext()
     }
 
     override fun onCleared() {
@@ -214,10 +247,15 @@ class MainViewModel internal constructor(
         lastAnswer = null
         val snapshot = repository.snapshot()
         Log.d("LingoStartup", "repositoryReadyMs=${SystemClock.elapsedRealtime() - started}")
-        relationReadings = withContext(Dispatchers.IO) {
-            val words = scheduler.indexedWords(snapshot)
-            getApplication<Application>().assets.open("related_pronunciations.json").bufferedReader().use { reader ->
-                RelatedPronunciationCodec.read(reader, words)
+        val words = scheduler.indexedWords(snapshot)
+        val precompiledReadings = repository.supplementalPronunciations()
+        relationReadings = if (precompiledReadings.isNotEmpty()) {
+            precompiledReadings
+        } else {
+            withContext(Dispatchers.IO) {
+                getApplication<Application>().assets.open("related_pronunciations.json").bufferedReader().use { reader ->
+                    RelatedPronunciationCodec.read(reader, words)
+                }
             }
         }
         Log.d("LingoStartup", "readingsReadyMs=${SystemClock.elapsedRealtime() - started}")
@@ -266,81 +304,85 @@ class MainViewModel internal constructor(
         }
         val refreshNow = wallNow()
         val refreshZone = currentZone()
-        withContext(Dispatchers.Default) {
-        val now = refreshNow
-        val zone = refreshZone
-        val today = Instant.ofEpochMilli(now).atZone(zone).toLocalDate()
-        val byDate = snapshot.logs.groupBy { Instant.ofEpochMilli(it.answeredAt).atZone(zone).toLocalDate() }
-        val todayLogs = byDate[today].orEmpty()
-        var streakDays = 0
-        var streakCursor = today
-        while (byDate[streakCursor].orEmpty().isNotEmpty()) {
-            streakDays++
-            streakCursor = streakCursor.minusDays(1)
-        }
-        val words = scheduler.indexedWords(snapshot)
-        vocabularyIndex = words
-        val placement = scheduler.placementStatus(snapshot)
-        val level = LearningLevel.describe(snapshot.profile.level)
-        val label = if (placement.isCalibrating) "校准中" else level.label
-        val mistakes = snapshot.progress.filter { it.isMistake && it.wordId !in snapshot.excludedWordIds }
-            .sortedWith(compareBy({ it.accuracy }, { it.lastReviewedAt ?: 0 }))
-            .mapNotNull { progress ->
-                words[progress.wordId]?.let { word ->
-                    WordProgressUi(word.toUi(includeDetails = false), progress.correctCount, progress.incorrectCount,
-                        (progress.accuracy * 100).roundToInt(),
-                        if (scheduler.reviewEligibleAt(progress) <= now) "待巩固 · 优先复习" else "待巩固 · 间隔未到")
+        val nextRefreshAt = withContext(Dispatchers.Default) {
+            val now = refreshNow
+            val zone = refreshZone
+            val today = Instant.ofEpochMilli(now).atZone(zone).toLocalDate()
+            val byDate = snapshot.logs.groupBy { Instant.ofEpochMilli(it.answeredAt).atZone(zone).toLocalDate() }
+            val studyMillisByDate = snapshot.studyTimes.associate { it.date to it.elapsedMillis }
+            val todayLogs = byDate[today].orEmpty()
+            val streakDays = StudyStreak.days(byDate.keys, today)
+            val words = scheduler.indexedWords(snapshot)
+            vocabularyIndex = words
+            val placement = scheduler.placementStatus(snapshot, includeConfidence = false)
+            val level = LearningLevel.describe(snapshot.profile.level)
+            val label = if (placement.isCalibrating) "校准中" else level.label
+            val mistakes = snapshot.progress.filter { it.isMistake && it.wordId !in snapshot.excludedWordIds }
+                .sortedWith(compareBy({ it.accuracy }, { it.lastReviewedAt ?: 0 }))
+                .mapNotNull { progress ->
+                    words[progress.wordId]?.let { word ->
+                        WordProgressUi(word.toUi(includeDetails = false), progress.correctCount, progress.incorrectCount,
+                            (progress.accuracy * 100).roundToInt(),
+                            if (scheduler.reviewEligibleAt(progress) <= now) "待巩固 · 优先复习" else "待巩固 · 间隔未到")
+                    }
                 }
+            mutableState.update {
+                updateUi(it.copy(errorMessage = null, mistakes = mistakes, excludedWordIds = snapshot.excludedWordIds,
+                    excludedWords = snapshot.excludedWordIds.sorted().mapNotNull { id -> words[id]?.toUi(includeDetails = false) },
+                    sessionSize = Int.MAX_VALUE,
+                    placement = PlacementUi(placement.isCalibrating, placement.sampleCount, placement.maxSamples,
+                        placement.confidence.toFloat(), label),
+                    dueCount = scheduler.dueReviewCount(snapshot, reviewOnly = reviewMode),
+                    stats = StatsUi(
+                        todayReviewed = todayLogs.size,
+                        todayKnown = todayLogs.count { log -> log.known },
+                        totalReviewed = snapshot.logs.size,
+                        learnedWords = snapshot.progress.size,
+                        masteredWords = snapshot.progress.count { p -> p.isMastered || p.wordId in snapshot.excludedWordIds },
+                        learningDays = byDate.size,
+                        streakDays = streakDays,
+                        todayLearnedWords = todayLogs.map { log -> log.wordId }.distinct().size,
+                        todayStudySeconds = it.stats.todayStudySeconds,
+                        totalStudySeconds = it.stats.totalStudySeconds,
+                        currentLevelLabel = label,
+                        currentLevelStage = if (placement.isCalibrating) "首次水平校准" else level.stage,
+                        currentLevelDescription = if (placement.isCalibrating)
+                            "完成首次 ${placement.maxSamples} 词后显示初步水平，从 3 级起步，根据回答逐步升降难度。" else level.description,
+                        week = (6 downTo 0).map { offset ->
+                            val date = today.minusDays(offset.toLong())
+                            val logs = byDate[date].orEmpty()
+                            StudyDayUi(
+                                label = if (offset == 0) "今天" else date.format(MONTH_DAY_FORMATTER),
+                                reviewed = logs.size,
+                                known = logs.count { log -> log.known },
+                                studySeconds = (studyMillisByDate[date.toString()] ?: 0L) / 1_000,
+                            )
+                        },
+                    ),
+                    profile = ProfileUi(snapshot.profile.name, snapshot.profile.dailyGoal,
+                        if (snapshot.profile.createdAt > 0L)
+                            Instant.ofEpochMilli(snapshot.profile.createdAt).atZone(zone).toLocalDate().toString()
+                        else ""),
+                ))
             }
-        mutableState.update {
-            updateUi(it.copy(errorMessage = null, mistakes = mistakes, excludedWordIds = snapshot.excludedWordIds,
-                sessionSize = Int.MAX_VALUE,
-                placement = PlacementUi(placement.isCalibrating, placement.sampleCount, placement.maxSamples,
-                    placement.confidence.toFloat(), label),
-                dueCount = scheduler.dueReviewCount(snapshot, reviewOnly = reviewMode),
-                stats = StatsUi(
-                    todayReviewed = todayLogs.size,
-                    todayKnown = todayLogs.count { log -> log.known },
-                    totalReviewed = snapshot.logs.size,
-                    learnedWords = snapshot.progress.size,
-                    masteredWords = snapshot.progress.count { p -> p.isMastered || p.wordId in snapshot.excludedWordIds },
-                    learningDays = byDate.size,
-                    streakDays = streakDays,
-                    todayLearnedWords = todayLogs.map { log -> log.wordId }.distinct().size,
-                    todayStudySeconds = it.stats.todayStudySeconds,
-                    totalStudySeconds = it.stats.totalStudySeconds,
-                    currentLevelLabel = label,
-                    currentLevelStage = if (placement.isCalibrating) "首次水平校准" else level.stage,
-                    currentLevelDescription = if (placement.isCalibrating)
-                        "完成首次 ${placement.maxSamples} 词后显示初步水平，从 3 级起步，根据回答逐步升降难度。" else level.description,
-                    week = (6 downTo 0).map { offset ->
-                        val date = today.minusDays(offset.toLong())
-                        val logs = byDate[date].orEmpty()
-                        StudyDayUi(if (offset == 0) "今天" else date.format(DateTimeFormatter.ofPattern("M/d")),
-                            logs.size, logs.count { log -> log.known })
-                    },
-                ),
-                profile = ProfileUi(snapshot.profile.name, snapshot.profile.dailyGoal,
-                    Instant.ofEpochMilli(snapshot.profile.createdAt).atZone(zone).toLocalDate().toString()),
-            ))
-        }
+            // Use the same eligibility rules as the scheduler. Excluded, retired and
+            // already-due cards must not force a full stats refresh on every tick.
+            val progressById = snapshot.progress.associateBy { it.wordId }
+            val reviewDeadlines = snapshot.progress.asSequence().filter {
+                it.answerCount > 0 && it.wordId in words &&
+                    it.wordId !in snapshot.excludedWordIds && (!reviewMode || it.isMistake)
+            }.map { scheduler.reviewEligibleAt(it) }
+            val calibrationDeadlines = if (reviewMode) emptySequence() else snapshot.calibration?.answers.orEmpty()
+                .asSequence().filter { it.wordId in words && it.wordId !in snapshot.excludedWordIds &&
+                    (progressById[it.wordId]?.answerCount ?: 0) == 0 }
+                .map { it.answeredAt + LearningScheduler.CALIBRATION_RETURN_DELAY }
+            (reviewDeadlines + calibrationDeadlines).filter { it > now }.minOrNull() ?: Long.MAX_VALUE
         }
         latestSnapshot = snapshot
         statsZone = refreshZone
         statsDate = Instant.ofEpochMilli(refreshNow).atZone(refreshZone).toLocalDate()
         statsAsOf = refreshNow
-        // Use the same eligibility rules as the scheduler. Excluded, retired and
-        // already-due cards must not force a full stats refresh on every tick.
-        val progressById = snapshot.progress.associateBy { it.wordId }
-        val reviewDeadlines = snapshot.progress.asSequence().filter {
-            it.answerCount > 0 && !it.isMastered && it.wordId in vocabularyIndex &&
-                it.wordId !in snapshot.excludedWordIds && (!reviewMode || it.isMistake)
-        }.map { scheduler.reviewEligibleAt(it) }
-        val calibrationDeadlines = if (reviewMode) emptySequence() else snapshot.calibration?.answers.orEmpty()
-            .asSequence().filter { it.wordId in vocabularyIndex && it.wordId !in snapshot.excludedWordIds &&
-                (progressById[it.wordId]?.answerCount ?: 0) == 0 }
-            .map { it.answeredAt + LearningScheduler.CALIBRATION_RETURN_DELAY }
-        nextReviewUiRefreshAt = (reviewDeadlines + calibrationDeadlines).filter { it > refreshNow }.minOrNull() ?: Long.MAX_VALUE
+        nextReviewUiRefreshAt = nextRefreshAt
         syncStudyMode()
         updateTimeUi()
     }
@@ -387,14 +429,30 @@ class MainViewModel internal constructor(
     }
 
     private fun updateTimeUi() {
-        val totals = recordedTime.toMutableMap()
-        pendingTime.forEach { distribute(it, totals) }
-        writingTime?.let { distribute(it, totals) }
         val today = Instant.ofEpochMilli(wallNow()).atZone(currentZone()).toLocalDate().toString()
-        mutableState.update { current -> current.copy(stats = current.stats.copy(
-            todayStudySeconds = (totals[today] ?: 0L) / 1_000,
-            totalStudySeconds = totals.values.sum() / 1_000,
-        )) }
+        val todayMillis: Long
+        val totalMillis: Long
+        if (pendingTime.isEmpty() && writingTime == null) {
+            todayMillis = recordedTime[today] ?: 0L
+            totalMillis = recordedTime.values.sum()
+        } else {
+            val totals = recordedTime.toMutableMap()
+            pendingTime.forEach { distribute(it, totals) }
+            writingTime?.let { distribute(it, totals) }
+            todayMillis = totals[today] ?: 0L
+            totalMillis = totals.values.sum()
+        }
+        val todaySeconds = todayMillis / 1_000
+        val totalSeconds = totalMillis / 1_000
+        val currentStats = state.value.stats
+        if (currentStats.todayStudySeconds != todaySeconds || currentStats.totalStudySeconds != totalSeconds) {
+            mutableState.update { current ->
+                current.copy(stats = current.stats.copy(
+                    todayStudySeconds = todaySeconds,
+                    totalStudySeconds = totalSeconds,
+                ))
+            }
+        }
     }
 
     private suspend fun flushStudyTime() = timeWriteMutex.withLock {
@@ -412,6 +470,53 @@ class MainViewModel internal constructor(
         updateTimeUi()
     }
 
+    suspend fun exportBackupJson(): Result<String> {
+        queueStudyTime(studyClock.interact())
+        flushStudyTime()
+        return runCatching { repository.exportBackup() }
+    }
+
+    suspend fun importBackupJson(json: String): Result<BackupImportSummary> {
+        if (busy) return Result.failure(IllegalStateException("正在处理其他操作，请稍后再试"))
+        busy = true
+        mutableState.update { it.copy(isWorking = true) }
+        return try {
+            // Discard unflushed slices from the old profile before replacing it.
+            queueStudyTime(studyClock.setLearning(false))
+            timeWriteMutex.withLock { pendingTime.clear() }
+            val summary = repository.importBackup(json)
+            lastAnswer = null
+            sessionAnswers = 0
+            recordedTime.clear()
+            timeLoaded = false
+            val snapshot = repository.snapshot()
+            refresh(snapshot, reviewMode = false) {
+                it.copy(
+                    reviewMode = false,
+                    sessionSize = Int.MAX_VALUE,
+                    sessionPosition = 1,
+                    sessionComplete = false,
+                    answerIsKnown = null,
+                    canUndo = false,
+                    selectedWord = null,
+                    calibrationFeedback = false,
+                )
+            }
+            showNext()
+            Result.success(summary)
+        } catch (error: CancellationException) {
+            throw error
+        } catch (error: Exception) {
+            Log.e("LingoBackup", "Failed to import backup", error)
+            Result.failure(error)
+        } finally {
+            busy = false
+            mutableState.update { it.copy(isWorking = false) }
+            syncStudyMode()
+            updateTimeUi()
+        }
+    }
+
     private fun perform(block: suspend () -> Unit): Boolean {
         if (busy) return false
         busy = true
@@ -421,7 +526,7 @@ class MainViewModel internal constructor(
             catch (error: CancellationException) { throw error }
             catch (error: Exception) {
                 Log.e("LingoLearning", "Learning operation failed", error)
-                mutableState.update { it.copy(isLoading = false,
+                mutableState.update { it.copy(isLoading = false, selectedWord = null,
                     errorMessage = "暂时无法完成操作，请重试。") }
                 syncStudyMode()
                 updateTimeUi()
@@ -444,40 +549,64 @@ private fun Word.toUi(
         val entry = vocabulary[spelling]
         val supplement = extraReadings[spelling]
         return WordNoteUi(spelling, meaning,
-            PronunciationDisplay.primary(entry?.pronunciationUs?.takeIf { it.isNotBlank() } ?: supplement?.first.orEmpty(), spelling),
+            PronunciationDisplay.primary(entry?.pronunciationUs?.takeIf { it.isNotBlank() } ?: supplement?.first.orEmpty()),
             PronunciationDisplay.primary(entry?.pronunciationUk?.takeIf { it.isNotBlank() } ?: supplement?.second.orEmpty()),
             pronunciationExpected = true)
     }
     return WordUi(
-    wordId = id, word = word, difficulty = "难度 $difficulty / 10",
-    americanIpa = PronunciationDisplay.primary(pronunciationUs, word), partOfSpeech = partOfSpeech, meaning = meaningZh,
-    examples = if (!includeDetails) emptyList() else examples.map { ExampleUi(it.en, it.zh, it.attribution, it.sourceUrl) },
-    collocations = if (!includeDetails) emptyList() else collocations.map { WordNoteUi(it.en, it.zh) },
-    derivatives = if (!includeDetails) emptyList() else derivatives.map { relation(it.word, it.meaningZh) },
-    synonyms = if (!includeDetails) emptyList() else synonyms.map {
-        val sense = it.senseEn.trim()
-        relation(it.word, detailLines(it.meaningZh, if (sense.isEmpty()) "" else "对应义项：$sense"))
-    },
-    confusables = if (!includeDetails) emptyList() else confusables.filterNot {
-        it.note.trim().startsWith("形近对照")
-    }.map {
-        val originalNote = it.note.trim()
-        val note = if (originalNote.startsWith("同音对照：")) "" else
-            originalNote.removeSuffix("请对照两词释义，不能仅凭相似拼写替换。").trim()
-        relation(it.word, detailLines(it.meaningZh, note))
-    },
-    wordForms = if (!includeDetails) emptyList() else wordForms.map { WordNoteUi(it.form, it.label) },
-    sourceLabel = "释义与词形：ECDICT · 美式音标：ipa-dict (MIT) · 英式音标：ipa-dict / ipacards (GPL-3.0) 与项目复核补充 · 例句：原创 / Tatoeba / Open English WordNet · 搭配与词族：ECDICT / WordNet",
-    britishIpa = PronunciationDisplay.primary(pronunciationUk),
-    similarWords = if (!includeDetails) emptyList() else confusables.filter {
-        it.note.trim().startsWith("形近对照")
-    }.map {
-        val comparison = it.note.trim().substringAfter('：', "")
-            .removeSuffix("请对照两词释义，不能仅凭相似拼写替换。").trim()
-        relation(it.word, detailLines(it.meaningZh, comparison))
-    },
-)
+        wordId = id,
+        word = word,
+        difficulty = "难度 $difficulty / 10",
+        americanIpa = PronunciationDisplay.primary(pronunciationUs),
+        partOfSpeech = partOfSpeech,
+        meaning = meaningZh,
+        examples = if (!includeDetails) {
+            emptyList()
+        } else {
+            examples
+                .sortedByDescending { it.zh.isNotBlank() }
+                .take(2)
+                .map { ExampleUi(it.en, it.zh, it.attribution, it.sourceUrl) }
+        },
+        collocations = if (!includeDetails) emptyList() else collocations.map { WordNoteUi(it.en, it.zh) },
+        derivatives = if (!includeDetails) emptyList() else derivatives.map { relation(it.word, it.meaningZh) },
+        synonyms = if (!includeDetails) {
+            emptyList()
+        } else {
+            synonyms.map {
+                val sense = it.senseEn.trim()
+                relation(it.word, detailLines(it.meaningZh, if (sense.isEmpty()) "" else "对应义项：$sense"))
+            }
+        },
+        confusables = if (!includeDetails) {
+            emptyList()
+        } else {
+            confusables
+                .filterNot { it.note.trim().startsWith("形近对照") }
+                .map {
+                    val originalNote = it.note.trim()
+                    val note = if (originalNote.startsWith("同音对照：")) {
+                        ""
+                    } else {
+                        originalNote.removeSuffix("请对照两词释义，不能仅凭相似拼写替换。").trim()
+                    }
+                    relation(it.word, detailLines(it.meaningZh, note))
+                }
+        },
+        wordForms = if (!includeDetails) emptyList() else wordForms.map { WordNoteUi(it.form, it.label) },
+        sourceLabel = "",
+        britishIpa = PronunciationDisplay.primary(pronunciationUk),
+        similarWords = if (!includeDetails) {
+            emptyList()
+        } else {
+            confusables
+                .filter { it.note.trim().startsWith("形近对照") }
+                .map { relation(it.word, it.meaningZh) }
+        },
+    )
 }
+
+private val MONTH_DAY_FORMATTER: DateTimeFormatter = DateTimeFormatter.ofPattern("M/d")
 
 private fun detailLines(vararg lines: String): String =
     lines.map { it.trim() }.filter { it.isNotEmpty() }.joinToString("\n")

@@ -17,6 +17,7 @@ import org.junit.runner.RunWith
 import org.json.JSONObject
 import java.io.IOException
 import java.util.UUID
+import java.util.concurrent.atomic.AtomicLong
 
 /** Controls repository suspension to exercise states too short to catch with screenshot tests. */
 @RunWith(AndroidJUnit4::class)
@@ -61,12 +62,14 @@ class MainViewModelStateTest {
             main { model.dispatch(AppAction.MarkLearned("apple")) }
             await { !model.state.value.isWorking && model.state.value.mistakes.isEmpty() }
             assertTrue("apple" in repository.snapshotValue.excludedWordIds)
+            assertEquals(listOf("apple"), model.state.value.excludedWords.map { it.wordId })
             assertEquals("apple", model.state.value.selectedWord?.wordId)
             assertEquals("I eat an apple.", model.state.value.selectedWord!!.examples.single().english)
             assertEquals("我吃一个苹果。", model.state.value.selectedWord!!.examples.single().chinese)
             main { model.dispatch(AppAction.UnmarkLearned("apple")) }
             await { !model.state.value.isWorking && model.state.value.mistakes.size == 1 }
             assertTrue(repository.snapshotValue.excludedWordIds.isEmpty())
+            assertTrue(model.state.value.excludedWords.isEmpty())
             assertEquals("I eat an apple.", model.state.value.selectedWord!!.examples.single().english)
             assertEquals("我吃一个苹果。", model.state.value.selectedWord!!.examples.single().chinese)
         }
@@ -160,12 +163,58 @@ class MainViewModelStateTest {
     @Test fun legacyReviewLabelUsesTheSameFiveMinuteEligibilityAsTheScheduler() {
         val repository = ControlledRepository()
         val now = System.currentTimeMillis()
-        repository.snapshotValue = repository.snapshotValue.copy(progress = listOf(ReviewProgress(
-            wordId = "apple", incorrectCount = 1, lastReviewedAt = now - 300_001L,
-            nextReviewAt = now + 86_400_000L, retryAfterSequence = 9999)))
+        val legacy = ReviewProgress(wordId = "apple", incorrectCount = 1,
+            lastReviewedAt = now - 300_001L, nextReviewAt = now + 86_400_000L,
+            retryAfterSequence = 9999)
+        repository.snapshotValue = repository.snapshotValue.copy(
+            progress = listOf(LearningPolicyMigration.migrate(legacy, now)))
         withModel(repository) { model ->
             awaitReady(model)
             assertEquals("待巩固 · 优先复习", model.state.value.mistakes.single().nextReviewLabel)
+        }
+    }
+
+    @Test fun persistedDeadlinesDriveLabelsAndResumeWaitingIncludingConsolidatedWords() {
+        val clock = AtomicLong(System.currentTimeMillis())
+        val deadline = clock.get() + 1_000L
+        val mistakeDeadline = deadline + 1_000L
+        val day = 86_400_000L
+        val repository = ControlledRepository(clock::get).apply { scheduleWords = true }
+        val apple = repository.snapshotValue.words.single()
+        repository.snapshotValue = repository.snapshotValue.copy(
+            words = listOf(apple, apple.copy(id = "pear", word = "pear", meaningZh = "梨")),
+            progress = listOf(
+                ReviewProgress("apple", correctCount = 2, incorrectCount = 1, consecutiveKnown = 2,
+                    lastReviewedAt = mistakeDeadline - day,
+                    knownStreakStartedAt = mistakeDeadline - day - 3_600_000L,
+                    nextReviewAt = mistakeDeadline),
+                ReviewProgress("pear", correctCount = 3, consecutiveKnown = 3,
+                    lastReviewedAt = deadline - 3 * day, knownStreakStartedAt = deadline - 5 * day,
+                    masteredAt = deadline - 3 * day, nextReviewAt = deadline),
+            ),
+        )
+        withModel(repository, clock::get) { model ->
+            await { !model.state.value.isLoading && !model.state.value.isWorking && model.state.value.sessionComplete }
+            assertNull(model.state.value.currentWord)
+            assertEquals(0, model.state.value.dueCount)
+            assertEquals("待巩固 · 间隔未到", model.state.value.mistakes.single().nextReviewLabel)
+            assertEquals(1, model.state.value.stats.masteredWords)
+            assertEquals(1, repository.nextCalls)
+            main { model.setStudyForeground(true); clock.set(deadline) }
+            await { !model.state.value.isWorking && model.state.value.currentWord != null }
+            assertFalse(model.state.value.sessionComplete)
+            // The consolidated word alone must wake the waiting session.
+            assertEquals("pear", model.state.value.currentWord?.wordId)
+            assertEquals(1, model.state.value.dueCount)
+            assertEquals("待巩固 · 间隔未到", model.state.value.mistakes.single().nextReviewLabel)
+            assertTrue(repository.snapshotValue.progress.first { it.wordId == "pear" }.isMastered)
+            assertEquals(1, model.state.value.stats.masteredWords)
+            main { clock.set(mistakeDeadline) }
+            await { !model.state.value.isWorking && model.state.value.dueCount == 2 }
+            assertEquals("待巩固 · 优先复习", model.state.value.mistakes.single().nextReviewLabel)
+            assertEquals("pear", model.state.value.currentWord?.wordId)
+            assertEquals(2, repository.nextCalls)
+            assertEquals(0, repository.answerCalls)
         }
     }
 
@@ -280,13 +329,17 @@ class MainViewModelStateTest {
         }
     }
 
-    private fun withModel(repository: ControlledRepository, block: (MainViewModel) -> Unit) {
+    private fun withModel(
+        repository: ControlledRepository,
+        wallNow: () -> Long = System::currentTimeMillis,
+        block: (MainViewModel) -> Unit,
+    ) {
         val application = instrumentation.targetContext.applicationContext as Application
         val preferenceName = "state-test-${UUID.randomUUID()}"
         val store = ViewModelStore()
         lateinit var model: MainViewModel
         main {
-            model = MainViewModel(application, repository, FeedbackPreferences(application, preferenceName))
+            model = MainViewModel(application, repository, FeedbackPreferences(application, preferenceName), wallNow)
             store.put("subject", model)
         }
         try { block(model) } finally {
@@ -308,7 +361,7 @@ class MainViewModelStateTest {
         assertTrue("The state transition did not complete", condition())
     }
 
-    private class ControlledRepository : LearningRepository {
+    private class ControlledRepository(private val clock: () -> Long = System::currentTimeMillis) : LearningRepository {
         private val word = Word("apple", "apple", "/ˈæpəl/", "n.", "苹果", 1, 1,
             examples = listOf(Example("I eat an apple.", "我吃一个苹果。")))
         @Volatile var snapshotValue = LearningSnapshot(
@@ -323,6 +376,7 @@ class MainViewModelStateTest {
         @Volatile var failNext = false
         @Volatile var failAnswer = false
         @Volatile var failUndo = false
+        @Volatile var scheduleWords = false
 
         override suspend fun unmarkLearned(wordId: String) {
             snapshotValue = snapshotValue.copy(excludedWordIds = snapshotValue.excludedWordIds - wordId)
@@ -331,11 +385,11 @@ class MainViewModelStateTest {
             snapshotValue = snapshotValue.copy(excludedWordIds = snapshotValue.excludedWordIds + wordId)
         }
         override suspend fun snapshot() = snapshotValue
-        override suspend fun nextWord(reviewOnly: Boolean): Word {
+        override suspend fun nextWord(reviewOnly: Boolean): Word? {
             nextCalls++
             nextGate?.await()
             if (failNext) { failNext = false; throw IOException("SQLite preparation failure: SELECT * FROM review_progress") }
-            return word
+            return if (scheduleWords) LearningScheduler(clock).nextWord(snapshotValue, reviewOnly) else word
         }
         override suspend fun answer(wordId: String, known: Boolean): AnswerResult {
             answerCalls++

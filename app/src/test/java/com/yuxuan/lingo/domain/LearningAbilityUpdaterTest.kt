@@ -46,6 +46,28 @@ class LearningAbilityUpdaterTest {
         }
     }
 
+    @Test fun difficultyChangesEvidenceInTheExpectedDirectionForBothOutcomes() {
+        val easyKnown = LearningAbilityUpdater.nextLevel(5.0, 3, true, emptyList())
+        val sameKnown = LearningAbilityUpdater.nextLevel(5.0, 5, true, emptyList())
+        val hardKnown = LearningAbilityUpdater.nextLevel(5.0, 7, true, emptyList())
+        assertTrue(easyKnown < sameKnown && sameKnown < hardKnown)
+        val easyUnknown = LearningAbilityUpdater.nextLevel(5.0, 3, false, emptyList())
+        val sameUnknown = LearningAbilityUpdater.nextLevel(5.0, 5, false, emptyList())
+        val hardUnknown = LearningAbilityUpdater.nextLevel(5.0, 7, false, emptyList())
+        assertTrue(easyUnknown < sameUnknown && sameUnknown < hardUnknown)
+    }
+
+    @Test fun malformedLegacyLevelsAndEvidenceCannotProduceAnInvalidUpdate() {
+        val invalidHistory = listOf(RecognitionEvidence(Double.NaN, true),
+            RecognitionEvidence(-1.0, false), RecognitionEvidence(11.0, true))
+        for (level in listOf(Double.NaN, Double.POSITIVE_INFINITY, Double.NEGATIVE_INFINITY)) {
+            for (known in listOf(true, false)) {
+                assertEquals(LearningAbilityUpdater.nextLevel(3.0, 3, known, emptyList()),
+                    LearningAbilityUpdater.nextLevel(level, 3, known, invalidHistory), 0.0)
+            }
+        }
+    }
+
     @Test fun onlyTheLastTwentyIndependentWordsAffectTheTrend() {
         val recent = List(20) { RecognitionEvidence(5.0, true) }
         val oppositeOldHistory = List(100) { RecognitionEvidence(5.0, false) } + recent
@@ -62,6 +84,7 @@ class LearningAbilityUpdaterTest {
         val knownGain = gain(5.0, 5, established)
         val unknownGain = (5.0 - LearningAbilityUpdater.nextLevel(5.0, 5, false, established)) / p
         assertEquals(knownGain, unknownGain, 1e-12)
+        assertEquals(.16, LearningAbilityUpdater.MAX_STEP, 1e-12)
     }
 
     @Test fun balancedMatureEvidenceUsesTheBaseGainAndResolvedBiasStopsAcceleration() {

@@ -1,0 +1,58 @@
+{
+  "headband": [
+    {
+      "oldEn": "the earphones were held in place by a headband",
+      "en": "She wore a headband to keep her hair back.",
+      "zh": "她戴着发带把头发拢到后面。",
+      "reason": "用完整句展示常用的头带义，旧片段保留在归档中。"
+    }
+  ],
+  "likable": [
+    {
+      "oldEn": "Tom's a likable guy.",
+      "en": "The new neighbor is friendly and likable.",
+      "zh": "新邻居友善又讨人喜欢。",
+      "reason": "原两句仅为同一内容的缩写变体。"
+    }
+  ],
+  "hazelnut": [
+    {
+      "oldEn": "The squirrel ate the hazelnuts.",
+      "en": "The hazelnut has a hard shell.",
+      "zh": "榛子有坚硬的外壳。",
+      "reason": "原两句只在榛子单复数上有差别。"
+    }
+  ],
+  "foolishly": [
+    {
+      "oldEn": "I started to think I'd behaved foolishly.",
+      "en": "He foolishly ignored the warning.",
+      "zh": "他愚蠢地无视了警告。",
+      "reason": "用不同语境替换同义重复的表现愚蠢例句。"
+    }
+  ],
+  "clumsily": [
+    {
+      "oldEn": "he snatched the bills clumsily",
+      "en": "She clumsily dropped the cup.",
+      "zh": "她笨拙地把杯子掉在地上。",
+      "reason": "原片段缺少上下文，bills可指账单或钞票，避免臆测。"
+    }
+  ],
+  "defrost": [
+    {
+      "oldEn": "We need to defrost our refrigerator.",
+      "en": "She left the food to defrost in the fridge.",
+      "zh": "她把食物放在冰箱里解冻。",
+      "reason": "原两句只改变人称和物主代词，替换为食物解冻的不同语境。"
+    }
+  ],
+  "congratulation": [
+    {
+      "oldEn": "Please accept my congratulation on your new job.",
+      "en": "The card included a message of congratulation.",
+      "zh": "卡片里写有祝贺的话。",
+      "reason": "将不自然的单数搭配改为更自然的英文表达。"
+    }
+  ]
+}

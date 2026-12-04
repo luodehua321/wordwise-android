@@ -100,6 +100,7 @@ data class AppUiState(
     val profile: ProfileUi = ProfileUi(),
     val placement: PlacementUi = PlacementUi(),
     val feedback: FeedbackUi = FeedbackUi(),
+    val excludedWords: List<WordUi> = emptyList(),
 )
 
 sealed interface AppAction {

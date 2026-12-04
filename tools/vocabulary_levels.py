@@ -35,11 +35,11 @@ import re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-VERSION = 'learning-order-v5'
+VERSION = 'learning-order-v6'
 
 # Raw-frequency cut points over the learner score. The score is rank-like, so
-# these read as "first ~1k / ~2.2k / ... learners' order", not word counts.
-THRESHOLDS = [1000, 2200, 3800, 5500, 8000, 12000, 17000, 23000, 30000]
+# these read as "first ~0.9k / ~2.1k / ... learners' order", not word counts.
+THRESHOLDS = [900, 2100, 3800, 5800, 8500, 12500, 18000, 26000, 38000]
 
 NGSL_HASH = hashlib.sha256((HERE / 'data/NGSL-mirror.json').read_bytes()).hexdigest()
 NGSL_SOURCE = {
@@ -118,10 +118,41 @@ REVIEWED_FLOOR = {
     'diagnosis': 4, 'symptom': 4, 'therapy': 4, 'surgery': 4, 'radiation': 6,
     'thermodynamics': 8, 'quantum': 7, 'epistemology': 9, 'ontology': 9,
     'metaphysics': 9, 'jurisprudence': 9, 'photosynthesis': 8, 'cryptography': 8,
-    'semiconductor': 8, 'macroeconomics': 8, 'algorithmic': 7,
+    'semiconductor': 6, 'macroeconomics': 8, 'algorithmic': 7,
     # Sensitive or adult vocabulary: keep it for advanced learners, not band 3.
-    'fuck': 9, 'shit': 8, 'condom': 8, 'clitoris': 9, 'penis': 8, 'vagina': 8,
+    'fuck': 9, 'fucking': 9, 'shit': 8, 'bitch': 9, 'condom': 8, 'clitoris': 9,
+    'penis': 8, 'vagina': 8, 'porn': 8, 'pornography': 9, 'whore': 9, 'slut': 9,
+    'bastard': 8, 'dick': 8, 'cock': 8, 'pussy': 9, 'asshole': 9, 'orgasm': 9,
+    'erotic': 8, 'masturbate': 9, 'prostitute': 8,
     'abortion': 6, 'catholic': 6, 'terrorism': 6, 'missile': 6, 'assault': 6,
+    # High-frequency abstract/institutional words that belong beyond band 1.
+    'government': 2, 'political': 2, 'community': 2, 'information': 2, 'education': 2,
+    'experience': 2, 'development': 2, 'relationship': 2, 'difference': 2, 'especially': 2,
+    'situation': 2, 'technology': 2, 'attention': 2, 'organization': 2, 'available': 2,
+    'opportunity': 2, 'condition': 2, 'administration': 2, 'population': 2, 'performance': 2,
+    'treatment': 2, 'recognize': 2, 'recognise': 2, 'operation': 2, 'authority': 2,
+    'environment': 2, 'international': 3, 'management': 2, 'university': 2, 'economic': 2,
+    'particular': 2, 'particularly': 2, 'immediately': 2, 'according': 2, 'commercial': 3,
+    'traditional': 2, 'significant': 3, 'congressional': 4, 'democratic': 3, 'republican': 3,
+    'institution': 3, 'responsibility': 3,
+}
+
+# Everyday concrete objects, foods, animals, and modern essentials whose raw
+# corpus rank or compound length inflated their band beyond ordinary learner order.
+DAILY_CONCRETE_CAP = {
+    'apple': 1, 'banana': 1, 'orange': 1, 'pear': 1, 'lemon': 2, 'strawberry': 3,
+    'watermelon': 3, 'pineapple': 3, 'cucumber': 4, 'eggplant': 4, 'mushroom': 4,
+    'pumpkin': 4, 'cabbage': 3, 'peanut': 4, 'walnut': 4, 'dumpling': 4,
+    'chopsticks': 4, 'toothbrush': 3, 'toothpaste': 3, 'towel': 3, 'soap': 3,
+    'shampoo': 4, 'umbrella': 2, 'raincoat': 3, 'sunglasses': 3, 'swimsuit': 4,
+    'backpack': 3, 'headphones': 3, 'keyboard': 3, 'charger': 3, 'flashlight': 4,
+    'suitcase': 3, 'refrigerator': 3, 'microwave': 3, 'elevator': 3, 'escalator': 4,
+    'balcony': 4, 'pillow': 3, 'blanket': 3, 'scissors': 3, 'calendar': 3,
+    'bookmark': 4, 'ambulance': 3, 'thermometer': 4, 'giraffe': 3, 'kangaroo': 3,
+    'squirrel': 4, 'butterfly': 3, 'dragonfly': 4, 'mosquito': 4, 'cockroach': 4,
+    'penguin': 3, 'dolphin': 3, 'whale': 3, 'shark': 3, 'octopus': 4,
+    'crocodile': 4, 'turtle': 3, 'frog': 2, 'spider': 3, 'ant': 2, 'bee': 2,
+    'smartphone': 2, 'laptop': 2, 'subway': 2, 'helicopter': 3, 'motorcycle': 3,
 }
 
 LEVEL_CORRECTIONS = {}
@@ -147,11 +178,30 @@ if review_path_v16.exists():
         LEVEL_CORRECTIONS[word] = item['difficulty']
 
 
+review_path_v21 = HERE / 'level_review_v21.json'
+if review_path_v21.exists():
+    for word, item in json.loads(review_path_v21.read_text(encoding='utf-8'))['corrections'].items():
+        assert type(item['difficulty']) is int and 1 <= item['difficulty'] <= 10, word
+        LEVEL_REVIEWS[word] = item
+        LEVEL_CORRECTIONS[word] = item['difficulty']
+
+
+review_path_v22 = HERE / 'level_review_v22.json'
+if review_path_v22.exists():
+    for word, item in json.loads(review_path_v22.read_text(encoding='utf-8'))['corrections'].items():
+        assert type(item['difficulty']) is int and 1 <= item['difficulty'] <= 10, word
+        LEVEL_REVIEWS[word] = item
+        LEVEL_CORRECTIONS[word] = item['difficulty']
+
+
 def reviewed_grade(word, score):
     grade = 1 + sum(score > threshold for threshold in THRESHOLDS)
     # The old max(grade, correction) silently prevented downward corrections.
     grade = LEVEL_CORRECTIONS.get(word, grade)
-    return min(10, max(1, grade, REVIEWED_FLOOR.get(word.lower(), 1)))
+    lowered = word.lower()
+    if lowered in DAILY_CONCRETE_CAP and not (word.islower() and lowered == 'august'):
+        grade = min(grade, DAILY_CONCRETE_CAP[lowered])
+    return min(10, max(1, grade, REVIEWED_FLOOR.get(lowered, 1)))
 
 
 def learner_score(word, rank):
@@ -171,16 +221,16 @@ def learner_score(word, rank):
         score = min(score, {1000: 1800, 2000: 3200, 3000: 4500}[band])
     if lowered in BASIC_CORE and not (word.islower() and lowered == 'august'):
         score = -1000.0
-    if lowered not in BASIC_CORE and score > 1500:
+    if lowered not in BASIC_CORE and score > 350:
         length = len(lowered)
         if length >= 9:
-            score *= 1.08
+            score *= 1.07
         if length >= 11:
-            score *= 1.10
+            score *= 1.08
         if length >= 13:
-            score *= 1.10
+            score *= 1.08
         if SUFFIX.search(lowered):
-            score *= 1.50
+            score *= 1.32
     return score
 
 

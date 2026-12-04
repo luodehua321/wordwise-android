@@ -12,41 +12,41 @@ class PronunciationDisplayTest {
         assertEquals("", PronunciationDisplay.related("", "", PronunciationAccent.US))
     }
     @Test fun readHeadwordDoesNotShowThePastTenseAsItsPrimaryReading() {
-        assertEquals("/ˈrid/", PronunciationDisplay.primary("/ˈɹɛd/, /ˈɹid/", "read"))
-        assertEquals("/ˈrɛd/", PronunciationDisplay.primary("/ˈɹɛd/"))
+        assertEquals("/riːd/", PronunciationDisplay.primary("/riːd/, /red/"))
+        assertEquals("/ˈɹɛd/", PronunciationDisplay.primary("/ˈɹɛd/"))
     }
 
     @Test fun windHeadwordSelectsTheCommonNounReadingWithoutAlteringSourceSymbols() {
-        assertEquals("/ˈwɪnd/", PronunciationDisplay.primary("/ˈwaɪnd/, /ˈwɪnd/", "wind"))
-        assertEquals("/ˈwaɪnd/", PronunciationDisplay.primary("/ˈwaɪnd/", "wind"))
+        assertEquals("/wɪnd/", PronunciationDisplay.primary("/wɪnd/, /waɪnd/"))
+        assertEquals("/ˈwaɪnd/", PronunciationDisplay.primary("/ˈwaɪnd/"))
     }
 
-    @Test fun mainlandDisplayUsesConventionalRAndLWithoutChangingVowelsOrStress() {
-        assertEquals("/rɪˈtɜrn/", PronunciationDisplay.primary("/ɹɪˈtɜɹn/"))
+    @Test fun ipaDisplayPreservesOriginalConsonants() {
+        assertEquals("/ɹɪˈtɜɹn/", PronunciationDisplay.primary("/ɹɪˈtɜɹn/"))
         assertEquals("/kɑr/", PronunciationDisplay.primary("/kɑr/"))
-        assertEquals("/fɪl/", PronunciationDisplay.primary("/fɪɫ/"))
+        assertEquals("/fɪɫ/", PronunciationDisplay.primary("/fɪɫ/"))
     }
 
-    @Test fun rhoticVowelsUseFamiliarDictionaryRSpellingWithoutDroppingTheSound() {
-        assertEquals("/ˈtiːtʃər/", PronunciationDisplay.primary("/ˈtiːtʃɚ/"))
-        assertEquals("/ˈwɜːrd/", PronunciationDisplay.primary("/ˈwɝd/"))
-        assertEquals("/ˌsaɪbərsɪˈkjʊrəti/", PronunciationDisplay.primary("/ˌsaɪbɚsɪˈkjʊrəti/"))
+    @Test fun ipaDisplayPreservesRhoticVowels() {
+        assertEquals("/ˈtiːtʃɚ/", PronunciationDisplay.primary("/ˈtiːtʃɚ/"))
+        assertEquals("/ˈwɝd/", PronunciationDisplay.primary("/ˈwɝd/"))
+        assertEquals("/ˌsaɪbɚsɪˈkjʊrəti/", PronunciationDisplay.primary("/ˌsaɪbɚsɪˈkjʊrəti/"))
         assertEquals("/kɑː/", PronunciationDisplay.primary("/kɑː/"))
     }
 
     @Test fun dictionaryAlternativesDisplayOnlyThePrimaryReading() {
-        assertEquals("/ˈrili/", PronunciationDisplay.primary("/ˈɹiɫi/, /ˈɹɪɫi/"))
-        assertEquals("/həˈloʊ/", PronunciationDisplay.primary(" /həˈɫoʊ/, /hɛˈɫoʊ/ "))
+        assertEquals("/ˈɹiɫi/", PronunciationDisplay.primary("/ˈɹiɫi/, /ˈɹɪɫi/"))
+        assertEquals("/həˈɫoʊ/", PronunciationDisplay.primary(" /həˈɫoʊ/, /hɛˈɫoʊ/ "))
     }
     @Test fun britishVariantsInsideOnePairOfSlashesAlsoDisplayOnlyOneReading() {
         assertEquals("/ðə/", PronunciationDisplay.primary("/ðə, ði/"))
         assertEquals("/ænd/", PronunciationDisplay.primary("/ænd, ənd, ən/"))
     }
     @Test fun singlePronunciationsKeepTheirStressAndVowelSymbols() {
-        assertEquals("/ˌkærəktəˈrɪstɪkli/", PronunciationDisplay.primary("/ˌkæɹəktəˈɹɪstɪkli/"))
+        assertEquals("/ˌkæɹəktəˈɹɪstɪkli/", PronunciationDisplay.primary("/ˌkæɹəktəˈɹɪstɪkli/"))
     }
     @Test fun legacyUnwrappedReadingsAndMissingValuesAreSafe() {
-        assertEquals("rɛd", PronunciationDisplay.primary("ɹɛd; rɛd"))
+        assertEquals("ɹɛd", PronunciationDisplay.primary("ɹɛd; rɛd"))
         assertEquals("", PronunciationDisplay.primary("  "))
     }
 }

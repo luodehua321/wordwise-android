@@ -14,8 +14,17 @@ class LearningScheduler(
     private val zoneId: ZoneId = ZoneId.systemDefault(),
 ) {
     private data class WordIndex(val source: List<Word>, val byId: Map<String, Word>)
-    private data class ReviewCandidate(val word: Word, val errorRate: Double, val eligibleAt: Long)
+    private data class ReviewCandidate(
+        val word: Word,
+        val errorRate: Double,
+        val eligibleAt: Long,
+        val consecutiveKnown: Int = 0,
+    )
     @Volatile private var cachedIndex: WordIndex? = null
+
+    internal fun primeIndex(words: List<Word>, byId: Map<String, Word>) {
+        cachedIndex = WordIndex(words, byId)
+    }
 
     internal fun indexedWords(snapshot: LearningSnapshot): Map<String, Word> {
         val cached = cachedIndex
@@ -24,13 +33,14 @@ class LearningScheduler(
     }
 
     /** A persisted diagnostic queue is independent of the review queue and learning counters. */
-    fun placementStatus(snapshot: LearningSnapshot): PlacementStatus {
+    fun placementStatus(snapshot: LearningSnapshot, includeConfidence: Boolean = true): PlacementStatus {
         val session = snapshot.calibration
         val samples = calibrationSamples(snapshot)
-        val evidence = abilitySamples(snapshot)
-        val estimate = estimateAbility(evidence, snapshot.profile.level)
         val maximum = calibrationTarget(snapshot)
         val calibrating = isCalibrationActive(snapshot)
+        val needsPosterior = includeConfidence || (calibrating && samples.isNotEmpty())
+        val evidence = if (needsPosterior) abilitySamples(snapshot) else emptyList()
+        val estimate = if (needsPosterior) estimateAbility(evidence, snapshot.profile.level) else null
         return PlacementStatus(
             isCalibrating = calibrating,
             sampleCount = session?.answers?.size ?: 0,
@@ -43,9 +53,9 @@ class LearningScheduler(
                 calibrating -> "自适应校准中"
                 else -> "随学习持续更新"
             },
-            estimatedLevel = if (calibrating && samples.isNotEmpty()) estimate.level else snapshot.profile.level,
+            estimatedLevel = if (calibrating && samples.isNotEmpty() && estimate != null) estimate.level else snapshot.profile.level,
             levelLabel = LearningLevel.describe(snapshot.profile.level).label,
-            confidence = if (evidence.isEmpty()) 0.0 else (1.0 - estimate.deviation / 3.0).coerceIn(0.0, .95),
+            confidence = if (evidence.isEmpty() || estimate == null) 0.0 else (1.0 - estimate.deviation / 3.0).coerceIn(0.0, .95),
         )
     }
 
@@ -84,10 +94,10 @@ class LearningScheduler(
     fun dueReviewCount(snapshot: LearningSnapshot, reviewOnly: Boolean = false): Int {
         if (!reviewOnly && isCalibrationActive(snapshot)) return 0
         val now = clock()
-        val ids = snapshot.words.mapTo(HashSet()) { it.id }
+        val wordsById = indexedWords(snapshot)
         val progress = snapshot.progress.associateBy { it.wordId }
         val reviews = progress.values.count {
-            it.wordId in ids && it.wordId !in snapshot.excludedWordIds && isReviewReady(it, now) &&
+            it.wordId in wordsById && it.wordId !in snapshot.excludedWordIds && isReviewReady(it, now) &&
                 (!reviewOnly || it.isMistake)
         }
         return reviews + if (reviewOnly) 0 else dueCalibrationAnswers(snapshot, progress, now).size
@@ -98,85 +108,116 @@ class LearningScheduler(
             return nextCalibrationWord(snapshot)
         }
         val now = clock()
+        val wordsById = indexedWords(snapshot)
+        val uniqueWords = if (wordsById.size == snapshot.words.size) snapshot.words else snapshot.words.distinctBy { it.id }
         val progress = snapshot.progress.associateBy { it.wordId }
-        val available = snapshot.words.filterNot { it.id in snapshot.excludedWordIds || progress[it.id]?.isMastered == true }
-            .distinctBy { it.id }
-        val ready = available.filter { word ->
-            progress[word.id]?.let { isReviewReady(it, now) &&
-                (!reviewOnly || it.isMistake) } == true
+        val diagnosticAnswers = if (reviewOnly) emptyMap() else dueCalibrationAnswers(snapshot, progress, now).associateBy { it.wordId }
+        val protectedIds = if (reviewOnly) emptySet() else snapshot.calibration?.answers.orEmpty().mapTo(HashSet()) { it.wordId }
+
+        val reviewCandidates = ArrayList<ReviewCandidate>()
+        val unseenByGrade = if (reviewOnly) null else java.util.TreeMap<Int, MutableList<Word>>()
+        val level = snapshot.profile.level
+
+        for (word in uniqueWords) {
+            val id = word.id
+            if (id in snapshot.excludedWordIds) continue
+            val state = progress[id]
+            if (state != null) {
+                if (isReviewReady(state, now) && (!reviewOnly || state.isMistake)) {
+                    reviewCandidates.add(ReviewCandidate(word, 1.0 - state.accuracy, reviewEligibleAt(state), state.consecutiveKnown))
+                }
+                continue
+            }
+            if (reviewOnly) continue
+            val diagnostic = diagnosticAnswers[id]
+            if (diagnostic != null) {
+                reviewCandidates.add(ReviewCandidate(word, if (diagnostic.known) 0.0 else 1.0, diagnostic.answeredAt + CALIBRATION_RETURN_DELAY))
+                continue
+            }
+            if (word.studyHeadword && id !in protectedIds && LearningDistanceWeight.isNewEligible(level, word.difficulty)) {
+                unseenByGrade!!.getOrPut(word.difficulty) { ArrayList() }.add(word)
+            }
         }
+
         val baseSeed = (snapshot.calibration?.seed ?: snapshot.profile.createdAt) xor
             (snapshot.profile.totalAnswers * 6364136223846793005L)
         val random = kotlin.random.Random(baseSeed)
-        val reviewCandidates = ready.map { word ->
-            val state = progress.getValue(word.id)
-            ReviewCandidate(word, 1.0 - state.accuracy, reviewEligibleAt(state))
-        }
-        if (reviewOnly) return weightedReview(reviewCandidates, snapshot.profile.level, random.nextDouble(), now)
+        if (reviewOnly) return weightedReview(reviewCandidates, random.nextDouble(), now)
 
         val typeDraw = random.nextDouble()
-        val diagnosticAnswers = dueCalibrationAnswers(snapshot, progress, now).associateBy { it.wordId }
-        val diagnosticWords = available.filter { it.id in diagnosticAnswers }
-        val candidates = reviewCandidates + diagnosticWords.map { word ->
-            val answer = diagnosticAnswers.getValue(word.id)
-            ReviewCandidate(word, if (answer.known) 0.0 else 1.0, answer.answeredAt + CALIBRATION_RETURN_DELAY)
-        }
-        val review = weightedReview(candidates, snapshot.profile.level, random.nextDouble(), now)
-        val protectedIds = snapshot.calibration?.answers.orEmpty().mapTo(HashSet()) { it.wordId }
-        val unseen = available.filter { (progress[it.id]?.answerCount ?: 0) == 0 && it.id !in protectedIds }
-        val orderedLogs = snapshot.logs.sortedBy { it.sequence }
-        val independent = independentLearningLogs(snapshot, orderedLogs)
-        val newWord = chooseNewWord(snapshot, unseen)
-        // Stable per answer sequence: refreshing or restarting cannot reroll the card.
-        // When one pool is empty, use the other rather than ending the learning stream.
+        val review = weightedReview(reviewCandidates, random.nextDouble(), now)
+        val newWord = chooseNewWord(snapshot, unseenByGrade!!)
+        // Stable per answer sequence; use the available pool when the other is empty.
         if (newWord == null) return review
         if (review == null) return newWord
-        val newSequences = independent.mapTo(HashSet()) { it.sequence }
-        val recentKinds = orderedLogs.takeLast(3).map {
-            if (it.sequence in newSequences) LearningCardKind.NEW else LearningCardKind.REVIEW
+        val ordered = orderedLogs(snapshot)
+        val historyContext = buildLogHistoryContext(snapshot, ordered)
+        val recentIndependent = independentLearningLogs(snapshot, ordered, historyContext).takeLast(20).mapNotNull { log ->
+            wordsById[log.wordId]?.let {
+                LearningAbilityUpdater.expectedRecognition(level, it.difficulty.toDouble()) to log.known
+            }
         }
-        val recentNew = independent.takeLast(20)
-        val words = indexedWords(snapshot)
-        val expectedRecognition = recentNew.map {
-            LearningAbilityUpdater.expectedRecognition(LearningDistanceWeight.safeLevel(snapshot.profile.level),
-                words.getValue(it.wordId).difficulty.toDouble())
-        }
-        val probability = LearningStreamPolicy.reviewProbability(candidates.size,
-            candidates.maxOf { (now - it.eligibleAt).coerceAtLeast(0L) }, recentNew.map { it.known }, expectedRecognition)
+        val maxOverdue = reviewCandidates.maxOfOrNull { maxOf(0L, now - it.eligibleAt) } ?: 0L
+        val probability = LearningStreamPolicy.reviewProbability(reviewCandidates.size, maxOverdue, recentIndependent)
+        val recentKinds = recentCardKinds(snapshot, ordered, historyContext)
         val reviewSlot = LearningStreamPolicy.chooseReview(probability, recentKinds, typeDraw)
         return if (reviewSlot) review else newWord
     }
 
-    private fun weightedReview(candidates: List<ReviewCandidate>, level: Double, drawUnit: Double, now: Long): Word? {
+    private fun weightedReview(candidates: List<ReviewCandidate>, drawUnit: Double, now: Long): Word? {
         if (candidates.isEmpty()) return null
         val ranked = candidates.sortedBy { it.word.id }
         val weights = ranked.map {
-            LearningDistanceWeight.weight(level, it.word.difficulty) *
-                LearningStreamPolicy.reviewWeight(it.errorRate, now - it.eligibleAt)
+            LearningStreamPolicy.reviewWeight(it.errorRate, now - it.eligibleAt, it.consecutiveKnown)
         }
         return LearningDistanceWeight.drawIndex(weights, drawUnit)?.let { ranked[it].word }
     }
 
-    private fun chooseNewWord(snapshot: LearningSnapshot, words: List<Word>): Word? {
-        val ranked = words.filter { LearningDistanceWeight.isNewEligible(snapshot.profile.level, it.difficulty) }
-            .sortedBy { it.id }
-        if (ranked.isEmpty()) return null
+    private fun chooseNewWord(snapshot: LearningSnapshot, groups: java.util.SortedMap<Int, MutableList<Word>>): Word? {
+        if (groups.isEmpty()) return null
+        val grades = groups.keys.toList()
+        val weights = grades.map { LearningDistanceWeight.weight(snapshot.profile.level, it) }
+        // Use an independent stream from the new/review draw to avoid conditioning the grade distribution.
         val sequence = snapshot.profile.totalAnswers
-        val seed = (snapshot.calibration?.seed ?: snapshot.profile.createdAt) xor (sequence * 6364136223846793005L)
-        val weights = ranked.map { LearningDistanceWeight.weight(snapshot.profile.level, it.difficulty) }
-        return LearningDistanceWeight.drawIndex(weights, kotlin.random.Random(seed).nextDouble())?.let { ranked[it] }
+        val seed = (snapshot.calibration?.seed ?: snapshot.profile.createdAt) xor
+            (sequence * 6364136223846793005L) xor -7046029254386353131L
+        val random = kotlin.random.Random(seed)
+        val effectiveWeights = if (weights.any { it > 0.0 }) weights else List(grades.size) { 1.0 }
+        val grade = grades[requireNotNull(LearningDistanceWeight.drawIndex(effectiveWeights, random.nextDouble()))]
+        val candidates = groups.getValue(grade).sortedWith(compareBy<Word>({ it.rank }, { it.id }))
+        if (candidates.size == 1) return candidates[0]
+        // Mildly prefer more frequent words within the band without turning the stream into a fixed list.
+        val wordWeights = List(candidates.size) { index ->
+            1.0 - 0.5 * index / (candidates.size - 1).toDouble()
+        }
+        val chosen = LearningDistanceWeight.drawIndex(wordWeights, random.nextDouble()) ?: 0
+        return candidates[chosen]
     }
 
     fun recordAnswer(snapshot: LearningSnapshot, wordId: String, known: Boolean): AnswerResult {
-        val word = requireNotNull(snapshot.words.find { it.id == wordId }) { "词库中不存在该单词：$wordId" }
+        val words = indexedWords(snapshot)
+        val word = requireNotNull(words[wordId]) { "词库中不存在该单词：$wordId" }
         val existing = snapshot.progress.find { it.wordId == wordId }
         val old = existing ?: ReviewProgress(wordId)
         val now = clock()
         val sequence = snapshot.profile.totalAnswers + 1
-        val streak = if (known) old.consecutiveKnown + 1 else 0
-        val streakStart = if (known) old.knownStreakStartedAt ?: now else null
-        val mastered = old.isMastered || old.correctCount + (if (known) 1 else 0) >= 2
-        val interval = if (known) KNOWN_REVIEW_DELAY else REVIEW_DELAY
+        val spacedRecognition = known && (old.answerCount == 0 || now >= reviewEligibleAt(old))
+        val streak = when {
+            !known -> 0
+            spacedRecognition -> old.consecutiveKnown + 1
+            else -> old.consecutiveKnown
+        }
+        val streakStart = when {
+            !known -> null
+            spacedRecognition -> old.knownStreakStartedAt ?: now
+            else -> old.knownStreakStartedAt
+        }
+        // A consolidation milestone requires spaced, consecutive recognition, not
+        // two lifetime button presses. Forgetting reopens the learning cycle.
+        val mastered = known && (old.isMastered || (spacedRecognition &&
+            streak >= MASTERY_STREAK && streakStart != null && now - streakStart >= MASTERY_MIN_SPAN))
+        val interval = if (known) knownReviewInterval(streak) else REVIEW_DELAY
+        val nextReview = if (known && !spacedRecognition) reviewEligibleAt(old) else now + interval
         val updatedProgress = old.copy(
             correctCount = old.correctCount + if (known) 1 else 0,
             incorrectCount = old.incorrectCount + if (known) 0 else 1,
@@ -186,22 +227,17 @@ class LearningScheduler(
             lastUnknownAt = if (known) old.lastUnknownAt else now,
             knownStreakStartedAt = streakStart,
             masteredAt = if (mastered) old.masteredAt ?: now else null,
-            nextReviewAt = now + interval,
+            nextReviewAt = nextReview,
             lastAnsweredSequence = sequence,
             retryAfterSequence = sequence,
         )
         val log = AnswerLog(sequence, wordId, known, now)
         val independentAnswer = old.answerCount == 0 && snapshot.calibration?.wordIds?.contains(wordId) != true &&
             snapshot.logs.none { it.wordId == wordId }
-        // Mastery earns one review reward. Retained logs also protect against a stale
-        // or missing progress row making a historically mastered word earn it again.
-        val reviewMastery = known && old.answerCount > 0 && !old.isMastered && updatedProgress.isMastered &&
-            snapshot.logs.count { it.wordId == wordId && it.known } < 2
         val updatedProfile = snapshot.profile.copy(
-            level = if ((independentAnswer && known) || reviewMastery) {
-                LearningDistanceWeight.rewardedLevel(snapshot.profile.level, word.difficulty)
-            } else if (independentAnswer) {
-                val words = indexedWords(snapshot)
+            // Both first-encounter outcomes use the same bounded recognition model.
+            // Reviews are repeated evidence about one word, so never add ability points.
+            level = if (independentAnswer) {
                 val history = independentLearningLogs(snapshot).takeLast(20).map {
                     RecognitionEvidence(words.getValue(it.wordId).difficulty.toDouble(), it.known)
                 }
@@ -225,13 +261,9 @@ class LearningScheduler(
         progress: Map<String, ReviewProgress>,
         now: Long,
     ): List<CalibrationAnswer> {
-        val ids = snapshot.words.mapTo(HashSet()) { it.id }
-        // Calibration probes are a separate diagnostic sample. Returning an unknown
-        // probe five minutes later (the normal review delay) mixed level-2 probes into
-        // a level-8 learning stream right after calibration. The documented contract
-        // is one day for both answers, so the first normal session stays coherent.
+        val wordsById = indexedWords(snapshot)
         return snapshot.calibration?.answers.orEmpty().filter {
-            it.wordId in ids && it.wordId !in snapshot.excludedWordIds &&
+            it.wordId in wordsById && it.wordId !in snapshot.excludedWordIds &&
                 now - it.answeredAt >= CALIBRATION_RETURN_DELAY &&
                 (progress[it.wordId]?.answerCount ?: 0) == 0
         }.distinctBy { it.wordId }
@@ -250,21 +282,30 @@ class LearningScheduler(
 
     private fun calibrationWords(snapshot: LearningSnapshot): List<Word> {
         val retired = snapshot.progress.filter { it.isMastered }.mapTo(HashSet()) { it.wordId }
-        return snapshot.words.filterNot { it.id in snapshot.excludedWordIds || it.id in retired }.distinctBy { it.id }
+        return snapshot.words.filterNot { !it.studyHeadword || it.id in snapshot.excludedWordIds || it.id in retired }.distinctBy { it.id }
     }
 
-    fun reviewEligibleAt(state: ReviewProgress): Long =
-        if (state.isMastered) Long.MAX_VALUE else state.lastReviewedAt?.let {
-            // Historical counts also honor the new policy without deleting records.
-            val lastWasKnown = state.correctCount > 0 && (state.consecutiveKnown > 0 || state.lastUnknownAt == null || state.lastUnknownAt < it)
-            it + if (lastWasKnown) KNOWN_REVIEW_DELAY else REVIEW_DELAY
-        } ?: state.nextReviewAt
+    fun reviewEligibleAt(state: ReviewProgress): Long {
+        // Early recognition is logged without postponing an already assigned review.
+        if (state.nextReviewAt > 0L) return state.nextReviewAt
+        val last = state.lastReviewedAt ?: return state.nextReviewAt
+        val lastWasKnown = state.correctCount > 0 && (state.consecutiveKnown > 0 ||
+            state.lastUnknownAt == null || state.lastUnknownAt < last)
+        val interval = if (lastWasKnown) knownReviewInterval(state.consecutiveKnown.coerceAtLeast(1)) else REVIEW_DELAY
+        return last + interval
+    }
 
     private fun isReviewReady(state: ReviewProgress, now: Long): Boolean {
-        if (state.answerCount == 0 || state.isMastered) return false
-        // Apply recognition cooldown and retirement to existing schedules on upgrade.
-        // Keep the original timestamps and all learning history intact.
+        if (state.answerCount == 0) return false
         return now >= reviewEligibleAt(state)
+    }
+
+    private fun orderedLogs(snapshot: LearningSnapshot): List<AnswerLog> {
+        val logs = snapshot.logs
+        for (i in 1 until logs.size) {
+            if (logs[i].sequence < logs[i - 1].sequence) return logs.sortedBy { it.sequence }
+        }
+        return logs
     }
 
     private fun firstEncounterLogs(snapshot: LearningSnapshot, orderedLogs: List<AnswerLog>): List<AnswerLog> {
@@ -273,21 +314,53 @@ class LearningScheduler(
         return orderedLogs.filter { log -> seen.add(log.wordId) && log.sequence > start }
     }
 
-    private fun independentLearningLogs(
+    private data class LogHistoryContext(
+        val diagnosticIds: Set<String>,
+        val missingHistory: Set<String>,
+    )
+
+    private fun buildLogHistoryContext(
         snapshot: LearningSnapshot,
-        orderedLogs: List<AnswerLog> = snapshot.logs.sortedBy { it.sequence },
-    ): List<AnswerLog> {
+        orderedLogs: List<AnswerLog>,
+    ): LogHistoryContext {
         val diagnosticIds = snapshot.calibration?.wordIds.orEmpty().toSet()
-        val words = indexedWords(snapshot)
         val loggedCounts = orderedLogs.groupingBy { it.wordId }.eachCount()
         // Imported progress can predate the retained logs. Treat that word as a review
         // instead of mistaking the first surviving review for independent evidence.
         val missingHistory = snapshot.progress.filter {
             it.answerCount > (loggedCounts[it.wordId] ?: 0)
         }.mapTo(HashSet()) { it.wordId }
+        return LogHistoryContext(diagnosticIds, missingHistory)
+    }
+
+    private fun independentLearningLogs(
+        snapshot: LearningSnapshot,
+        orderedLogs: List<AnswerLog> = orderedLogs(snapshot),
+        context: LogHistoryContext = buildLogHistoryContext(snapshot, orderedLogs),
+    ): List<AnswerLog> {
+        val words = indexedWords(snapshot)
         return firstEncounterLogs(snapshot, orderedLogs).filter {
-            it.wordId !in diagnosticIds && it.wordId !in missingHistory && it.wordId in words
+            it.wordId !in context.diagnosticIds && it.wordId !in context.missingHistory && it.wordId in words
         }
+    }
+
+    private fun recentCardKinds(
+        snapshot: LearningSnapshot,
+        orderedLogs: List<AnswerLog>,
+        context: LogHistoryContext = buildLogHistoryContext(snapshot, orderedLogs),
+    ): List<LearningCardKind> {
+        if (orderedLogs.isEmpty()) return emptyList()
+        val seen = HashSet<String>()
+        val start = snapshot.calibration?.learningStartSequence ?: snapshot.profile.resetCalibrationSinceSequence
+        val limit = maxOf(LearningStreamPolicy.MAX_CONSECUTIVE_NEW, LearningStreamPolicy.MAX_CONSECUTIVE_REVIEW)
+        val tail = ArrayDeque<LearningCardKind>(limit + 1)
+        for (log in orderedLogs) {
+            val isNew = seen.add(log.wordId) && log.sequence > start &&
+                log.wordId !in context.diagnosticIds && log.wordId !in context.missingHistory
+            if (tail.size == limit) tail.removeFirst()
+            tail.addLast(if (isNew) LearningCardKind.NEW else LearningCardKind.REVIEW)
+        }
+        return tail.toList()
     }
 
     /** Select within each band so rich content in easier bands cannot hide the harder bands.
@@ -460,20 +533,32 @@ class LearningScheduler(
         val samples = abilitySamples(snapshot)
         if (samples.isEmpty()) return "样本不足，暂不能判断词汇水平。"
         return java.lang.String.format(java.util.Locale.ROOT,
-            "当前参考 %d 个独立词的自报认识结果。持续认识更多难词或不认识基础词时，水平会加快调整；表现稳定时小步更新，单题最多变化 0.12 级。复习同一词不重复计入。难度尚未经实测标定，仅用于安排学习；不是词汇量或考试等级。",
-            samples.size)
+            "当前参考 %d 个独立词的自报认识结果。正式学习仅根据独立新词的首次回答调整水平，认识和不认识使用同一模型，单题最多变化 %.2f 级；复习不改变能力等级。首次校准单独估计起点，不受该单题上限约束。难度尚未经实测标定，仅用于安排学习；不是词汇量或考试等级。",
+            samples.size, LearningAbilityUpdater.MAX_STEP)
     }
 
     private data class AbilitySample(val difficulty: Double, val known: Boolean, val weight: Double = 1.0)
     private data class AbilityEstimate(val level: Double, val deviation: Double)
 
     companion object {
-        const val MASTERY_STREAK = 2
+        const val MASTERY_STREAK = 3
+        const val MASTERY_MIN_SPAN = 24 * 60 * 60_000L
+
+        /** Fixed initial steps, then long-term maintenance; failures restart at five minutes. */
+        internal fun knownReviewInterval(streak: Int): Long = when (streak.coerceAtLeast(1)) {
+            1 -> KNOWN_REVIEW_DELAY
+            2 -> 24 * 60 * 60_000L
+            3 -> 3 * 24 * 60 * 60_000L
+            4 -> 7 * 24 * 60 * 60_000L
+            5 -> 14 * 24 * 60 * 60_000L
+            6 -> 30 * 24 * 60 * 60_000L
+            7 -> 60 * 24 * 60 * 60_000L
+            else -> 90 * 24 * 60 * 60_000L
+        }
         const val KNOWN_REVIEW_DELAY = 60 * 60_000L
         const val CALIBRATION_RETURN_DELAY = 24 * 60 * 60_000L
         const val INITIAL_LEVEL = 3.0
         const val REVIEW_DELAY = 5 * 60_000L
-        const val REVIEW_PROBABILITY = .40
         private const val CALIBRATION_COMFORT_STRETCH = .3
         private const val CALIBRATION_COMFORT_JITTER = .4
         const val MIN_PLACEMENT_SAMPLES = 20

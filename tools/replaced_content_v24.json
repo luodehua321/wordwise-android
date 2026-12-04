@@ -1,0 +1,88 @@
+[
+  {
+    "wordId": "headband",
+    "original": {
+      "en": "the earphones were held in place by a headband",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-03507186-n · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-03507186-n",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "reason": "用完整句展示常用的头带义，旧片段保留在归档中。"
+  },
+  {
+    "wordId": "likable",
+    "original": {
+      "en": "Tom's a likable guy.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #1526170 (Spamster) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/1526170",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "原两句仅为同一内容的缩写变体。"
+  },
+  {
+    "wordId": "hazelnut",
+    "original": {
+      "en": "The squirrel ate the hazelnuts.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #2342653 (Hybrid) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/2342653",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "原两句只在榛子单复数上有差别。"
+  },
+  {
+    "wordId": "foolishly",
+    "original": {
+      "en": "I started to think I'd behaved foolishly.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #10185236 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/10185236",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "用不同语境替换同义重复的表现愚蠢例句。"
+  },
+  {
+    "wordId": "clumsily",
+    "original": {
+      "en": "he snatched the bills clumsily",
+      "zh": "",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-00191871-r · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-00191871-r",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "reason": "原片段缺少上下文，bills可指账单或钞票，避免臆测。"
+  },
+  {
+    "wordId": "defrost",
+    "original": {
+      "en": "We need to defrost our refrigerator.",
+      "zh": "",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #8375128 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/8375128",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "原两句只改变人称和物主代词，替换为食物解冻的不同语境。"
+  },
+  {
+    "wordId": "congratulation",
+    "original": {
+      "en": "Please accept my congratulation on your new job.",
+      "zh": "请接受我对你获得新工作的祝贺。",
+      "source": "AI辅助原创例句 v24 · CC0",
+      "attribution": "项目原创（AI辅助，CC0）",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "generationDisclosure": "AI-assisted original example and translation; not independently expert reviewed."
+    },
+    "reason": "将不自然的单数搭配改为更自然的英文表达。"
+  }
+]

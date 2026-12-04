@@ -1,0 +1,1360 @@
+[
+  {
+    "wordId": "material",
+    "original": {
+      "en": "She's collecting material for a book.",
+      "zh": "她为一本书收集材料。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #575318 (FeuDRenais2) & #333927 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/575318",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/333927",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "example",
+    "original": {
+      "en": "You should set a good example for your children.",
+      "zh": "你应该给你的孩子们树立好榜样。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #734201 (darinmex) & #5900381 (verdastelo9604)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/734201",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/5900381",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "yourself",
+    "original": {
+      "en": "Did you plan to eat all of that yourself?",
+      "zh": "你打算自己一人把它全部吃了吗？",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4922501 (catapri) & #5096428 (mirrorvan)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/4922501",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/5096428",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "bike",
+    "original": {
+      "en": "I will give you a bike for your birthday.",
+      "zh": "你生日的时候，我送你一辆自行车。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #386695 (Mouseneb) & #334048 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/386695",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/334048",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "future",
+    "original": {
+      "en": "What would you like to do in the future?",
+      "zh": "以后打算干什么？",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2420457 (CK) & #4759995 (ryanwoo)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/2420457",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/4759995",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "shoulder",
+    "original": {
+      "en": "He put his hand gently on her shoulder.",
+      "zh": "他把他的手溫柔地放在她的肩上。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #838692 (Scott) & #766401 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/838692",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/766401",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "white",
+    "original": {
+      "en": "I have a black and a white dog.",
+      "zh": "我有一只黑狗和一只白狗。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #248694 (CK) & #5762989 (verdastelo9604)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/248694",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/5762989",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "animal",
+    "original": {
+      "en": "Man is the only animal that can speak.",
+      "zh": "人是唯一会说话的动物。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #270275 (CK) & #375372 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/270275",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/375372",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "today",
+    "original": {
+      "en": "I need to go home a little early today.",
+      "zh": "我今天要早点回家。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #427891 (CM) & #427894 (GlossaMatik)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/427891",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/427894",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "guy",
+    "original": {
+      "en": "Tom was the only guy in the class.",
+      "zh": "汤姆是这个班级里唯一的男生。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2609486 (WestofEden) & #2609501 (fenfang557)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/2609486",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/2609501",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "imagine",
+    "original": {
+      "en": "Can you imagine walking on the moon?",
+      "zh": "你可以想象在月球上行走吗？",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #238818 (CK) & #332556 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/238818",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/332556",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "explained",
+    "original": {
+      "en": "He explained the literal meaning of the sentences.",
+      "zh": "他解释了句子的字面意思。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #305848 (CK) & #7772575 (jiangche)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/305848",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/7772575",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "umbrella",
+    "original": {
+      "en": "I almost left my umbrella on the train.",
+      "zh": "我幾乎把我的雨傘忘在火車上。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #549662 (CK) & #727495 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/549662",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/727495",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "title",
+    "original": {
+      "en": "What's the title of your new book?",
+      "zh": "你新書的書名是什麼？",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5490606 (Mar1L) & #5452170 (egg0073)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/5490606",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/5452170",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "fit",
+    "original": {
+      "en": "There were no hats in that store that fit me.",
+      "zh": "那個店裡沒有合我尺寸的帽子。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #67909 (CK) & #2661328 (cienias)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/67909",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/2661328",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "sample",
+    "original": {
+      "en": "The sample isn't pure enough.",
+      "zh": "样本不够纯净。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7492892 (CK) & #1787958 (sadhen)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/7492892",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/1787958",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "round",
+    "original": {
+      "en": "This mountain is covered with snow all year round.",
+      "zh": "这座山全年覆盖着雪。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1184171 (mookeee) & #465936 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/1184171",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/465936",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "feature",
+    "original": {
+      "en": "It's not a bug. It's an undocumented feature.",
+      "zh": "这不是一个漏洞，而是一个没有写进文档的特性。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10077792 (CK) & #480651 (biglion)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/10077792",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/480651",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "golden",
+    "original": {
+      "en": "Speech is silver, silence is golden.",
+      "zh": "开口是银，沉默是金。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #320462 (Vortarulo) & #4182617 (ekgermana)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/320462",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/4182617",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "lake",
+    "original": {
+      "en": "There are a lot of fish in this lake.",
+      "zh": "这湖里有许多鱼。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1123803 (CM) & #2029376 (ydcok)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/1123803",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/2029376",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "newspaper",
+    "original": {
+      "en": "My father often reads the newspaper during meals.",
+      "zh": "我父亲经常在吃饭时读报纸。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #394111 (CK) & #5911731 (verdastelo9604)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/394111",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/5911731",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "suspect",
+    "original": {
+      "en": "I suspect Tom is tired of doing that.",
+      "zh": "我怀疑汤姆已经厌烦这么做了。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7236666 (CK) & #9968808 (GlossaMatik)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/7236666",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/9968808",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "package",
+    "original": {
+      "en": "Did you get the package I sent you?",
+      "zh": "你收到我寄給你的包裹了嗎？",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #64261 (CK) & #874280 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/64261",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/874280",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "league",
+    "original": {
+      "en": "Tom is way out of your league.",
+      "zh": "汤姆远不是你能高攀得上的人。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #3442196 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3442196",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创复核 v14（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "diet",
+    "original": {
+      "en": "I think Tom should go on a diet.",
+      "zh": "我觉得汤姆需要减肥了。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3330585 (CK) & #8715847 (crescat)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3330585",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/8715847",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "shadow",
+    "original": {
+      "en": "She is afraid of her own shadow.",
+      "zh": "她害怕自己的影子。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #314637 (royhuggins) & #4262218 (notabene)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/314637",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/4262218",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "marketing",
+    "original": {
+      "en": "He's the manager of the marketing department.",
+      "zh": "他是营销部的负责人。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1442251 (Eldad) & #333101 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/1442251",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/333101",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "palm",
+    "original": {
+      "en": "I'm interested in palm reading.",
+      "zh": "我对掌上阅读很感兴趣。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6873078 (CK) & #1783873 (sadhen)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/6873078",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/1783873",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "worrying",
+    "original": {
+      "en": "It's no use worrying about it.",
+      "zh": "擔心它是沒有用的。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6351171 (CK) & #797028 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/6351171",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/797028",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "retired",
+    "original": {
+      "en": "When he retired, his son took over the business.",
+      "zh": "他退休的时候，他儿子接手了他的生意。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1211562 (alec) & #334035 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/1211562",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/334035",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "adjust",
+    "original": {
+      "en": "Our eyes take time to adjust to the darkness.",
+      "zh": "我们的眼睛需要时间来适应黑暗。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #23337 (CK) & #334396 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/23337",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/334396",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "gently",
+    "original": {
+      "en": "He put his hand gently on her shoulder.",
+      "zh": "他把他的手溫柔地放在她的肩上。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #838692 (Scott) & #766401 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/838692",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/766401",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "disorder",
+    "original": {
+      "en": "Tom thinks Mary may have an eating disorder.",
+      "zh": "汤姆认为玛丽可能有进食障碍。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3067225 (CK) & #10086141 (ColawithIce)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3067225",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/10086141",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "changing",
+    "original": {
+      "en": "I know that Tom is in his room changing clothes.",
+      "zh": "我知道汤姆在他房间里换衣服。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7509227 (CK) & #9961499 (GlossaMatik)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/7509227",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/9961499",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "killer",
+    "original": {
+      "en": "Tom had no idea that Mary was a serial killer.",
+      "zh": "汤姆不知道玛丽是个连环杀手。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1042558 (CK) & #8638443 (slo_oth)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/1042558",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/8638443",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "cucumber",
+    "original": {
+      "en": "I was cool as a cucumber.",
+      "zh": "我镇定自若。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #262174 (CM) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/262174",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "soccer",
+    "original": {
+      "en": "I thought Tom had a soccer game tonight.",
+      "zh": "我以为汤姆今晚有足球比赛。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1961464 (CK) & #5091639 (mirrorvan)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/1961464",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/5091639",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "junior",
+    "original": {
+      "en": "I'm a junior high school student.",
+      "zh": "我是個國中生。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #252301 (CK) & #881031 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/252301",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/881031",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "charger",
+    "original": {
+      "en": "Does anybody have a charger for an iPhone?",
+      "zh": "有人有 iPhone 充电器吗？",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #8246172 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/8246172",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "litre",
+    "original": {
+      "en": "This bottle holds two litres of water.",
+      "zh": "这个瓶子能装两升水。",
+      "source": "Open Dictionary v2.0（基于维基词典的机器扩写）",
+      "attribution": "ahpxex/open-dictionary contributors and Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "translationSourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceEntryId": "f3aea7c8-b4c5-5172-9cea-8df4d416f03c",
+      "sourceSenseId": "s1",
+      "sourcePos": "noun",
+      "sourceSnapshotSHA256": "95026a4b78aa83f1f32481e8ff30ea3f7d942b648b3d6e66ef64ca3a194cb66e",
+      "sourceHeadwordUrl": "https://en.wiktionary.org/wiki/litre",
+      "generationDisclosure": "Public dataset: Wiktionary-grounded model-generated learner content."
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "profile",
+    "original": {
+      "en": "I try to keep a low profile.",
+      "zh": "我尽量保持低调。",
+      "source": "Tatoeba / ManyThings.org · 英文原句 · 中文译文为项目原创",
+      "attribution": "Tatoeba #5655323 (CK) · ManyThings.org · CC BY 2.0 FR · 中文译文：项目原创（CC0）",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/5655323",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "confident",
+    "original": {
+      "en": "I'm fairly confident I can do that.",
+      "zh": "我相当有自信我能做到这一点。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6866193 (CK) & #8792042 (slo_oth)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/6866193",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/8792042",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "swear",
+    "original": {
+      "en": "I swear I'll never do such a thing.",
+      "zh": "我發誓我不會做這種事。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7810502 (CM) & #5617156 (verdastelo9604)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/7810502",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/5617156",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "atmosphere",
+    "original": {
+      "en": "This place has a mysterious atmosphere.",
+      "zh": "这个地方有一种神秘的气氛。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2105 (CK) & #1778272 (sadhen)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/2105",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/1778272",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "headphone",
+    "original": {
+      "en": "Put your headphones on and listen to this.",
+      "zh": "戴上耳机，听听这个。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #10847636 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/10847636",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创复核 v14（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "contrasting",
+    "original": {
+      "en": "The report is contrasting the two approaches.",
+      "zh": "这份报告正在比较这两种方法。",
+      "source": "Open Dictionary v2.0（基于维基词典的机器扩写）",
+      "attribution": "ahpxex/open-dictionary contributors and Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "translationSourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceEntryId": "c9280b1b-71ab-5967-805e-fb01d8e24cef",
+      "sourceSenseId": "s1",
+      "sourcePos": "verb",
+      "sourceSnapshotSHA256": "95026a4b78aa83f1f32481e8ff30ea3f7d942b648b3d6e66ef64ca3a194cb66e",
+      "sourceHeadwordUrl": "https://en.wiktionary.org/wiki/contrasting",
+      "generationDisclosure": "Public dataset: Wiktionary-grounded model-generated learner content."
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "mailbox",
+    "original": {
+      "en": "I found your letter in the mailbox.",
+      "zh": "我在信箱中發現了你的信件。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #71515 (CK) & #805032 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/71515",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/805032",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "medal",
+    "original": {
+      "en": "Who do you think will win the gold medal?",
+      "zh": "你觉得谁会赢得金牌？",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #3058823 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3058823",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创复核 v14（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "screenshot",
+    "original": {
+      "en": "Please send me a screenshot of the error message.",
+      "zh": "请给我发一张错误信息的截图。",
+      "source": "Open Dictionary v2.0（基于维基词典的机器扩写）",
+      "attribution": "ahpxex/open-dictionary contributors and Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "translationSourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceEntryId": "d796f904-c174-5988-b5bc-560b4eb3fbcb",
+      "sourceSenseId": "s1",
+      "sourcePos": "noun",
+      "sourceSnapshotSHA256": "95026a4b78aa83f1f32481e8ff30ea3f7d942b648b3d6e66ef64ca3a194cb66e",
+      "sourceHeadwordUrl": "https://en.wiktionary.org/wiki/screenshot",
+      "generationDisclosure": "Public dataset: Wiktionary-grounded model-generated learner content."
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "worried",
+    "original": {
+      "en": "I know Tom is a little worried.",
+      "zh": "我知道汤姆有点担心。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7520267 (CK) & #9959026 (GlossaMatik)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/7520267",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/9959026",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "sweat",
+    "original": {
+      "en": "He wiped the sweat from his face.",
+      "zh": "他擦去了脸上的汗水。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #387581 (Mouseneb) & #366890 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/387581",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/366890",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "distribute",
+    "original": {
+      "en": "We would like to distribute your product in Japan.",
+      "zh": "我们希望在日本代理你们的产品。",
+      "source": "Tatoeba / ManyThings.org · 英文原句 · 中文译文为项目原创",
+      "attribution": "Tatoeba #20160 (CK) · ManyThings.org · CC BY 2.0 FR · 中文译文：项目原创（CC0）",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/20160",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "balcony",
+    "original": {
+      "en": "The family eats breakfast on the balcony.",
+      "zh": "一家人在陽臺上吃早飯。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1126350 (CK) & #9037057 (xjjAstrus)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/1126350",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/9037057",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "mayor",
+    "original": {
+      "en": "Tom is going to run for mayor.",
+      "zh": "湯姆要競選市長。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3444540 (CK) & #5558542 (verdastelo9604)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3444540",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/5558542",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "taxpayer",
+    "original": {
+      "en": "It's a waste of taxpayers' money.",
+      "zh": "这是在浪费纳税人的钱。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #11895503 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/11895503",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创复核 v14（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "chopped",
+    "original": {
+      "en": "Tom chopped some firewood with his axe.",
+      "zh": "汤姆用斧头劈了一些柴。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #6568978 (Hybrid) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/6568978",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "recognition",
+    "original": {
+      "en": "She gave me a smile of recognition.",
+      "zh": "她給了我一個認可的微笑。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #249547 (CK) & #805222 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/249547",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/805222",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "influential",
+    "original": {
+      "en": "He's very influential in the world of medicine.",
+      "zh": "他在医学界有很大的影响力。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #509646 (darinmex) & #408847 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/509646",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/408847",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "comply",
+    "original": {
+      "en": "I can't comply with your request.",
+      "zh": "我不能答应你的要求。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #6873327 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/6873327",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "loving",
+    "original": {
+      "en": "They are peace-loving people.",
+      "zh": "他们是热爱和平的人。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #659815 (xiuqin) & #332441 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/659815",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/332441",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "specialty",
+    "original": {
+      "en": "Fashion isn't my specialty.",
+      "zh": "时装不是我的天分。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7493075 (CK) & #920833 (GlossaMatik)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/7493075",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/920833",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "zucchini",
+    "original": {
+      "en": "I added sliced zucchini to the soup.",
+      "zh": "我在汤里加了切片的西葫芦。",
+      "source": "Open Dictionary v2.0（基于维基词典的机器扩写）",
+      "attribution": "ahpxex/open-dictionary contributors and Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "translationSourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceEntryId": "72de2ccb-77ac-5406-85d9-cc969722e8d5",
+      "sourceSenseId": "s2",
+      "sourcePos": "noun",
+      "sourceSnapshotSHA256": "95026a4b78aa83f1f32481e8ff30ea3f7d942b648b3d6e66ef64ca3a194cb66e",
+      "sourceHeadwordUrl": "https://en.wiktionary.org/wiki/zucchini",
+      "generationDisclosure": "Public dataset: Wiktionary-grounded model-generated learner content."
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "bug",
+    "original": {
+      "en": "It's not a bug. It's an undocumented feature.",
+      "zh": "这不是一个漏洞，而是一个没有写进文档的特性。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #10077792 (CK) & #480651 (biglion)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/10077792",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/480651",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "stun",
+    "original": {
+      "en": "Everybody in the room was stunned by what happened.",
+      "zh": "屋裡人都被發生的事驚住了。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8177959 (CK) & #9584507 (verdastelo9604)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/8177959",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/9584507",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "pioneer",
+    "original": {
+      "en": "He was a pioneer in this field.",
+      "zh": "他是这个领域的先驱。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #737655 (Eldad) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/737655",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "pub",
+    "original": {
+      "en": "I suspect that they water down the beer in that pub.",
+      "zh": "我怀疑那家酒馆的啤酒兑水了。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7236468 (CK) & #7773128 (jiangche)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/7236468",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/7773128",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "carve",
+    "original": {
+      "en": "The boy carved his name into the tree.",
+      "zh": "男孩把他的名字刻在树上。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #657396 (CS) & #3487188 (GlossaMatik)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/657396",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/3487188",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "fancy",
+    "original": {
+      "en": "Tom and Mary stayed in a fancy hotel.",
+      "zh": "汤姆和玛丽入住了一家高档酒店。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5999506 (Hybrid) & #8709512 (crescat)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/5999506",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/8709512",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "bass",
+    "original": {
+      "en": "Tom plays bass guitar in our band.",
+      "zh": "汤姆在我们乐队弹贝斯。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #5481470 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/5481470",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "physically",
+    "original": {
+      "en": "He was there physically, but not mentally.",
+      "zh": "他人在那里，心却不在那里。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #2698919 (WestofEden) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/2698919",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创复核 v16（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "beast",
+    "original": {
+      "en": "The lion is the king of beasts.",
+      "zh": "狮子是万兽之王。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #29839 (CK) & #784072 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/29839",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/784072",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "calendar",
+    "original": {
+      "en": "She hung the calendar on the wall.",
+      "zh": "她把日曆掛在牆上了。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #311091 (CK) & #894001 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/311091",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/894001",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "derive",
+    "original": {
+      "en": "Many English words are derived from Latin.",
+      "zh": "許多英文單字源自於拉丁文。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #26344 (kebukebu) & #761263 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/26344",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/761263",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "textbook",
+    "original": {
+      "en": "Tom told me he had lost his textbook.",
+      "zh": "汤姆告诉我他丢了课本。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7218476 (CK) & #4764573 (ryanwoo)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/7218476",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/4764573",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "seller",
+    "original": {
+      "en": "His new novel has become a best-seller.",
+      "zh": "他的新小说已经成为畅销书。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #1419974 (Chrikaru) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/1419974",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "intelligent",
+    "original": {
+      "en": "He is not as intelligent as his brother.",
+      "zh": "他沒有他弟弟聰明。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #808757 (willhite2) & #810081 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/808757",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/810081",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "forge",
+    "original": {
+      "en": "Tom admitted he forged the check.",
+      "zh": "汤姆承认自己伪造了那张支票。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #5700956 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/5700956",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "offend",
+    "original": {
+      "en": "Tom didn't mean to offend you.",
+      "zh": "湯姆沒想冒犯你。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #11290576 (Ergulis) & #13137912 (LeviHighway)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/11290576",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/13137912",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "envelope",
+    "original": {
+      "en": "I forgot to stick a stamp on the envelope.",
+      "zh": "我忘记在信封上贴邮票了。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5269877 (Lindoula) & #342838 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/5269877",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/342838",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "stamp",
+    "original": {
+      "en": "I forgot to stick a stamp on the envelope.",
+      "zh": "我忘记在信封上贴邮票了。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5269877 (Lindoula) & #342838 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/5269877",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/342838",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "learner",
+    "original": {
+      "en": "I know Tom is a quick learner.",
+      "zh": "我知道汤姆学东西很快。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #7520574 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/7520574",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "scare",
+    "original": {
+      "en": "I didn't mean to scare you.",
+      "zh": "我沒想要嚇你。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2290419 (CK) & #13138187 (LeviHighway)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/2290419",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/13138187",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "disturbing",
+    "original": {
+      "en": "I hope I'm not disturbing you.",
+      "zh": "我希望没打扰到你吧？",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #64437 (CK) & #336700 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/64437",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/336700",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "payroll",
+    "original": {
+      "en": "the company had a long payroll",
+      "zh": "这家公司的雇员名单很长。",
+      "source": "Open English WordNet 2025",
+      "attribution": "Open English WordNet team · Princeton WordNet · oewn-13433894-n · CC BY 4.0",
+      "sourceUrl": "https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition",
+      "synsetId": "oewn-13433894-n",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "hostel",
+    "original": {
+      "en": "Is there a youth hostel around here?",
+      "zh": "附近有没有青年旅舍？",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #568302 (CK) & #394981 (GlossaMatik)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/568302",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/394981",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "automobile",
+    "original": {
+      "en": "She was killed in an automobile accident.",
+      "zh": "她死於一場汽車車禍。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #314586 (CK) & #1589651 (tsayng)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/314586",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/1589651",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "loser",
+    "original": {
+      "en": "I know Tom is a bad loser.",
+      "zh": "我知道汤姆是个输不起的人。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #7521526 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/7521526",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "lazy",
+    "original": {
+      "en": "The quick brown fox jumped over the lazy brown dog.",
+      "zh": "身手矯健的棕狐狸躍過懶洋洋的棕狗。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #894824 (pauldhunt) & #13569215 (LeviHighway)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/894824",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/13569215",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "cocaine",
+    "original": {
+      "en": "Tom is addicted to cocaine.",
+      "zh": "汤姆对可卡因上瘾。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #3422346 (CK) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3422346",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "scrutiny",
+    "original": {
+      "en": "The downside of fame is scrutiny.",
+      "zh": "成名的坏处是会受到仔细审视。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #3898468 (patgfisher) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3898468",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "literal",
+    "original": {
+      "en": "He explained the literal meaning of the sentences.",
+      "zh": "他解释了句子的字面意思。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #305848 (CK) & #7772575 (jiangche)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/305848",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/7772575",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "underneath",
+    "original": {
+      "en": "I found the keys underneath the mat.",
+      "zh": "我在垫子下面找到了钥匙。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #3293837 (CM) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/3293837",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "sticky",
+    "original": {
+      "en": "This sticky liquid can be used as glue.",
+      "zh": "这种黏稠的液体可以当作胶水使用。",
+      "source": "Tatoeba / ManyThings.org · 英文原句",
+      "attribution": "Tatoeba #9801575 (AlanF_US) · ManyThings.org · CC BY 2.0 FR",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/9801575",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "translationCredit": "中文译文：项目原创 v17（CC0）",
+      "translationLicense": "CC0 1.0"
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "throng",
+    "original": {
+      "en": "She pushed through the throng to reach the exit.",
+      "zh": "她挤过人群，走向出口。",
+      "source": "Open Dictionary v2.0（基于维基词典的机器扩写）",
+      "attribution": "ahpxex/open-dictionary contributors and Wiktionary contributors · CC BY-SA 4.0",
+      "sourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "translationSourceUrl": "https://github.com/ahpxex/open-dictionary/releases/tag/v2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceEntryId": "60adfeee-ec96-5501-8d07-96cbe0f80e6c",
+      "sourceSenseId": "s1",
+      "sourcePos": "noun",
+      "sourceSnapshotSHA256": "95026a4b78aa83f1f32481e8ff30ea3f7d942b648b3d6e66ef64ca3a194cb66e",
+      "sourceHeadwordUrl": "https://en.wiktionary.org/wiki/throng",
+      "generationDisclosure": "Public dataset: Wiktionary-grounded model-generated learner content."
+    },
+    "reason": "两条例句语境重复；更换为不同语境的原创例句"
+  },
+  {
+    "wordId": "recognition",
+    "original": {
+      "en": "He gave me a smile of recognition.",
+      "zh": "他給了我一個認可的微笑。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #297747 (CK) & #805224 (Martha)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/297747",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/805224",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "纠正中文译文"
+  },
+  {
+    "wordId": "palm",
+    "original": {
+      "en": "I am interested in palm reading.",
+      "zh": "我对掌上阅读很感兴趣。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #266032 (CK) & #1783873 (sadhen)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/266032",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/1783873",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "纠正中文译文"
+  },
+  {
+    "wordId": "marrying",
+    "original": {
+      "en": "Tom told me that he has no intention of marrying you.",
+      "zh": "Tom告诉我他们有想要娶你的想法。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4837175 (Hybrid) & #4844729 (pig8322)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/4837175",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/4844729",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "纠正中文译文"
+  },
+  {
+    "wordId": "excused",
+    "original": {
+      "en": "You want to be excused from doing that, don't you?",
+      "zh": "你想通过做那件事而得到原谅是吗？",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6232650 (CK) & #8743655 (cxpadonis)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/6232650",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/8743655",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "纠正中文译文"
+  },
+  {
+    "wordId": "scores",
+    "original": {
+      "en": "His scores are always better than mine, even though he doesn't study very much.",
+      "zh": "他的分数总比我高，尽管他学习得少一点。",
+      "source": "Tatoeba / ManyThings.org",
+      "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #591214 (luwenzhuo) & #333649 (fucongcong)",
+      "sourceUrl": "https://tatoeba.org/en/sentences/show/591214",
+      "translationSourceUrl": "https://tatoeba.org/en/sentences/show/333649",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    "reason": "纠正中文译文"
+  },
+  {
+    "wordId": "fastest",
+    "originalMeaningZh": "a. 最快速的（far 的最高级）",
+    "reason": "fastest 是 fast 的最高级，不是 far 的最高级"
+  },
+  {
+    "wordId": "quickest",
+    "field": "synonyms",
+    "original": {
+      "word": "fastest",
+      "meaningZh": "a. 最快速的（far 的最高级）",
+      "senseEn": "most quickly",
+      "source": "Princeton WordNet 3.0 synset 00086685-adv",
+      "sourceUrl": "https://wordnet.princeton.edu/",
+      "note": "仅对应所列义项，不保证所有语境可互换。"
+    },
+    "reason": "同步修正 fastest 来源词形"
+  }
+]

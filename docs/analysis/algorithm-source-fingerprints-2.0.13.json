@@ -1,0 +1,19 @@
+{
+  "version": "2.0.13",
+  "sources": {
+    "app/src/main/java/com/yuxuan/lingo/domain/LearningScheduler.kt": "d567378bc6fbf763df51d0ae64bf722e0fbdc5e65b5d0b962fe1028f29332c9e",
+    "app/src/main/java/com/yuxuan/lingo/domain/LearningStreamPolicy.kt": "cff1e2c2be03499c77624029d61a9350b35ba45f454586c02cf238d7511dba12",
+    "app/src/main/java/com/yuxuan/lingo/domain/LearningDistanceWeight.kt": "370193cfecd470afaef3754fead7689c462d0c40b3331f76483b9815b033db1a",
+    "app/src/main/java/com/yuxuan/lingo/domain/LearningAbilityUpdater.kt": "ce7c0f520fa5f0e06bbc34b2d48330f09387a8c94f48b53dc18cc7dbd2633601",
+    "app/src/main/java/com/yuxuan/lingo/domain/Models.kt": "0ad56ea4b630ebf2f477f333ab127bc34a189a64592706aaedb84bd31c7f2bd4",
+    "app/src/main/java/com/yuxuan/lingo/data/RoomLearningRepository.kt": "445d9c621957fd15c72db5ba33e3bca21a906cd7b72dca2f3885a3d8b9295fa2",
+    "app/src/main/java/com/yuxuan/lingo/data/WordJsonCodec.kt": "5a404dde1ae1983ccfcdadfccb8f4e2ef8c2bb69488688f57049327e6726cc6d",
+    "app/src/main/java/com/yuxuan/lingo/MainViewModel.kt": "7d45a2df6eeacfe62b147a6e24c810c52fdcfef853ca4f93d75771174dfe4475",
+    "app/src/main/java/com/yuxuan/lingo/tracking/StudyClock.kt": "0d29a0c533cb1f275c45f68b79a94c3902e745cab878757ffeb3eabd6f8eb595",
+    "app/src/main/java/com/yuxuan/lingo/domain/StudyStreak.kt": "fbc36e39822ea8e61900b85eaa896eac11e8b2d9ee32d9d59867b01644b06253",
+    "app/src/main/java/com/yuxuan/lingo/domain/LearningLevel.kt": "d8e55d3993d5cfcb0f3acd6bb734fbf9dcbde064122ec384ed464923113e42f7",
+    "app/src/main/java/com/yuxuan/lingo/data/LearningDatabase.kt": "954cb0e2d5b636e6e2710f7fd872f943a34628e065956eb668e8cf13b700fd21",
+    "tools/vocabulary_levels.py": "bb7bbff6b846292b632bc2a2ac1133b3bd746c51bbb4748e6fece84993056343",
+    "tools/prepare_vocabulary.py": "19b884c0685ea9cf0fcc49b147928163801617501b74c254fd0f180f2941899f"
+  }
+}

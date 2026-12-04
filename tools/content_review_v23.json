@@ -1,0 +1,140 @@
+{
+  "meaningFixes": {
+    "koala": {
+      "meaningZh": "n. 考拉；树袋熊；无尾熊",
+      "reason": "原释义误写为袋熊；词库收录的中文维基词典词义为无尾熊、树袋熊、考拉。",
+      "previousMeaningZh": "n. 袋熊",
+      "previousPartOfSpeech": "n."
+    },
+    "hedgehog": {
+      "meaningZh": "n. 刺猬；（比喻）难相处的人；防卫森严的阵地",
+      "reason": "常见义为刺猬，和豪猪是不同动物；避免将少见用法当作常用同义词。",
+      "previousMeaningZh": "n. 豪猪, 刺猬, 难交朋友的人, 防卫森严的阵地",
+      "previousPartOfSpeech": "n."
+    },
+    "landline": {
+      "meaningZh": "n. 固定电话；陆上通信线路",
+      "reason": "补全与现有例句相符的固定电话常用义，并去除地平线误释。",
+      "previousMeaningZh": "n. 输送路线, 地上通讯线, 地平线",
+      "previousPartOfSpeech": "n."
+    },
+    "spender": {
+      "meaningZh": "n. 花钱的人；挥霍者",
+      "reason": "spender不必然指挥霍者；保留其特定语境中的贬义。",
+      "previousMeaningZh": "n. 挥霍者, 挥金如土的人",
+      "previousPartOfSpeech": "n."
+    },
+    "sunbathe": {
+      "meaningZh": "vi. 晒太阳；晒日光浴\nn. 日光浴",
+      "partOfSpeech": "vi. / n.",
+      "reason": "补全词库原有动词词形及英中例句所需的动词义，保留资料来源收录的名词义。",
+      "previousMeaningZh": "n. 日光浴",
+      "previousPartOfSpeech": "n."
+    }
+  },
+  "translations": {
+    "They were sunbathing on the beach.": "他们正在海滩上晒太阳。",
+    "When was the last time you used a landline?": "你上一次使用固定电话是什么时候？",
+    "We got rid of our landline a long time ago.": "我们很久以前就不再使用固定电话了。",
+    "I'm not a big spender.": "我花钱并不大手大脚。",
+    "My grandad is 90 years old.": "我的爷爷已经九十岁了。"
+  },
+  "addExamples": {
+    "I": [
+      {
+        "en": "I enjoy reading in the evening.",
+        "zh": "我喜欢在晚上读书。"
+      }
+    ],
+    "grandad": [
+      {
+        "en": "My grandad taught me to ride a bike.",
+        "zh": "爷爷教我骑自行车。"
+      }
+    ],
+    "neatness": [
+      {
+        "en": "I appreciate the neatness of your notes.",
+        "zh": "我很喜欢你笔记的整洁。"
+      },
+      {
+        "en": "The neatness of the room impressed our guests.",
+        "zh": "房间的整洁让客人印象深刻。"
+      }
+    ],
+    "likeable": [
+      {
+        "en": "The main character is likeable.",
+        "zh": "主角很讨喜。"
+      },
+      {
+        "en": "He is a friendly and likeable teacher.",
+        "zh": "他是一位友善、讨喜的老师。"
+      }
+    ],
+    "luckless": [
+      {
+        "en": "The luckless traveler missed the last train.",
+        "zh": "那位不幸的旅客错过了末班车。"
+      },
+      {
+        "en": "The luckless team lost in the final minute.",
+        "zh": "那支不幸的球队在最后一分钟输了比赛。"
+      }
+    ],
+    "paperboy": [
+      {
+        "en": "The paperboy delivers newspapers every morning.",
+        "zh": "报童每天早上送报纸。"
+      },
+      {
+        "en": "Our paperboy left the newspaper by the door.",
+        "zh": "我们的报童把报纸放在门边。"
+      }
+    ],
+    "babyhood": [
+      {
+        "en": "She lived in the village during her babyhood.",
+        "zh": "她在婴儿时期住在那个村庄。"
+      },
+      {
+        "en": "He spent his babyhood near the sea.",
+        "zh": "他在海边度过了婴儿时期。"
+      }
+    ],
+    "ladybird": [
+      {
+        "en": "A ladybird landed on the leaf.",
+        "zh": "一只瓢虫落在了叶子上。"
+      },
+      {
+        "en": "The child gently picked up a ladybird.",
+        "zh": "孩子轻轻地捧起了一只瓢虫。"
+      }
+    ]
+  },
+  "replaceExamples": {
+    "hedgehog": {
+      "oldEn": "The wildlife guide explained that this hedgehog was actually a porcupine.",
+      "en": "A hedgehog was hiding under the leaves.",
+      "zh": "一只刺猬藏在树叶下面。",
+      "reason": "旧句容易让学习者把刺猬和豪猪混为一谈。"
+    },
+    "joking": {
+      "oldEn": "You must be joking.",
+      "en": "She was only joking about the delay.",
+      "zh": "她只是在拿延误开玩笑。",
+      "reason": "旧句与同一词条的另一例句仅有末尾标点不同。"
+    }
+  },
+  "removeSynonyms": [
+    {
+      "word": "hedgehog",
+      "target": "porcupine"
+    },
+    {
+      "word": "porcupine",
+      "target": "hedgehog"
+    }
+  ]
+}

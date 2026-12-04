@@ -1,0 +1,41 @@
+{
+  "contentVersion": 33,
+  "runtimeFormatVersion": 6,
+  "wordCountBefore": 28167,
+  "wordCountAfter": 28043,
+  "studyHeadwordCount": 26710,
+  "nonHeadwordLookupCount": 1333,
+  "supplementalPronunciationCount": 2575,
+  "summary": {
+    "removedObsoleteOrNoise": 65,
+    "removedRedundantDerivatives": 223,
+    "danglingLinksCleaned": 416,
+    "addedNewWords": 164,
+    "explicitGlossAndPosRepaired": 11,
+    "personNameNoiseStripped": 5,
+    "pureInflectionRemovedFromDerivatives": 232,
+    "synonymConfusableOverlapResolved": 637,
+    "bidirectionalDerivativesAdded": 868,
+    "morphDerivativesAdded": 2385,
+    "upgradedShapeToCuratedConfusable": 32,
+    "curatedConfusablesAdded": 35,
+    "symmetricConfusablesAdded": 154,
+    "homophonesAdded": 38,
+    "shapeNeighborsAdded": 1108,
+    "demotedInflections": 19,
+    "demotedTransparentDerivatives": 318
+  },
+  "coverage": {
+    "pronunciationUs": 28043,
+    "pronunciationUk": 27275,
+    "examples": 23708,
+    "bilingualExamples": 21856,
+    "wordForms": 18333,
+    "derivatives": 15736,
+    "confusablesTotal": 13380,
+    "trueConfusables": 1801,
+    "shapeNeighbors": 12709,
+    "synonyms": 16047,
+    "collocations": 10262
+  }
+}

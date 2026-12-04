@@ -7,6 +7,18 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class LearningSchedulerTest {
+    @Test fun inflectionsAreExcludedFromNewCardsAndCalibrationButRemainReviewable() {
+        val base = word("like", 4)
+        val form = word("liked", 4).copy(studyHeadword = false)
+        val fresh = snapshot(listOf(base, form))
+        repeat(50) { sequence ->
+            assertEquals(base.id, scheduler.nextWord(fresh.copy(profile = fresh.profile.copy(totalAnswers = sequence.toLong())))?.id)
+            assertEquals(listOf(base.id), scheduler.createCalibration(fresh, "probe", sequence.toLong()).wordIds)
+        }
+        val review = fresh.copy(progress = listOf(ReviewProgress(form.id, incorrectCount = 1)))
+        assertEquals(form.id, scheduler.nextWord(review, true)?.id)
+    }
+
     @Test fun excludedWordsNeverReturnInNewReviewOrCalibrationPools() {
         val fresh = word("fresh", 4)
         val weak = word("weak", 4)
@@ -25,8 +37,6 @@ class LearningSchedulerTest {
         val calibration = base.copy(excludedWordIds = setOf(weak.id))
         assertEquals(listOf(fresh.id), scheduler.createCalibration(calibration, "safe", 123).wordIds)
     }
-
-
 
     private var now = Instant.parse("2026-10-23T09:00:00Z").toEpochMilli()
     private val scheduler = LearningScheduler({ now }, ZoneId.of("Asia/Shanghai"))
@@ -244,7 +254,7 @@ class LearningSchedulerTest {
 
     @Test fun calibrationCountsOnlyEligibleUniqueWordsAndFinishesWhenTheyRunOut() {
         val words = listOf(word("available", 3), word("excluded", 3), word("mastered", 3), word("available", 3))
-        var state = snapshot(words, listOf(ReviewProgress("mastered", correctCount = 2)))
+        var state = snapshot(words, listOf(ReviewProgress("mastered", correctCount = 3, masteredAt = now)))
             .copy(excludedWordIds = setOf("excluded"))
         state = state.copy(calibration = scheduler.createCalibration(state, "eligible", 731L))
         assertEquals(1, requireNotNull(state.calibration).targetSamples)
@@ -345,14 +355,6 @@ class LearningSchedulerTest {
         assertNotEquals("weak", scheduler.nextWord(state)?.id)
     }
 
-
-
-
-
-
-
-
-
     @Test fun unknownRequiresBothTimeAndCardSpacingDuringRapidStudy() {
         var state = snapshot(probeVocabulary()).let { it.copy(profile = it.profile.copy(level = 5.0)) }
         val first = scheduler.nextWord(state)!!
@@ -367,26 +369,10 @@ class LearningSchedulerTest {
         assertEquals(first.id, scheduler.nextWord(state, true)?.id)
     }
 
-
-
-
-
-
-
     @Test fun repeatedDisplayDoesNotRerollANewLearningWord() {
         val state = snapshot(probeVocabulary())
         assertEquals(scheduler.nextWord(state), scheduler.nextWord(state))
     }
-
-
-
-
-
-
-
-
-
-
 
     @Test fun undoAndCorrectedFirstAnswerUseExactlyOneIndependentObservation() {
         val before = snapshot(probeVocabulary()).let { it.copy(profile = it.profile.copy(level = 5.0)) }
@@ -467,16 +453,6 @@ class LearningSchedulerTest {
         assertTrue(scheduler.nextWord(state, true)?.id in setOf("weak", "strong"))
     }
 
-
-
-
-
-
-
-
-
-
-
     @Test fun exhaustedBandAdvancesAndEmptyVocabularyEndsCleanly() {
         val state = snapshot(listOf(word("easy"), word("next", 2)), listOf(
             ReviewProgress("easy", correctCount = 4, masteredAt = now, nextReviewAt = now + DAY)))
@@ -520,8 +496,6 @@ class LearningSchedulerTest {
         assertEquals(w.id, scheduler.nextWord(state)?.id)
     }
 
-
-
     @Test fun wholeBandRandomizationDiffersAcrossInstallationsAndIsStableOnRedisplay() {
         val pool = (1..300).map { word("word$it", 5, it) }
         val selected = (1..50).map { seed ->
@@ -535,7 +509,6 @@ class LearningSchedulerTest {
         assertTrue(selected.any { it > 40 })
     }
 
-
     @Test fun knownWaitsAnHourUnknownWaitsFiveMinutes() {
         for (known in listOf(true,false)) {
             val before=snapshot(listOf(word("sample",4)))
@@ -548,31 +521,41 @@ class LearningSchedulerTest {
             assertEquals("sample",scheduler.nextWord(after)?.id)
         }
     }
-    @Test fun twoTotalRecognitionsRetireEvenWithInterveningMistakes() {
-        var state=snapshot(listOf(word("sample",3)))
-        for(known in listOf(true,false,true)) {
-            state=state.apply(scheduler.recordAnswer(state,"sample",known));now+=3_600_000L
-        }
-        assertTrue(state.progress.single().isMastered)
-        now+=30*DAY
-        assertNull(scheduler.nextWord(state));assertNull(scheduler.nextWord(state,true))
-        assertEquals(0,scheduler.dueReviewCount(state))
+    @Test fun totalRecognitionsWithInterveningMistakesDoNotRetireAWord() {
+        var state = snapshot(listOf(word("sample", 3)))
+        state = state.apply(scheduler.recordAnswer(state, "sample", true))
+        now = state.progress.single().nextReviewAt
+        state = state.apply(scheduler.recordAnswer(state, "sample", false))
+        now = state.progress.single().nextReviewAt
+        state = state.apply(scheduler.recordAnswer(state, "sample", true))
+        assertEquals(2, state.progress.single().correctCount)
+        assertEquals(1, state.progress.single().consecutiveKnown)
+        assertFalse(state.progress.single().isMastered)
+        now = state.progress.single().nextReviewAt
+        assertEquals("sample", scheduler.nextWord(state)?.id)
+        assertEquals("sample", scheduler.nextWord(state, true)?.id)
+        assertEquals(1, scheduler.dueReviewCount(state))
     }
-    @Test fun historicalTwoRecognitionsAreAlsoRetiredAndCannotLapseBack() {
-        val state=snapshot(listOf(word("sample",3)),listOf(ReviewProgress("sample",correctCount=2,incorrectCount=5)))
-        assertNull(scheduler.nextWord(state))
-        assertTrue(scheduler.recordAnswer(state,"sample",false).progress.isMastered)
+
+    @Test fun historicalLifetimeRecognitionsDoNotPreventLapseOrReview() {
+        val state = snapshot(listOf(word("sample",3)), listOf(ReviewProgress("sample",correctCount=2,incorrectCount=5)))
+        assertFalse(state.progress.single().isMastered)
+        assertEquals("sample", scheduler.nextWord(state)?.id)
+        val forgotten = scheduler.recordAnswer(state, "sample", false).progress
+        assertFalse(forgotten.isMastered)
+        assertEquals(now + LearningScheduler.REVIEW_DELAY, forgotten.nextReviewAt)
     }
-    @Test fun mixedStreamHasFortyPercentDueUnfamiliarWords() {
+
+    @Test fun mixedStreamHasDefaultThirtyFivePercentDueUnfamiliarWords() {
         val state=snapshot(listOf(word("fresh",4),word("weak",4)),listOf(ReviewProgress("weak",incorrectCount=1,
             lastReviewedAt=now-LearningScheduler.REVIEW_DELAY,nextReviewAt=now)))
         var reviews=0
         repeat(10000) { i ->
             if(scheduler.nextWord(state.copy(profile=state.profile.copy(totalAnswers=i.toLong())))?.id=="weak")reviews++
         }
-        assertTrue("reviews=$reviews",reviews in 3800..4200)
+        assertTrue("reviews=$reviews",reviews in 3300..3700)
     }
-    @Test fun newWordsFollowDistanceWeightsAndStayStableOnRedisplay() {
+    @Test fun newWordsFollowSymmetricDistanceWeightsAndStayStableOnRedisplay() {
         val state=snapshot((1..10).map { word("grade$it", it) }).let { it.copy(profile=it.profile.copy(level=5.0)) }
         val counts = IntArray(11)
         repeat(10000) { i ->
@@ -582,11 +565,52 @@ class LearningSchedulerTest {
             assertTrue("new difficulty=${card.difficulty}", card.difficulty in 3..7)
             counts[card.difficulty]++
         }
-        for (grade in 3..7) {
-            val expected = maxOf(.1, abs(grade - 5).toDouble()) / 6.1
-            assertEquals("grade=$grade counts=${counts.toList()}", expected, counts[grade] / 10000.0,
-                if (grade == 5) .006 else .02)
+        val total = 1.0 / 9.0 + 1.0 / 3.0 + 1.0 + 1.0 / 3.0 + 1.0 / 9.0
+        for ((grade, w) in listOf(3 to 1.0 / 9.0, 4 to 1.0 / 3.0, 5 to 1.0, 6 to 1.0 / 3.0, 7 to 1.0 / 9.0)) {
+            assertEquals("grade=$grade counts=${counts.toList()}", w / total, counts[grade] / 10000.0, .025)
         }
+    }
+
+    @Test fun gradeDistributionIsIndependentOfPoolSizeAndStreamChoice() {
+        val words = (4..7).flatMap { grade -> (1..(grade - 3) * 7).map { word("g${grade}_$it", grade) } }
+        val state = snapshot(words + word("due", 5), listOf(ReviewProgress("due", incorrectCount = 1,
+            lastReviewedAt = now - LearningScheduler.REVIEW_DELAY, nextReviewAt = now)))
+            .let { it.copy(profile = it.profile.copy(level = 5.5)) }
+        val counts = IntArray(11)
+        var reviews = 0
+        repeat(20000) { i ->
+            val selected = requireNotNull(scheduler.nextWord(state.copy(profile = state.profile.copy(totalAnswers = i.toLong()))))
+            if (selected.id == "due") reviews++ else counts[selected.difficulty]++
+        }
+        assertEquals(.35, reviews / 20000.0, .02)
+        val total = 2.0 / 5.5 + 2.0 / 1.5
+        for ((grade, w) in listOf(4 to 1.0 / 5.5, 5 to 1.0 / 1.5, 6 to 1.0 / 1.5, 7 to 1.0 / 5.5))
+            assertEquals("grade=$grade", w / total, counts[grade].toDouble() / (20000 - reviews), .025)
+    }
+
+    @Test fun missingGradesRenormalizeAndZeroWeightFallbackStaysInRange() {
+        val only = snapshot(listOf(word("far", 7))).let { it.copy(profile = it.profile.copy(level = 5.0)) }
+        assertEquals("far", scheduler.nextWord(only)?.id)
+        val outside = snapshot(listOf(word("far", 8))).let { it.copy(profile = it.profile.copy(level = 5.0)) }
+        assertNull(scheduler.nextWord(outside))
+        val partial = snapshot(listOf(word("low", 3), word("mid", 5))).let { it.copy(profile = it.profile.copy(level = 5.0)) }
+        val low = (0 until 10000).count { scheduler.nextWord(partial.copy(profile = partial.profile.copy(totalAnswers = it.toLong())))?.id == "low" }
+        assertEquals((1.0 / 9.0) / (1.0 + 1.0 / 9.0), low / 10000.0, .02)
+    }
+
+    @Test fun intraBandSelectionGentlyPrefersMoreFrequentWordsWithoutBeingDeterministic() {
+        val pool = (1..200).map { rank -> word("w${rank.toString().padStart(3, '0')}", 5, rank) }
+        val state = snapshot(pool).copy(profile = UserProfile(level = 5.0, createdAt = 42L))
+        var topHalf = 0
+        val distinct = mutableSetOf<Int>()
+        repeat(2_000) { seq ->
+            val picked = requireNotNull(scheduler.nextWord(state.copy(profile = state.profile.copy(totalAnswers = seq.toLong()))))
+            if (picked.rank <= 100) topHalf++
+            distinct += picked.rank
+        }
+        // Weight goes 1.0 -> 0.5, so top half expects ~58.3% and plenty of diversity across the band.
+        assertTrue("topHalf=$topHalf", topHalf in 1060..1300)
+        assertTrue("distinct=${distinct.size}", distinct.size > 160)
     }
 
     @Test fun levelSixNeverExploresTenWhenNearbyUnseenWordsExist() {
@@ -620,36 +644,41 @@ class LearningSchedulerTest {
         assertFalse(status.isCalibrating)
         assertEquals(0, status.sampleCount)
         assertTrue("Independent answers must contribute confidence", status.confidence > 0.0)
+        val fast = scheduler.placementStatus(state, includeConfidence = false)
+        assertEquals(status.copy(confidence = 0.0), fast)
     }
-    @Test fun newKnownRewardsUseSymmetricDistanceWhileUnknownKeepsItsDifficultyPenalty() {
-        fun change(grade:Int,known:Boolean):Double {
-            val state=snapshot(listOf(word("sample",grade))).let {it.copy(profile=it.profile.copy(level=5.0))}
-            return scheduler.recordAnswer(state,"sample",known).profile.level-5.0
+    @Test fun independentKnownAndUnknownAnswersUseTheSameRecognitionModel() {
+        fun change(grade: Int, known: Boolean): Double {
+            val state = snapshot(listOf(word("sample", grade))).copy(profile = UserProfile(level = 5.0))
+            return scheduler.recordAnswer(state, "sample", known).profile.level - 5.0
         }
-        assertEquals(.002, change(5, true), 1e-12)
-        assertEquals(.02, change(4, true), 1e-12)
-        assertEquals(.02, change(6, true), 1e-12)
-        assertEquals(.04, change(3, true), 1e-12)
-        assertEquals(.04, change(7, true), 1e-12)
-        assertTrue(abs(change(1,false))>abs(change(5,false)))
-        assertTrue(abs(change(5,false))>abs(change(9,false)))
-        assertTrue(change(9,true)>0);assertTrue(change(9,false)<0)
+        assertEquals(.036, change(5, true), 1e-12)
+        assertEquals(-.084, change(5, false), 1e-12)
+        assertTrue(change(3, true) < change(5, true))
+        assertTrue(change(5, true) < change(7, true))
+        assertTrue(abs(change(1, false)) > abs(change(5, false)))
+        assertTrue(abs(change(5, false)) > abs(change(9, false)))
+        assertEquals(0.0, .7 * change(5, true) + .3 * change(5, false), 1e-12)
     }
-    @Test fun firstReviewMasteryEarnsOneDistanceRewardAndLaterRecognitionsCannotFarmPoints() {
-        val state=snapshot(listOf(word("sample",7))).let{it.copy(profile=it.profile.copy(level=5.0))}
-        val first=state.apply(scheduler.recordAnswer(state,"sample",true))
-        now+=3_600_000L
-        val second=scheduler.recordAnswer(first,"sample",true)
-        assertEquals(5.04, first.profile.level, 1e-12)
-        assertEquals(5.0792,second.profile.level,1e-12)
-        assertTrue(second.progress.isMastered)
-        assertFalse(requireNotNull(second.previousProgress).isMastered)
-        val after = first.apply(second)
-        assertEquals(after.profile.level, scheduler.recordAnswer(after, "sample", true).profile.level, 0.0)
-        val undone = after.copy(progress = listOf(requireNotNull(second.previousProgress)),
-            logs = after.logs.dropLast(1), profile = requireNotNull(second.previousProfile))
-        assertEquals(first, undone)
-        assertEquals(second, scheduler.recordAnswer(undone, "sample", true))
+
+    @Test fun spacedConsolidationAndLaterReviewsDoNotRescoreFirstEncounterAbility() {
+        var state = snapshot(listOf(word("sample", 7))).copy(profile = UserProfile(level = 5.0))
+        state = state.apply(scheduler.recordAnswer(state, "sample", true))
+        val learnedLevel = state.profile.level
+        assertTrue(learnedLevel > 5.0)
+        now = state.progress.single().nextReviewAt
+        state = state.apply(scheduler.recordAnswer(state, "sample", true))
+        assertFalse(state.progress.single().isMastered)
+        assertEquals(learnedLevel, state.profile.level, 0.0)
+        now = state.progress.single().nextReviewAt
+        val consolidated = scheduler.recordAnswer(state, "sample", true)
+        assertTrue(consolidated.progress.isMastered)
+        assertEquals(learnedLevel, consolidated.profile.level, 0.0)
+        val after = state.apply(consolidated)
+        val undone = after.copy(progress = listOf(requireNotNull(consolidated.previousProgress)),
+            logs = after.logs.dropLast(1), profile = requireNotNull(consolidated.previousProfile))
+        assertEquals(state, undone)
+        assertEquals(consolidated, scheduler.recordAnswer(undone, "sample", true))
     }
 
     @Test fun newWordsNeverFallBackOutsideTwoLevelsEvenWhenTheNearbyPoolIsEmpty() {
@@ -660,7 +689,7 @@ class LearningSchedulerTest {
         assertEquals("far", scheduler.nextWord(review, true)?.id)
     }
 
-    @Test fun exactSameLevelKeepsDrawRewardAndDueCountBeforeAndAfterLevelChanges() {
+    @Test fun exactSameLevelKeepsNewDrawAndDueCountBeforeAndAfterLevelChanges() {
         val initial = snapshot(listOf(word("same", 5))).copy(profile = UserProfile(level = 5.0))
         assertEquals("same", scheduler.nextWord(initial)?.id)
         val state = initial.copy(progress = listOf(ReviewProgress("same", incorrectCount = 1)))
@@ -673,11 +702,11 @@ class LearningSchedulerTest {
         assertEquals("same", scheduler.nextWord(shifted, true)?.id)
         assertEquals(1, scheduler.dueReviewCount(shifted))
         assertEquals(1, scheduler.dueReviewCount(shifted, true))
-        assertEquals(5.002, scheduler.recordAnswer(initial, "same", true).profile.level, 1e-12)
+        assertEquals(5.036, scheduler.recordAnswer(initial, "same", true).profile.level, 1e-12)
         val oneKnown = state.copy(progress = listOf(ReviewProgress("same", correctCount = 1)))
-        val mastered = scheduler.recordAnswer(oneKnown, "same", true)
-        assertTrue(mastered.progress.isMastered)
-        assertEquals(5.002, mastered.profile.level, 1e-12)
+        val repeated = scheduler.recordAnswer(oneKnown, "same", true)
+        assertFalse(repeated.progress.isMastered)
+        assertEquals(5.0, repeated.profile.level, 0.0)
     }
 
     @Test fun sameLevelCalibrationReturnsRemainInTheReviewCountAndPool() {
@@ -691,7 +720,7 @@ class LearningSchedulerTest {
         assertEquals("probe", scheduler.nextWord(shifted)?.id)
     }
 
-    @Test fun sameLevelBacklogCountsTowardReviewPressureAndLevelTenWordsStillDraw() {
+    @Test fun sameLevelBacklogRaisesReviewShareAndLevelTenWordsStillDraw() {
         val baseline = snapshot(listOf(word("fresh", 4), word("due", 4)),
             listOf(ReviewProgress("due", incorrectCount = 1, nextReviewAt = now)))
         val same = (1..25).map { word("same$it", 3) }
@@ -702,7 +731,7 @@ class LearningSchedulerTest {
         val reviews = (0 until 2_000).count { sequence ->
             scheduler.nextWord(expanded.copy(profile = expanded.profile.copy(totalAnswers = sequence.toLong())))?.id != "fresh"
         }
-        assertEquals(.60, reviews / 2000.0, .04)
+        assertEquals(.55, reviews / 2000.0, .04)
         assertEquals("same", scheduler.nextWord(snapshot(listOf(word("same", 10)))
             .copy(profile = UserProfile(level = 10.0)))?.id)
     }
@@ -720,7 +749,7 @@ class LearningSchedulerTest {
         }
     }
 
-    @Test fun equallyUrgentReviewsUseDistanceWeightsInNormalAndMistakeModes() {
+    @Test fun equallyUrgentReviewsHaveEqualPriorityRegardlessOfDifficulty() {
         val words = (3..7).map { word("grade$it", it) }
         val state = snapshot(words, words.map { ReviewProgress(it.id, incorrectCount = 1) })
             .copy(profile = UserProfile(level = 5.0))
@@ -732,13 +761,12 @@ class LearningSchedulerTest {
                 counts[card.difficulty]++
             }
             for (grade in 3..7) assertEquals("reviewOnly=$reviewOnly grade=$grade counts=${counts.toList()}",
-                maxOf(.1, abs(grade - 5).toDouble()) / 6.1, counts[grade] / 10000.0,
-                if (grade == 5) .006 else .02)
+                1.0 / 5, counts[grade] / 10000.0, .02)
         }
     }
 
-    @Test fun reviewDistanceWeightStillRespectsErrorsAndBoundedLateness() {
-        // Both words are exactly one level away: the shared distance factor cancels.
+    @Test fun reviewUrgencyUsesErrorsAndBoundedLatenessWithoutDifficultyBias() {
+        // Difficulty does not affect an already learned word's maintenance priority.
         // A known-once on-time word has urgency 1, an unknown 48h-overdue word has 15.
         val state = snapshot(listOf(word("freshReview", 4), word("lateMistake", 6)), listOf(
             ReviewProgress("freshReview", correctCount = 1, nextReviewAt = now),
@@ -757,17 +785,18 @@ class LearningSchedulerTest {
         }
     }
 
-    @Test fun reviewRewardRequiresMasteryIncludingReturningCalibrationWords() {
+    @Test fun returningCalibrationWordsRemainReviewsEvenWhenTheyLaterConsolidate() {
         val word = word("probe", 6)
         val initial = snapshot(listOf(word)).copy(profile = UserProfile(level = 5.0), calibration =
             CalibrationSession("done", now - DAY, 731, listOf(word.id), 0,
                 listOf(CalibrationAnswer(word.id, true, now - DAY)), 1))
-        val once = initial.apply(scheduler.recordAnswer(initial, word.id, true))
-        assertEquals(5.0, once.profile.level, 0.0)
-        now += LearningScheduler.KNOWN_REVIEW_DELAY
-        val twice = once.apply(scheduler.recordAnswer(once, word.id, true))
-        assertEquals(5.02, twice.profile.level, 1e-12)
-        assertTrue(twice.progress.single().isMastered)
+        var state = initial.apply(scheduler.recordAnswer(initial, word.id, true))
+        repeat(2) {
+            now = state.progress.single().nextReviewAt
+            state = state.apply(scheduler.recordAnswer(state, word.id, true))
+            assertEquals(5.0, state.profile.level, 0.0)
+        }
+        assertTrue(state.progress.single().isMastered)
     }
 
     @Test fun retainedMasteryLogsPreventRewardWhenProgressIsStale() {

@@ -4,6 +4,9 @@ import android.app.Application
 import android.os.SystemClock
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.lifecycle.ViewModelStore
@@ -63,6 +66,7 @@ class TemporalAndMistakeRegressionTest {
             assertEquals(0, model.state.value.stats.week.last().reviewed)
             assertEquals(1, model.state.value.stats.week[5].reviewed)
             assertEquals(1, model.state.value.stats.totalReviewed)
+            assertEquals(1, model.state.value.stats.streakDays)
             assertEquals(currentWord, model.state.value.currentWord)
             assertEquals(1, repository.nextCalls)
         }
@@ -80,20 +84,83 @@ class TemporalAndMistakeRegressionTest {
         }
     }
 
-    @Test fun mistakeFiltersIncludeWordsRecognisedOnceEvenAfterManyIncorrectAnswers() {
+    @Test fun emptyReviewSessionResumesWhenItsFirstWordBecomesDue() {
+        val now = AtomicLong(timestamp(12, 0, 0))
+        val repository = SnapshotRepository(now, now.get() - LearningScheduler.REVIEW_DELAY + 2_000L)
+        withModel(repository, now) { model ->
+            ready(model)
+            instrumentation.runOnMainSync { model.dispatch(AppAction.ReviewMistakes) }
+            await { !model.state.value.isWorking && model.state.value.sessionComplete }
+            assertNull(model.state.value.currentWord)
+            val reads = repository.snapshotCalls
+            instrumentation.runOnMainSync { model.setStudyForeground(true); now.addAndGet(2_000L) }
+            await { !model.state.value.isWorking && model.state.value.currentWord != null }
+            assertTrue(model.state.value.reviewMode)
+            assertFalse(model.state.value.sessionComplete)
+            assertEquals(1, model.state.value.dueCount)
+            assertEquals(reads, repository.snapshotCalls)
+        }
+    }
+
+    @Test fun returningFromBackgroundResumesAnEmptyDueSession() {
+        val now = AtomicLong(timestamp(12, 0, 0))
+        val repository = SnapshotRepository(now, now.get() - LearningScheduler.REVIEW_DELAY + 2_000L)
+        withModel(repository, now) { model ->
+            ready(model)
+            instrumentation.runOnMainSync { model.dispatch(AppAction.ReviewMistakes) }
+            await { !model.state.value.isWorking && model.state.value.sessionComplete }
+            instrumentation.runOnMainSync { now.addAndGet(2_000L); model.refreshStats() }
+            await { !model.state.value.isWorking && model.state.value.currentWord != null }
+            assertTrue(model.state.value.reviewMode)
+            assertFalse(model.state.value.sessionComplete)
+        }
+    }
+
+    @Test fun mistakeFiltersIncludeWordsRecognisedMoreThanOnceAndShowTheirReviewStatus() {
         compose.setContent {
             LingoApp(AppUiState(isLoading = false, selectedTab = AppTab.MISTAKES,
                 mistakes = listOf(
                     WordProgressUi(WordUi("apple", "apple", "难度 1 / 10"), 0, 5, 0),
-                    WordProgressUi(WordUi("pear", "pear", "难度 1 / 10"), 1, 99, 1),
+                    WordProgressUi(WordUi("pear", "pear", "难度 1 / 10"), 2, 99, 2, "待巩固 · 间隔未到"),
                 ))) { }
         }
         compose.onNodeWithText("尚未认识").performClick()
         compose.onNodeWithText("apple").assertIsDisplayed()
         compose.onNodeWithText("pear").assertDoesNotExist()
-        compose.onNodeWithText("认识过一次").performClick()
+        compose.onNodeWithText("认识过").performClick()
         compose.onNodeWithText("pear").assertIsDisplayed()
+        compose.onNodeWithText("待巩固 · 间隔未到").assertIsDisplayed()
+        compose.onNodeWithText("认识率").assertIsDisplayed()
         compose.onNodeWithText("apple").assertDoesNotExist()
+    }
+
+    @Test fun learnedWordRemainsAccessibleAndCanBeRestoredAfterLeavingItsDetail() {
+        val remembered = WordUi("pear", "pear", "难度 1 / 10", meaning = "梨")
+        val state = mutableStateOf(AppUiState(isLoading = false, selectedTab = AppTab.MISTAKES,
+            excludedWordIds = setOf("pear"), excludedWords = listOf(remembered)))
+        var restored: String? = null
+        compose.setContent {
+            LingoApp(state.value) { action ->
+                when (action) {
+                    is AppAction.OpenWord -> state.value = state.value.copy(selectedWord = action.word)
+                    is AppAction.UnmarkLearned -> {
+                        restored = action.wordId
+                        state.value = state.value.copy(excludedWordIds = emptySet(), excludedWords = emptyList(),
+                            mistakes = listOf(WordProgressUi(remembered, 0, 1, 0)))
+                    }
+                    AppAction.DismissWord -> state.value = state.value.copy(selectedWord = null)
+                    else -> Unit
+                }
+            }
+        }
+        compose.onNodeWithTag("learned-filter").performScrollTo().performClick()
+        compose.onNodeWithText("pear").assertIsDisplayed().performClick()
+        compose.onNodeWithText("撤销已学会").performScrollTo().performClick()
+        compose.runOnIdle {
+            assertEquals("pear", restored)
+            assertTrue(state.value.excludedWordIds.isEmpty())
+            assertTrue(state.value.excludedWords.isEmpty())
+        }
     }
 
     private fun withModel(repository: SnapshotRepository, clock: AtomicLong, block: (MainViewModel) -> Unit) {
@@ -118,7 +185,7 @@ class TemporalAndMistakeRegressionTest {
         while (!condition() && SystemClock.elapsedRealtime() < deadline) SystemClock.sleep(10)
         assertTrue("The time-sensitive state did not refresh", condition())
     }
-    private inner class SnapshotRepository(clock: AtomicLong, answeredAt: Long) : LearningRepository {
+    private inner class SnapshotRepository(private val clock: AtomicLong, answeredAt: Long) : LearningRepository {
         @Volatile var snapshotCalls = 0
         @Volatile var nextCalls = 0
         val value = LearningSnapshot(words = listOf(word),
@@ -127,7 +194,10 @@ class TemporalAndMistakeRegressionTest {
             profile = UserProfile(totalAnswers = 1, createdAt = clock.get()),
             calibration = CalibrationSession("complete", 0L, 1L, emptyList(), 0L))
         override suspend fun snapshot(): LearningSnapshot { snapshotCalls++; return value }
-        override suspend fun nextWord(reviewOnly: Boolean): Word { nextCalls++; return word }
+        override suspend fun nextWord(reviewOnly: Boolean): Word? {
+            nextCalls++
+            return if (reviewOnly) LearningScheduler(clock::get).nextWord(value, true) else word
+        }
         override suspend fun answer(wordId: String, known: Boolean): AnswerResult = error("No answer expected")
         override suspend fun undoAnswer(result: AnswerResult) = error("No undo expected")
         override suspend fun answerCalibration(wordId: String, known: Boolean) = error("No calibration expected")

@@ -46,8 +46,5 @@ def enrich_relations(words, path):
             if other in homophones:
                 note='同音对照：美式词典中至少一个读音相同；注意区分拼写及各自词义。'
             else:
-                edits=[]
-                for op,a,b,c,d in SequenceMatcher(None,word,other).get_opcodes():
-                    if op!='equal':edits.append(f'位置{a+1}：{word[a:b] or "∅"} → {other[c:d] or "∅"}')
-                note='形近对照（自动筛选，未验证学习者错误率）：'+ '；'.join(edits)+'。请对照两词释义，不能仅凭相似拼写替换。'
+                note='形近对照：拼写相近，请注意区分词义。'
             w['confusables'].append({'word':other,'meaningZh':indexed[other]['meaningZh'],'note':note})

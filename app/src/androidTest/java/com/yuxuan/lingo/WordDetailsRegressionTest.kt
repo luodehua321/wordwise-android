@@ -41,6 +41,12 @@ class WordDetailsRegressionTest {
         sourceLabel = "应从详情移除的词汇资料",
     )
 
+    @Test fun wordDialogShowsStoredPartOfSpeechWhenMeaningHasNoLabel() {
+        compose.setContent { LingoApp(AppUiState(isLoading = false, selectedWord = word.copy(partOfSpeech = "v."))) { } }
+        compose.onNodeWithText("v.").assertIsDisplayed()
+        compose.onNodeWithText("阅读").assertIsDisplayed()
+    }
+
     @Test fun wordAndPronunciationHaveTheSameCenteredAxis() {
         compose.setContent { LingoApp(AppUiState(isLoading = false, selectedWord = word)) { } }
         val heading = compose.onNodeWithTag("word-dialog-heading").fetchSemanticsNode().boundsInRoot
@@ -51,7 +57,7 @@ class WordDetailsRegressionTest {
 
     @Test fun relatedIpaFollowsAccentWithoutReplacingTheMeaning() {
         val state = mutableStateOf(AppUiState(isLoading = false, selectedWord = word.copy(
-            derivatives = listOf(WordNoteUi("reader", "读者", "/ˈriːdɚ/", "/ˈriːdə/", true)),
+            derivatives = listOf(WordNoteUi("reader", "读者", "/ˈriːdər/", "/ˈriːdə/", true)),
         )))
         compose.setContent { LingoApp(state.value) { } }
         compose.onNodeWithText("reader  /ˈriːdər/").performScrollTo().assertIsDisplayed()
@@ -128,10 +134,10 @@ class WordDetailsRegressionTest {
         compose.onNodeWithText("自动筛选", substring = true).assertDoesNotExist()
         compose.onNodeWithText(lastConfusable).performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("learned-read").performScrollTo().assertIsDisplayed().performClick()
-        compose.onNodeWithText("按错了").assertIsDisplayed()
+        compose.onNodeWithText("撤销已学会").assertIsDisplayed()
         compose.onNodeWithText(example.english).performScrollTo().assertIsDisplayed()
         compose.onNodeWithText(lastConfusable).performScrollTo().assertIsDisplayed()
-        compose.onNodeWithText("按错了").performScrollTo().performClick()
+        compose.onNodeWithText("撤销已学会").performScrollTo().performClick()
         compose.onNodeWithText("已学会").assertIsDisplayed()
         compose.onNodeWithText(example.chinese).performScrollTo().assertIsDisplayed()
         compose.runOnIdle {

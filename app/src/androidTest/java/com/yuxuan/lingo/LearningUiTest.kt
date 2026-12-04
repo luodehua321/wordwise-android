@@ -110,7 +110,7 @@ class LearningUiTest {
         }
         compose.onNodeWithText("apple").assertIsDisplayed()
         compose.onNodeWithText("苹果").assertDoesNotExist()
-        compose.onNodeWithText("美式音标").assertIsDisplayed()
+        compose.onNodeWithText("美式 IPA 音标").assertDoesNotExist()
         compose.onNodeWithText("/ˈæpəl/").assertIsDisplayed()
         compose.onNodeWithText("n.").assertDoesNotExist()
         compose.onNodeWithText("不认识").performClick()
@@ -140,7 +140,7 @@ class LearningUiTest {
             }
         }
         compose.onNodeWithText("苹果").assertIsDisplayed()
-        compose.onNodeWithText("n.").assertDoesNotExist()
+        compose.onNodeWithText("n.").assertIsDisplayed()
         compose.onNodeWithText("认识 · 继续巩固").assertDoesNotExist()
         compose.onNodeWithText("学习页不应展示的例句来源").assertDoesNotExist()
         compose.onNodeWithText("来源").assertDoesNotExist()
@@ -369,9 +369,9 @@ class LearningUiTest {
 
     @Test fun onlyOneIpaIsShownEvenWhenUiReceivesDictionaryVariants() {
         compose.setContent {
-            LingoApp(AppUiState(isLoading = false, currentWord = word.copy(americanIpa = "/ˈɹiɫi/, /ˈɹɪɫi/"))) { }
+            LingoApp(AppUiState(isLoading = false, currentWord = word.copy(americanIpa = "/ˈriːli/, /ˈrɪli/"))) { }
         }
-        compose.onNodeWithText("/ˈrili/").assertIsDisplayed()
+        compose.onNodeWithText("/ˈriːli/").assertIsDisplayed()
         compose.onNodeWithText("/ˈrɪli/").assertDoesNotExist()
     }
 
@@ -565,5 +565,16 @@ class LearningUiTest {
             assertEquals(1, undos)
             assertEquals(1, nexts)
         }
+    }
+
+    @Test fun licensesDialogOpensFromProfileAndKeepsMainSurfaceClean() {
+        compose.setContent {
+            LingoApp(AppUiState(isLoading = false, selectedTab = AppTab.PROFILE)) { }
+        }
+        compose.onNodeWithText("ECDICT", substring = true).assertDoesNotExist()
+        compose.onNodeWithTag("open-licenses-button").performScrollTo().performClick()
+        compose.onNodeWithTag("licenses-dialog").assertIsDisplayed()
+        compose.onNodeWithContentDescription("关闭许可说明").performClick()
+        compose.onNodeWithTag("licenses-dialog").assertDoesNotExist()
     }
 }

@@ -39,3 +39,6 @@ tools/data/public_ipa_v15/kaikki-intimate.html
 tools/data/*.zip
 tools/data/public_ipa_v15/en_US.txt
 tools/data/public_ipa_v15/eng_latn_*.tsv
+
+# Derived offline credits archive, generated with runtime vocabulary
+app/src/main/assets/vocabulary_credits.dat

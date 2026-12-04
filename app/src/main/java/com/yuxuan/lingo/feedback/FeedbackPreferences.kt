@@ -1,6 +1,7 @@
 package com.yuxuan.lingo.feedback
 
 import android.content.Context
+import androidx.core.content.edit
 import com.yuxuan.lingo.ui.FeedbackUi
 import com.yuxuan.lingo.ui.PronunciationAccent
 
@@ -16,8 +17,8 @@ class FeedbackPreferences(context: Context, name: String = "interaction-feedback
         } ?: PronunciationAccent.US,
     )
 
-    fun setSoundEnabled(enabled: Boolean) = preferences.edit().putBoolean("sound", enabled).apply()
-    fun setHapticsEnabled(enabled: Boolean) = preferences.edit().putBoolean("haptics", enabled).apply()
+    fun setSoundEnabled(enabled: Boolean) = preferences.edit { putBoolean("sound", enabled) }
+    fun setHapticsEnabled(enabled: Boolean) = preferences.edit { putBoolean("haptics", enabled) }
     fun setPronunciationAccent(accent: PronunciationAccent) =
-        preferences.edit().putString("pronunciation-accent", accent.name).apply()
+        preferences.edit { putString("pronunciation-accent", accent.name) }
 }

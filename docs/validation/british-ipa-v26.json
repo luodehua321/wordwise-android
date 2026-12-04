@@ -1,0 +1,389 @@
+{
+  "counts": {
+    "matchedSource": 25731,
+    "otherSource": 1303,
+    "noUk": 1096,
+    "overrides": 33,
+    "unsupportedSource": 4
+  },
+  "flagged": [
+    {
+      "word": "hue",
+      "source": "otherSource",
+      "ipa": "/hjuː/, /hjʉw/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "scrutinize",
+      "source": "otherSource",
+      "ipa": "/ˈskɹuːtɨnaɪz/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "memorize",
+      "source": "otherSource",
+      "ipa": "/ˈmɛm.əˌɹaɪ̯z/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "crooked",
+      "source": "otherSource",
+      "ipa": "/kɹʊkɪd/, /kɹɵkɪd/, /kɹʊkt/, /kɹɵkt/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "modernization",
+      "source": "otherSource",
+      "ipa": "/ˌmɒdənɪˈzeɪʃn̩/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "duplicate",
+      "source": "otherSource",
+      "ipa": "/ˈd͡ʒʉwplɪkət/, /ˈd͡ʒʉwplɪkɛjt/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "mow",
+      "source": "otherSource",
+      "ipa": "/ˈməʊ/, /məʊ/, /maʊ̯/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "fetal",
+      "source": "otherSource",
+      "ipa": "/ˈfitl̩/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "anglo",
+      "source": "otherSource",
+      "ipa": "/ˈæŋ.ɡləʊ̯/, /ˈæŋ.ɡlɵʊ̯/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "customize",
+      "source": "otherSource",
+      "ipa": "/ˈkʌs.tə.maɪ̯z/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "hospitalization",
+      "source": "otherSource",
+      "ipa": "/ˌhɒs.pɪ.tə.laɪˈzeɪ.ʃn̩/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "fiance",
+      "source": "otherSource",
+      "ipa": "/fiˈɒ̃seɪ/, /fiˈɒnseɪ/, /ˈfaɪ.əns/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "epistemological",
+      "source": "otherSource",
+      "ipa": "/ɪˌpɪstəməˈlɒd͡ʒɪkl̩/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "galvanize",
+      "source": "otherSource",
+      "ipa": "/ˈɡælvənaɪ̯z/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "raven",
+      "source": "otherSource",
+      "ipa": "/ˈɹeɪvn̩/, /ˈɹæv(ɪ)n/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "rationalization",
+      "source": "otherSource",
+      "ipa": "/ˌræʃ(ə)n(ə)laɪˈzeɪʃn̩/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "whoop",
+      "source": "otherSource",
+      "ipa": "/wuːp/, /ʍuːp/, /wʊp/, /huːp/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "familiarize",
+      "source": "otherSource",
+      "ipa": "/fəˈmɪliəɹaɪ̯z/, /fəˈmɪljəɹaɪ̯z/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "hypnotize",
+      "source": "otherSource",
+      "ipa": "/ˈhɪpnətaɪ̯z/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "croissant",
+      "source": "unsupportedSource",
+      "ipa": "/kwˈɑːsɑ̃/",
+      "reason": "Unsupported eSpeak token '̃'",
+      "mainVocabulary": true
+    },
+    {
+      "word": "rapprochement",
+      "source": "unsupportedSource",
+      "ipa": "/ɹæpɹˈɒʃmɔ̃/",
+      "reason": "Unsupported eSpeak token '̃'",
+      "mainVocabulary": true
+    },
+    {
+      "word": "ewe",
+      "source": "otherSource",
+      "ipa": "/juː/, /jʊu̯/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "recovered",
+      "source": "otherSource",
+      "ipa": "/ɹɪˈkʌvəd/, /ɹɪˈkʊvəd/, /ɹɪˈkəvəd/, /ɹɪˈkʌvəɾd/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "funder",
+      "source": "otherSource",
+      "ipa": "/ˈfʌndɚ/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "lunchroom",
+      "source": "unsupportedSource",
+      "ipa": "/lˈʌntʃ ɹuːm/",
+      "reason": "Unsupported eSpeak token ' ɹuːm'",
+      "mainVocabulary": true
+    },
+    {
+      "word": "popsicle",
+      "source": "otherSource",
+      "ipa": "/ˈpɒpsɪkl̩/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "denouement",
+      "source": "unsupportedSource",
+      "ipa": "/deɪnˈuːmɔ̃/",
+      "reason": "Unsupported eSpeak token '̃'",
+      "mainVocabulary": true
+    },
+    {
+      "word": "gnome",
+      "source": "otherSource",
+      "ipa": "/ˈnəʊ̯m/, /nəʊm/, /nəʊmi/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "impermissible",
+      "source": "otherSource",
+      "ipa": "/ˌɪmpɝˈmɪsɪbl/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "ethnocentrism",
+      "source": "otherSource",
+      "ipa": "/ˌɛθ.nəʊˈsɛn.tɹɪzm̩/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "scalper",
+      "source": "otherSource",
+      "ipa": "/ˈskælpɚ/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "emaciate",
+      "source": "otherSource",
+      "ipa": "/ɪˈmeɪ̯.ʃiːˌeɪ̯t/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "boondoggle",
+      "source": "otherSource",
+      "ipa": "/ˈbuːndɒɡl̩/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "droid",
+      "source": "otherSource",
+      "ipa": "/dɹɔɪ̯d/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "hyperplasia",
+      "source": "otherSource",
+      "ipa": "/ˌhaɪ.pɚˈpleɪ.ʒə/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "anomie",
+      "source": "otherSource",
+      "ipa": "/ˈæn.ə.mi/, /a.noʊ̯ˈmi/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "parenthetical",
+      "source": "otherSource",
+      "ipa": "/ˈpæ.ɹən.θɛt.ɪkl̩/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "rentier",
+      "source": "otherSource",
+      "ipa": "/ˈɹɒntɪeɪ/, /ɹɑ̃ˈtjeɪ/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "vegetal",
+      "source": "otherSource",
+      "ipa": "/ˈvɛdʒɨtl̩/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "stroma",
+      "source": "otherSource",
+      "ipa": "/ˈstɹəʊ̯.mə/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "velociraptor",
+      "source": "otherSource",
+      "ipa": "/vəˌlɒsɪˈɹæptɚ/, /vəˈlɒsɪɹæptɚ/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "barista",
+      "source": "otherSource",
+      "ipa": "/bəˈɹiːs.tə/, /bəˈɹɪs.tə/, /baˈɹis.ta/, /baˈɾis.ta/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "idler",
+      "source": "otherSource",
+      "ipa": "/ˈaɪ̯dləː/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "aggrandize",
+      "source": "otherSource",
+      "ipa": "/əˈɡɹændaɪ̯z/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "kugel",
+      "source": "otherSource",
+      "ipa": "/ˈkuːɡl̩/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "banco",
+      "source": "otherSource",
+      "ipa": "/ˈbæŋkəʊ̯/, /ˈbæŋkɵʊ̯/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "mutagen",
+      "source": "otherSource",
+      "ipa": "/ˈmjuːtəd͡ʒn̩/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": true
+    },
+    {
+      "word": "aper",
+      "source": "otherSource",
+      "ipa": "/ˈeɪpɚ/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": false
+    },
+    {
+      "word": "cadger",
+      "source": "otherSource",
+      "ipa": "/ˈkæd͡ʒɚ/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": false
+    },
+    {
+      "word": "dicer",
+      "source": "otherSource",
+      "ipa": "/ˈdaɪ̯.sə/, /ˈdʌɪ̯.sə/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": false
+    },
+    {
+      "word": "earless",
+      "source": "otherSource",
+      "ipa": "/ɪə̯ləs/, /ɜːlɛs/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": false
+    },
+    {
+      "word": "fusible",
+      "source": "otherSource",
+      "ipa": "/ˈfjuːzɪbl̩/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": false
+    },
+    {
+      "word": "limner",
+      "source": "otherSource",
+      "ipa": "/ˈlɪmnɚ/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": false
+    },
+    {
+      "word": "sonant",
+      "source": "otherSource",
+      "ipa": "/ˈsoʊ̯n.ənt/",
+      "reason": "requires source-specific phonetic review",
+      "mainVocabulary": false
+    }
+  ]
+}

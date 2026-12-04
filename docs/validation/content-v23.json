@@ -1,0 +1,42 @@
+{
+  "changedWordIds": [
+    "I",
+    "spend",
+    "sun",
+    "sender",
+    "spender",
+    "porcupine",
+    "sunbathe",
+    "hedgehog",
+    "neatness",
+    "koala",
+    "likeable",
+    "speeder",
+    "landmine",
+    "spendthrift",
+    "joking",
+    "landline",
+    "luckless",
+    "paperboy",
+    "babyhood",
+    "grandad",
+    "ladybird"
+  ],
+  "wordCount": 28167,
+  "meaningFixes": [
+    "koala",
+    "hedgehog",
+    "landline",
+    "spender",
+    "sunbathe"
+  ],
+  "translatedExamples": 5,
+  "newExamples": 14,
+  "replacedExamples": 2,
+  "removedMisleadingSynonyms": 2,
+  "remainingNoExamples": 4692,
+  "remainingUntranslatedExamples": 2977,
+  "remainingBelowTwoBilingual": 10754,
+  "archive": "tools/replaced_content_v23.json",
+  "sourceHash": "5d7953326a9e3a51b5aa1830e11b12ebbd04ebd99b13e88f4590c4c5ae1ba858"
+}
